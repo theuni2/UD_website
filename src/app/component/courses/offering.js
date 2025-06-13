@@ -3,7 +3,7 @@ import React from 'react'
 export default function Offering() {
   return (
    <div >
-  <section className="text-gray-600 body-font bg-white">
+  <section className="text-gray-600 body-font bg-white/5 backdrop-blur-lg">
     <div className="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
       
       {/* Image on Left */}

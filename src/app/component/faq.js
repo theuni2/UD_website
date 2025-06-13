@@ -47,18 +47,18 @@ export default function FaqSection() {
   };
 
   return (
-    <section className="bg-white dark:bg-[#0f172a] py-20 px-4 sm:px-6 lg:px-12">
+    <section className="bg-[#0f172a] py-20 px-4 sm:px-6 lg:px-12">
       <div className="max-w-5xl mx-auto">
-        <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 dark:text-white mb-10">General Questions</h2>
+        <h2 className="text-3xl sm:text-4xl font-bold text-white mb-10">General Questions</h2>
         <div className="space-y-4">
           {faqs.map((faq, index) => (
             <div
               key={index}
-              className="bg-gray-50 dark:bg-white/5 border border-gray-200 dark:border-white/10 rounded-xl shadow-md overflow-hidden transition-all"
+              className="bg-white/5 border border-white/10 rounded-xl shadow-md overflow-hidden transition-all"
             >
               <button
                 onClick={() => toggle(index)}
-                className="w-full flex justify-between items-center p-5 text-left text-gray-800 dark:text-white font-medium focus:outline-none"
+                className="w-full flex justify-between items-center p-5 text-left text-white font-medium focus:outline-none"
               >
                 <span className="flex items-start gap-2">
                   <span className="text-orange-500">
@@ -80,7 +80,7 @@ export default function FaqSection() {
                     animate={{ height: 'auto', opacity: 1 }}
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3 }}
-                    className="overflow-hidden px-6 pb-6 text-sm text-gray-600 dark:text-gray-300"
+                    className="overflow-hidden px-6 pb-6 text-sm text-gray-300"
                   >
                     {Array.isArray(faq.answer) ? (
                       <ol className="list-decimal list-inside pl-4 space-y-2">
