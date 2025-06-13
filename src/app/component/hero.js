@@ -12,7 +12,7 @@ const glowPulseStyle = {
 
 export default function Hero() {
   return (
-   <div className="min-h-screen bg-gradient-to-br from-blue-200 via-white to-blue-100">
+   <div className="min-h-screen bg-gradient-to-br from-blue-200 via-white to-blue-100 ">
   <section className="text-gray-600 body-font">
     <div className="container mx-auto flex px-5 py-24 items-center justify-center flex-col">
       {/* Glossy Tag */}

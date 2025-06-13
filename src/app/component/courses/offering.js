@@ -2,8 +2,8 @@ import React from 'react'
 
 export default function Offering() {
   return (
-   <div>
-  <section className="text-gray-600 body-font">
+   <div >
+  <section className="text-gray-600 body-font bg-white">
     <div className="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
       
       {/* Image on Left */}

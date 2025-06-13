@@ -18,8 +18,8 @@ export default function Page() {
       <Passionproject/>
       <Programs/>
       <Process/>
-      <Patnership/>
       <Divsecond/>
+      <Patnership/>
       <Footer />
     </div>
   );

@@ -4,7 +4,7 @@ import './patnership.css'
 export default function Coreteam() {
   return (
     <div>
-        <section class="text-gray-600 body-font">
+        <section class="text-gray-600 body-font bg-white">
             <h1 class="text-4xl font-bold mt-36 text-center ">Meet Our <span  className='animated-gradient-text'>Core Team</span></h1>
             <p class="text-center text-gray-600 mt-4">We are a team of passionate individuals dedicated to empowering students through personalized guidance and mentorship.</p>
   <div class="container px-5 py-24 mx-auto">

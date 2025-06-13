@@ -3,7 +3,7 @@ import React from 'react'
 export default function Ourservice() {
   return (
     <div>
-        <section class="text-gray-600 body-font " style={{
+        <section class="text-gray-600 body-font bg-white" style={{
   backgroundImage: `
     linear-gradient(to right, rgba(229, 231, 235, 0.3) 1px, transparent 2px),
     linear-gradient(to bottom, rgba(229, 231, 235, 0.3) 1px, transparent 2px)

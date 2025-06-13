@@ -13,7 +13,7 @@ const glowPulseStyle = {
 export default function Divsecond() {
   return (
     <div>
-      <div className="text-2xl text-center bg-gradient-to-br from-blue-200 via-white to-blue-100 py-24 px-10 font-sans">
+      <div className="text-2xl text-center bg-gradient-to-br from-blue-200 via-white to-blue-100 py-24 px-10 font-sans text-black">
         <p className=" font-semibold ">
           Uni Discovery empowers you to navigate the realms of career
           exploration, skill development, and intellectual growth. Unleash your

@@ -3,7 +3,7 @@ import React from 'react'
 export default function Stats() {
   return (
     <div>
-        <section class="text-gray-600 body-font ">
+        <section class="text-gray-600 body-font bg-white">
   <div class="container px-5 py-24 mx-auto">
     <div class="flex flex-wrap -m-4 text-center border-1 border-gradient-to-r from-blue-300 to-blue-200 rounded-lg shadow-lg">
       <div class="p-4 my-3 sm:w-1/3 w-1/2 border-r-2 border-r-gray-400">

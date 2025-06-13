@@ -45,10 +45,11 @@ export default function Patnership() {
 
   return (
    
-    <section className='overflow-x-hidden mb-16'>
+    <section className='overflow-x-hidden mb-16 bg-white'>
       <h1 className="text-4xl font-bold mt-36 text-center">Partnerships – Our Unique Edge</h1>
-      <p className="text-center text-gray-600 mt-4"> Access 100+ internships through our curated network of <strong>25+ partners and professors</strong>.
-    We connect students with opportunities in:</p>
+      <p className="text-center text-gray-600 mt-4"> Access 100+ college placement opportunities across top institutions through our curated network spanning multiple countries—designed to align with your academic goals and career path.
+
+</p>
 
       <div className="slider-left flex gap-10 mt-16">
           <img src='/images/wicci.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>

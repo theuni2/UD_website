@@ -5,7 +5,7 @@ import  './flip.css'
 export default function Programs() {
   return (
     <div>
-<section class="text-gray-600 body-font">
+<section class="text-gray-600 body-font bg-white">
   <div class="container px-5 py-24 mx-auto">
     <div class="flex flex-wrap -m-4">
 
