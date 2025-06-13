@@ -2,6 +2,8 @@
 
 export default function FeatureCard() {
   return (
+
+
     <section className="py-16 px-4 md:px-8 lg:px-24 bg-white text-gray-900">
       <div className="text-center mb-10">
         <p className="text-orange-500 font-semibold tracking-widest uppercase">Feature</p>
@@ -30,7 +32,6 @@ export default function FeatureCard() {
             </p>
           </div>
         </div>
-
 
 
         <div className="bg-white border border-gray-200 rounded-2xl shadow-md p-6 md:p-8 flex flex-col md:flex-row items-start gap-6 my-2">
@@ -91,3 +92,6 @@ export default function FeatureCard() {
     </section>
   );
 }
+
+
+// hello
