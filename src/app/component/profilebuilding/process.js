@@ -10,7 +10,7 @@ const timelineData = [
 
 export default function Process() {
   return (
-    <div className="relative py-20 bg-gradient-to-br from-blue-50 to-white  " style={{
+    <div className="relative py-20 bg-gradient-to-br bg-white from-blue-50 to-white  " style={{
   backgroundImage: `
     linear-gradient(to right, rgba(229, 231, 235, 0.3) 1px, transparent 2px),
     linear-gradient(to bottom, rgba(229, 231, 235, 0.3) 1px, transparent 2px)

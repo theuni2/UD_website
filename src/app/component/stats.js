@@ -2,34 +2,36 @@ import React from 'react'
 
 export default function Stats() {
   return (
-    <div>
-        <section class="text-gray-600 body-font bg-white">
-  <div class="container px-5 py-24 mx-auto">
-    <div class="flex flex-wrap -m-4 text-center border-1 border-gradient-to-r from-blue-300 to-blue-200 rounded-lg shadow-lg">
-      <div class="p-4 my-3 sm:w-1/3 w-1/2 border-r-2 border-r-gray-400">
-  <img src='/images/membericon.png' alt="member icon" className='h-10 w-10 mx-auto mb-2'/>
-        <h2 class="title-font font-medium sm:text-4xl text-3xl text-gray-900">6000+</h2>
-        <p class="leading-relaxed font-bold">Community Members
-Internationally</p>
-      </div>
-      <div class="p-4 sm:w-1/3 w-1/2 border-r-2 border-r-gray-400 my-3">
-        <img src='/images/professoricon.png' alt="member icon" className='h-10 w-10 mx-auto mb-2'/>
+  <div>
+  <section className="text-gray-600 body-font bg-white">
+    <div className="container px-5 py-24 mx-auto">
+      <div className="flex flex-col sm:flex-row sm:flex-wrap justify-center text-center border border-gray-200 rounded-lg shadow-lg">
+        
+        {/* Community Members */}
+        <div className="p-6 sm:w-1/3 w-full border-b sm:border-b-0 sm:border-r border-gray-300">
+          <img src="/images/membericon.png" alt="member icon" className="h-16 w-16 mx-auto mb-4" />
+          <h2 className="title-font font-medium text-4xl text-gray-900">6000+</h2>
+          <p className="leading-relaxed font-bold">Community Members Internationally</p>
+        </div>
 
-        <h2 class="title-font font-medium sm:text-4xl text-3xl text-gray-900">20+</h2>
-        <p class="leading-relaxed font-bold">Professors/ thought Leaders from Ivy League Institutions</p>
-      </div>
-      <div class="p-4 sm:w-1/3 w-1/2 my-3">
-              <img src='/images/workshop.png' alt="member icon" className='h-10 w-10 mx-auto mb-2'/>
+        {/* Professors */}
+        <div className="p-6 sm:w-1/3 w-full border-b sm:border-b-0 sm:border-r border-gray-300">
+          <img src="/images/professoricon.png" alt="professor icon" className="h-16 w-16 mx-auto mb-4" />
+          <h2 className="title-font font-medium text-4xl text-gray-900">20+</h2>
+          <p className="leading-relaxed font-bold">Professors/ Thought Leaders from Ivy League Institutions</p>
+        </div>
 
-        <h2 class="title-font font-medium sm:text-4xl text-3xl text-gray-900">100s</h2>
-        <p class="leading-relaxed font-bold">
-Of Workshops Online/ Offline on Different Career Themes & Models
-</p>
+        {/* Workshops */}
+        <div className="p-6 sm:w-1/3 w-full">
+          <img src="/images/workshop.png" alt="workshop icon" className="h-16 w-16 mx-auto mb-4" />
+          <h2 className="title-font font-medium text-4xl text-gray-900">100s</h2>
+          <p className="leading-relaxed font-bold">Of Workshops Online/Offline on Different Career Themes & Models</p>
+        </div>
+
       </div>
-    
     </div>
-  </div>
-</section>
-    </div>
+  </section>
+</div>
+
   )
 }

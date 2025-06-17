@@ -37,7 +37,7 @@ const steps = [
 
 export default function StepFlow() {
   return (
-    <section className="py-20 px-6 md:px-12 bg-gradient-to-tr from-[#0f172a] via-[#1e293b] to-[#0f172a] text-white">
+    <section className="py-20 px-6 md:px-12 bg-gradient-to-tr from-[#0f172a] via-[#1e293b] to-[#0f172a] text-white bg-white">
       <div className="text-center mb-16">
         <h2 className="text-4xl font-bold text-white mb-4">Your Personalized Journey</h2>
         <p className="text-gray-300 text-lg max-w-2xl mx-auto">

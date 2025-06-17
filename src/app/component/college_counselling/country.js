@@ -32,8 +32,8 @@ export default function Country() {
 
   return (
    
-    <section className='overflow-x-hidden mb-16'>
-      <h1 className="text-4xl font-bold mt-36 text-center">Partnerships – Our Unique Edge</h1>
+    <section className='overflow-x-hidden pb-16 bg-white'>
+      <h1 className="text-4xl font-bold mt-36 text-center text-gray-900">Partnerships – Our Unique Edge</h1>
       <p className="text-center text-gray-600 mt-4"> Access 100+ internships through our curated network of <strong>25+ partners and professors</strong>.
     We connect students with opportunities in:</p>
 

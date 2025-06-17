@@ -14,7 +14,7 @@ export default function Div() {
   return (
     <div>
       <div className="text-2xl text-center bg-gradient-to-br from-blue-200 via-white to-blue-100 py-24 px-10 font-sans">
-        <p className=" font-semibold ">
+        <p className=" font-semibold text-gray-900">
           Unlock your potential with Uni Discovery - Your path to success begins here
         </p>
         

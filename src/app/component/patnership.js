@@ -45,9 +45,9 @@ export default function Patnership() {
 
   return (
    
-    <section className='overflow-x-hidden mb-16 bg-white'>
-      <h1 className="text-4xl font-bold mt-36 text-center text-gray-900">Partnerships – Our Unique Edge</h1>
-      <p className="text-center text-gray-600 mt-4"> Access 100+ college placement opportunities across top institutions through our curated network spanning multiple countries—designed to align with your academic goals and career path.
+    <section className='overflow-x-hidden pb-16 bg-white'>
+      <h1 className="text-3xl font-bold mt-36 text-center text-gray-900">Partnerships – Our Unique Edge</h1>
+      <p className="text-center text-gray-600 m-4"> Access 100+ college placement opportunities across top institutions through our curated network spanning multiple countries—designed to align with your academic goals and career path.
 
 </p>
 
