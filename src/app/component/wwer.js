@@ -34,7 +34,7 @@ export default function Wwer() {
       </ul>
 
       <p className="mt-6 font-semibold text-gray-900">
-        🎓 Official partners of <span className="text-[#3B4CCA] font-bold">Harvard Student Agencies</span>, with global mentors in UK, USA, and Dubai.
+        🎓 Official partners of <span className="text-[#3B4CCA] font-bold">Harvard Student Agencies</span>, with global mentors in UK, Singapore, USA and Dubai.
       </p>
     </div>
 

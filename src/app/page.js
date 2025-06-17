@@ -15,7 +15,7 @@ import Footer from "./component/footer";
 
 export default function Home() {
   return (
-    <div className="">
+    <div className="bg-white">
 <Nav/>
 <Hero/>
 <Wwer/>
