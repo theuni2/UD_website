@@ -10,6 +10,7 @@ import Coreteam from "./component/coreteam";
 import Stats from "./component/stats";
 import College from "./component/college";
 import Footer from "./component/footer";
+import WallOfLove from "./component/walloflove";
 
 
 
@@ -25,6 +26,7 @@ export default function Home() {
 <Coreteam/>
 <Stats/>
 <College/>
+<WallOfLove/>
 <Footer/>
     </div>
   );
