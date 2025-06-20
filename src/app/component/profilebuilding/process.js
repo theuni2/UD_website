@@ -2,7 +2,7 @@
 import { motion } from 'framer-motion';
 
 const timelineData = [
-  { label: 'Step 01', heading: 'Initial Assessment', description:'Identify passion, skills, and interests to lay a solid foundation.' },
+  { label: 'Step 01', heading: 'Psychometric Assessment', description:'Identify passion, skills, and interests to lay a solid foundation.' },
   { label: 'Step 02', heading: 'Mentor Matchmaking', description:'Personalized mentor pairing for one-on-one guidance and direction.' },
   { label: 'Step 03', heading: 'Passion Projects & Skill Building', description:'Develop and launch initiatives like podcasts or publications.' },
   { label: 'Step 04', heading: 'Academic Excellence', description:'Strategize with expert help to craft compelling essays and profiles.' },

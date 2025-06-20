@@ -7,7 +7,7 @@ return(
 
 
 <p  className=' font-semibold '>
-Focused on grades 7th - 12th throughout the year!
+Focused on grades 6th - 12th throughout the year!
 This also applies to a few aspiring Masters and MBA candidates.
 </p>
 

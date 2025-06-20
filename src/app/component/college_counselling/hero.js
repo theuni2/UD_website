@@ -53,85 +53,46 @@ export default function Hero() {
               Uni Discovery offers comprehensive college counselling services that transcend traditional approaches...
             </p>
           </div>
+<form ref={form} onSubmit={sendEmail} className="lg:w-2/6 md:w-1/2 bg-white bg-opacity-90 rounded-lg p-8 flex flex-col md:ml-auto w-full mt-10 md:mt-0 text-gray-900">
+            <h2 className="text-lg font-medium title-font mb-5">Request Your Free Consultation</h2>
 
-          <form
-            ref={form}
-            onSubmit={sendEmail}
-            className="lg:w-2/6 md:w-1/2 bg-white bg-opacity-90 rounded-lg p-8 flex flex-col md:ml-auto w-full mt-10 md:mt-0 text-gray-900"
-          >
-            <h2 className="text-lg font-medium title-font mb-5">
-              Request Your Free Consultation
-            </h2>
-
-            {/* Full Name */}
             <div className="relative mb-4">
-              <label htmlFor="full-name" className="leading-7 text-sm text-gray-600">
-                Full Name*
-              </label>
-              <input
-                type="text"
-                id="full-name"
-                name="full-name"
-                required
-                className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
-              />
+              <label htmlFor="full-name" className="leading-7 text-sm text-gray-600">Full Name*</label>
+              <input type="text" id="full-name" name="full-name" required className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
             </div>
 
-            {/* Email */}
             <div className="relative mb-4">
-              <label htmlFor="email" className="leading-7 text-sm text-gray-600">
-                Email*
-              </label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                required
-                className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
-              />
+              <label htmlFor="email" className="leading-7 text-sm text-gray-600">Email*</label>
+              <input type="email" id="email" name="email" required className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out required" />
             </div>
 
-            {/* Phone Number */}
             <div className="relative mb-4">
-              <label htmlFor="number" className="leading-7 text-sm text-gray-600">
-                Phone Number
-              </label>
-              <input
-                type="text"
-                id="number"
-                name="number"
-                className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"
-              />
+              <label htmlFor="number" className="leading-7 text-sm text-gray-600">Phone Number</label>
+              <input type="text" id="number" name="number" className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
             </div>
 
-            {/* Service Interested In */}
             <div className="relative mb-4">
-              <label htmlFor="service" className="leading-7 text-sm text-gray-600">
-                Service Interested In
-              </label>
-              <select
-                id="service"
-                name="service"
-                className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-2 px-3 leading-8 transition-colors duration-200 ease-in-out"
-              >
+              <label htmlFor="snme" className="leading-7 text-sm text-gray-600">School Name</label>
+              <input type="text" id="snme" name="snme" className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
+            </div>
+
+            <div className="relative mb-4">
+              <label htmlFor="grades" className="leading-7 text-sm text-gray-600">Grades</label>
+              <input type="text" id="grades" name="grades" className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
+            </div>
+
+            <div className="relative mb-4">
+              <label htmlFor="service" className="leading-7 text-sm text-gray-600">Service Interested In</label>
+              <select id="service" name="service" className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-2 px-3 leading-8 transition-colors duration-200 ease-in-out">
                 <option>College Admissions</option>
-                <option>Career Counselling</option>
+                <option>Profile Building</option>
+                <option>Both</option>
                 <option>Other</option>
               </select>
             </div>
 
-            {/* Submit Button */}
-            <button
-              type="submit"
-              style={glowPulseStyle}
-              className="text-white bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] border-0 py-2 px-8 focus:outline-none hover:bg-indigo-600 rounded text-lg"
-            >
-              Submit
-            </button>
-
-            <p className="text-xs text-gray-500 mt-3">
-              We'll get back to you shortly with more details.
-            </p>
+            <button type="submit" style={glowPulseStyle} className="text-white bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] border-0 py-2 px-8 focus:outline-none hover:bg-indigo-600 rounded text-lg">Submit</button>
+            <p className="text-xs text-gray-500 mt-3">We'll get back to you shortly with more details.</p>
           </form>
         </div>
       </section>

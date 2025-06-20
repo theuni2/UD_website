@@ -34,13 +34,15 @@ export default function Hero() {
 
         {/* Responsive Button Group */}
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4 mt-4">
+          <a  href='/contact'>
           <button
             style={{
               animation: 'glowPulse 2s infinite',
               boxShadow: '0 0 10px rgba(106, 13, 173, 0.6)',
             }}
             className="inline-flex items-center justify-center text-white bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] border-0 py-2 px-6 rounded-xl text-lg shadow-lg transform transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-110 w-full sm:w-auto"
-          >
+        
+         >
             Book a 1:1 Session
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -52,10 +54,12 @@ export default function Hero() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
           </button>
-
+</a>
+<a href='#services'>
           <button className="inline-flex items-center justify-center text-gray-700 bg-gray-100 border-2 border-blue-600 rounded-xl py-2 px-6 text-lg hover:bg-gray-200 w-full sm:w-auto">
             Know More
           </button>
+</a>
         </div>
       </div>
     </div>

@@ -50,7 +50,7 @@ export default function Page() {
             </p>
           </div>
 
-          <form ref={form} onSubmit={sendEmail} className="lg:w-2/6 md:w-1/2 bg-white bg-opacity-90 rounded-lg p-8 flex flex-col md:ml-auto w-full mt-10 md:mt-0 text-gray-900">
+       <form ref={form} onSubmit={sendEmail} className="lg:w-2/6 md:w-1/2 bg-white bg-opacity-90 rounded-lg p-8 flex flex-col md:ml-auto w-full mt-10 md:mt-0 text-gray-900">
             <h2 className="text-lg font-medium title-font mb-5">Request Your Free Consultation</h2>
 
             <div className="relative mb-4">
@@ -60,7 +60,7 @@ export default function Page() {
 
             <div className="relative mb-4">
               <label htmlFor="email" className="leading-7 text-sm text-gray-600">Email*</label>
-              <input type="email" id="email" name="email" required className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
+              <input type="email" id="email" name="email" required className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out required" />
             </div>
 
             <div className="relative mb-4">
@@ -69,10 +69,21 @@ export default function Page() {
             </div>
 
             <div className="relative mb-4">
+              <label htmlFor="snme" className="leading-7 text-sm text-gray-600">School Name</label>
+              <input type="text" id="snme" name="snme" className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
+            </div>
+
+            <div className="relative mb-4">
+              <label htmlFor="grades" className="leading-7 text-sm text-gray-600">Grades</label>
+              <input type="text" id="grades" name="grades" className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-1 px-3 leading-8 transition-colors duration-200 ease-in-out" />
+            </div>
+
+            <div className="relative mb-4">
               <label htmlFor="service" className="leading-7 text-sm text-gray-600">Service Interested In</label>
               <select id="service" name="service" className="w-full bg-white rounded border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-base outline-none py-2 px-3 leading-8 transition-colors duration-200 ease-in-out">
                 <option>College Admissions</option>
-                <option>Career Counselling</option>
+                <option>Profile Building</option>
+                <option>Both</option>
                 <option>Other</option>
               </select>
             </div>

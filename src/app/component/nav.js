@@ -11,7 +11,7 @@ export default function Nav() {
     <header className="text-gray-600 body-font border-b-2 border-b-gray-200 bg-gray-50">
       <div className="container mx-auto flex flex-wrap p-4 items-center justify-between">
         {/* Logo Section */}
-        <a className="flex title-font font-medium items-center text-gray-900">
+        <a className="flex title-font font-medium items-center text-gray-900" href='/'>
           <img
             src="/images/logo.png"
             alt="logo"

@@ -15,11 +15,11 @@ export default function College() {
           <img src='/images/collegelogo/columbia.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/harvard.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/heschool.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/iima.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/collegelogo/nsu.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/middlesex.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/nyulogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/purduelogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          {/* <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/> */}
           <img src='/images/collegelogo/templeuniversity.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityoflondon.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityofmaryland.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
@@ -32,11 +32,11 @@ export default function College() {
           <img src='/images/collegelogo/columbia.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/harvard.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/heschool.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/iima.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/collegelogo/nsu.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/middlesex.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/nyulogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/purduelogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          {/* <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/> */}
           <img src='/images/collegelogo/templeuniversity.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityoflondon.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityofmaryland.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
@@ -49,11 +49,11 @@ export default function College() {
           <img src='/images/collegelogo/columbia.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/harvard.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/heschool.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/iima.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/collegelogo/nsu.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/middlesex.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/nyulogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/purduelogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          {/* <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/> */}
           <img src='/images/collegelogo/templeuniversity.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityoflondon.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityofmaryland.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
@@ -65,11 +65,11 @@ export default function College() {
           <img src='/images/collegelogo/columbia.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/harvard.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/heschool.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/iima.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/collegelogo/nsu.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/middlesex.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/nyulogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/purduelogo.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
-          <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          {/* <img src='/images/collegelogo/srcc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/> */}
           <img src='/images/collegelogo/templeuniversity.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityoflondon.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/collegelogo/universityofmaryland.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>

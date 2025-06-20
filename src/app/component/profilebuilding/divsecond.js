@@ -22,6 +22,9 @@ export default function Divsecond() {
         </p>
         
  <div className="flex justify-center my-6">
+  <a href='/contact'>
+ 
+  
       <button
       style={glowPulseStyle}
       className="inline-flex items-center justify-center text-white bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] border-0 py-2 px-6 rounded-xl text-lg shadow-lg transform transition-all duration-300 hover:scale-105 hover:shadow-xl hover:brightness-110"
@@ -37,7 +40,7 @@ export default function Divsecond() {
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
       </svg>
     </button>
-
+</a>
    
         </div>
 
