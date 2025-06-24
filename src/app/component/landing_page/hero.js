@@ -6,7 +6,7 @@ import { MdOutlineArticle } from "react-icons/md";
 const features = [
   {
     icon: <FaUserSecret className="text-3xl text-black" />,
-    title: "Insider insights into the top college application process",
+    title: " Personalized mentorship from global experts, including Ivy League professors and top university alumni",
   },
   {
     icon: <FaLaptopCode className="text-3xl text-black" />,
@@ -14,11 +14,11 @@ const features = [
   },
   {
     icon: <GiDiamondHard className="text-3xl text-black" />,
-    title: "Guidance on unique project ideas, with examples from successful Ivy League applicants",
+    title: "Expert-led sessions by a 2x Founder, TEDx Speaker & Columbia alum with global industry experience ",
   },
   {
     icon: <MdOutlineArticle className="text-3xl text-black" />,
-    title: "Strategic planning for college applications, including standout essay samples",
+    title: "Customised mentorship plans crafted around your unique academic profile, interests, and target colleges",
   },
 ];
 
