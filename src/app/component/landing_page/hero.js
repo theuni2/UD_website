@@ -37,8 +37,8 @@ const ExpertCounselingSection = () => {
   return (
     <div className="  bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] py-12 px-4 sm:px-8 lg:px-16 text-white">
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-3xl font-semibold mb-8">
-          This expert counseling session will cover:
+        <h2 className="text-3xl font-semibold mb-8 text-center">
+          This expert counseling session will cover
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
           {features.map((feature, index) => (
