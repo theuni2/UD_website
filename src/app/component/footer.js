@@ -17,7 +17,7 @@ info@theunidiscovery.com
 </li>
 <li className="list-none flex items-center gap-2 font-bold my-2.5">
   <img src="/images/phone.png" alt="Location" className="w-7 h-7 " />
-+91 9717771969
++91 8146768347
 </li>
 
 
