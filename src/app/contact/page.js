@@ -375,7 +375,7 @@ export default function Page() {
               <h2 className="text-2xl font-bold text-gray-900 mb-3 text-center">Thank You 🎉</h2>
               <p className="text-gray-700 mb-6 text-center">
                 You’ve successfully joined the waiting list.  
-                For exclusive content, join our WhatsApp Challenge 👇
+                For exclusive content, join our WhatsApp Channel 👇
               </p>
 
               <div className="flex justify-center">
