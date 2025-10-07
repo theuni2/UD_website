@@ -40,7 +40,7 @@ export default function Nav() {
           <a className="hover:text-orange-400 font-bold" href="/counselling">College Counselling</a>
 
           {/* Dropdown */}
-          <div className="relative">
+          {/* <div className="relative">
             <button
               onClick={() => setDropdownOpen(!isDropdownOpen)}
               className="hover:text-orange-400 font-bold flex items-center gap-1"
@@ -65,7 +65,7 @@ export default function Nav() {
                 </a>
               </div>
             )}
-          </div>
+          </div> */}
         </nav>
 
         {/* Contact Us Button */}
@@ -85,7 +85,8 @@ export default function Nav() {
             <a className="hover:text-orange-400 font-bold" href="/">Home</a>
             <a className="hover:text-orange-400 font-bold" href="/profile_building">Profile Building</a>
             <a className="hover:text-orange-400 font-bold" href="/counselling">College Counselling</a>
-            <div>
+            
+            {/* <div>
               <details className="group">
               <summary className="cursor-pointer hover:text-orange-400 font-bold list-none flex items-center gap-1">
   Resources
@@ -104,7 +105,9 @@ export default function Nav() {
                   <a className="text-gray-700 font-medium hover:text-orange-400" href="/workshop">Workshops</a>
                 </div>
               </details>
-            </div>
+            </div> */}
+
+
             <a href="/contact">
               <button className="mt-4 bg-blue-500 border py-2 px-4 w-full border-orange-400 rounded-full text-white font-bold shadow-md hover:bg-blue-600">
                 Contact Us
