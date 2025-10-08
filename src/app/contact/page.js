@@ -374,12 +374,15 @@ export default function Page() {
 
               <h2 className="text-2xl font-bold text-gray-900 mb-3 text-center">Thank You 🎉</h2>
               <p className="text-gray-700 mb-6 text-center">
-               🎓 You’re on the Waitlist!<br/>
+🎓 You’re on the Waitlist!<br/>
 You’ve taken the first step toward joining an exclusive community of students shaping their global futures with Uni Discovery. 🌍
-<br/><br/>
-Our team will reach out to selected candidates based on potential, motivation, and alignment with our programs, ensuring that every participant gets the most value and attention.
-<br/><br/>
-💬 Join the WhatsApp group now to stay ahead—get early updates, expert insights, and bonus resources before anyone else.
+<br/>
+<br/>
+Our team will reach out as soon as spots open, giving you the chance for a 1:1 session with the founder—a unique opportunity to get personalized guidance and insights.
+<br/>
+<br/>
+💬 Join the WhatsApp group now to stay connected, get early updates, and access bonus resources before anyone else
+
               </p>
 
               <div className="flex justify-center">
