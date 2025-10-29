@@ -329,6 +329,9 @@ export default function Page() {
                 className="w-full bg-white/80 rounded-lg border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 text-base outline-none py-2 px-4 transition">
                 <option>College Admissions</option>
                 <option>Profile Building</option>
+                <option>Test Preparation</option>
+                <option>Psychometric Test</option>
+                <option>Boarding School Admissions</option>
                 <option>Both</option>
                 <option>Other</option>
               </select>
