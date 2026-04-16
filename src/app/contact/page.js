@@ -253,13 +253,11 @@ export default function Page() {
     const formData = new FormData(formEl);
 
     try {
-      // ✅ Zoho
       const zohoPromise = fetch("https://crm.zoho.in/crm/WebToLeadForm", {
         method: "POST",
         body: formData,
       });
 
-      // ✅ EmailJS
       const emailPromise = emailjs.sendForm(
         "service_dss4hbr",
         "template_vgt8laj",
