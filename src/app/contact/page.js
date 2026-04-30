@@ -315,6 +315,7 @@ export default function Page() {
             {/* Full Name */}
             <div className="flex gap-4">
               {/* First Name */}
+              <input type="hidden" name="Company" value="Uni Discovery" />
               <div className="relative mb-4 ">
                 <label className="leading-7 text-sm text-gray-600">
                   First Name*
