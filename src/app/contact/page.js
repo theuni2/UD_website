@@ -316,6 +316,7 @@ export default function Page() {
             <div className="flex gap-4">
               {/* First Name */}
               <input type="hidden" name="Company" value="Uni Discovery" />
+              <input type="hidden" name="Lead Status" value="New Lead" />
               <div className="relative mb-4 ">
                 <label className="leading-7 text-sm text-gray-600">
                   First Name*
@@ -407,6 +408,7 @@ export default function Page() {
             </div>
 
             {/* Hidden Zoho Fields */}
+            <input type="hidden" name="Lead Source" value="Website" />
             <input
               type="hidden"
               name="xnQsjsdp"
