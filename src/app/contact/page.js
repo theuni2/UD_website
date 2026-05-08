@@ -539,10 +539,18 @@ export default function Page() {
         body: formData,
       });
 
-      const emailPromise = emailjs.sendForm(
+      const emailPromise = emailjs.send(
         "service_dss4hbr",
         "template_vgt8laj",
-        formEl,
+        {
+          first_name: formEl["First Name"].value,
+          last_name: formEl["Last Name"].value,
+          email: formEl["Email"].value,
+          phone: formEl["Phone"].value,
+          school: formEl["LEADCF4"].value,
+          grade: formEl["LEADCF3"].value,
+          service: formEl["LEADCF2"].value,
+        },
         "pKw9md76NO9BmXPcI"
       );
 
