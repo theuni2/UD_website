@@ -510,6 +510,9 @@
 //     </div>
 //   );
 // }
+
+// updted code
+
 "use client";
 
 import React, { useRef, useState } from "react";
@@ -517,6 +520,8 @@ import Nav from "../component/nav";
 import Footer from "../component/footer";
 import emailjs from "@emailjs/browser";
 import { motion, AnimatePresence } from "framer-motion";
+import PhoneInput from "react-phone-input-2";
+import "react-phone-input-2/lib/style.css";
 import "../component/patnership.css";
 
 const glowPulseStyle = {
@@ -526,6 +531,7 @@ const glowPulseStyle = {
 export default function Page() {
   const form = useRef();
   const [showPopup, setShowPopup] = useState(false);
+  const [phoneValue, setPhoneValue] = useState("");
 
   const sendEmail = async (e) => {
     e.preventDefault();
@@ -533,12 +539,18 @@ export default function Page() {
     const formEl = form.current;
     const formData = new FormData(formEl);
 
+    // Override the "Phone" field with the library value 
+    // react-phone-input-2 provides the value without the '+' by default (e.g., "918867906589")
+    formData.set("Phone", phoneValue);
+
     try {
+      // 1. Send to Zoho CRM
       const zohoPromise = fetch("https://crm.zoho.in/crm/WebToLeadForm", {
         method: "POST",
         body: formData,
       });
 
+      // 2. Send to EmailJS
       const emailPromise = emailjs.send(
         "service_dss4hbr",
         "template_vgt8laj",
@@ -546,7 +558,7 @@ export default function Page() {
           first_name: formEl["First Name"].value,
           last_name: formEl["Last Name"].value,
           email: formEl["Email"].value,
-          phone: formEl["Phone"].value,
+          phone: phoneValue, // Clean number sent here
           school: formEl["LEADCF4"].value,
           grade: formEl["LEADCF3"].value,
           service: formEl["LEADCF2"].value,
@@ -557,12 +569,14 @@ export default function Page() {
       await Promise.all([zohoPromise, emailPromise]);
 
       setShowPopup(true);
+      setPhoneValue(""); // Reset phone state
       formEl.reset();
     } catch (err) {
       console.error(err);
       alert("Something went wrong");
     }
   };
+
   return (
     <div>
       <Nav />
@@ -601,15 +615,12 @@ export default function Page() {
               Request Your Free Consultation
             </h2>
 
-            {/* Full Name */}
+            {/* Name Fields */}
             <div className="flex gap-4">
-              {/* First Name */}
               <input type="hidden" name="Company" value="Uni Discovery" />
               <input type="hidden" name="Lead Status" value="New Lead" />
-              <div className="relative mb-4 ">
-                <label className="leading-7 text-sm text-gray-600">
-                  First Name*
-                </label>
+              <div className="relative mb-4 w-1/2">
+                <label className="leading-7 text-sm text-gray-600">First Name*</label>
                 <input
                   type="text"
                   name="First Name"
@@ -618,11 +629,8 @@ export default function Page() {
                 />
               </div>
 
-              {/* Last Name (Required by Zoho) */}
-              <div className="relative mb-4">
-                <label className="leading-7 text-sm text-gray-600">
-                  Last Name*
-                </label>
+              <div className="relative mb-4 w-1/2">
+                <label className="leading-7 text-sm text-gray-600">Last Name*</label>
                 <input
                   type="text"
                   name="Last Name"
@@ -643,23 +651,26 @@ export default function Page() {
               />
             </div>
 
-            {/* Phone */}
+            {/* Phone Number with Library */}
             <div className="relative mb-4">
-              <label className="leading-7 text-sm text-gray-600">
-                Phone Number
-              </label>
-              <input
-                type="text"
-                name="Phone"
-                className="w-full bg-white/80 rounded-lg border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 text-base outline-none py-2 px-4 transition"
+              <label className="leading-7 text-sm text-gray-600">Phone Number*</label>
+              <PhoneInput
+                country={"in"}
+                value={phoneValue}
+                onChange={(value) => setPhoneValue(value)}
+                containerClass="!w-full"
+                inputClass="!w-full !h-10 !bg-white/80 !border-gray-300 !rounded-lg focus:!border-indigo-500 focus:!ring-2 focus:!ring-indigo-300 !text-base"
+                buttonClass="!bg-white/80 !border-gray-300 !rounded-l-lg"
+                inputProps={{
+                  name: "Phone",
+                  required: true,
+                }}
               />
             </div>
 
             {/* School */}
             <div className="relative mb-4">
-              <label className="leading-7 text-sm text-gray-600">
-                School Name
-              </label>
+              <label className="leading-7 text-sm text-gray-600">School Name</label>
               <input
                 type="text"
                 name="LEADCF4"
@@ -679,9 +690,7 @@ export default function Page() {
 
             {/* Service */}
             <div className="relative mb-4">
-              <label className="leading-7 text-sm text-gray-600">
-                Service Interested In
-              </label>
+              <label className="leading-7 text-sm text-gray-600">Service Interested In</label>
               <select
                 name="LEADCF2"
                 className="w-full bg-white/80 rounded-lg border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 text-base outline-none py-2 px-4 transition"
@@ -698,16 +707,8 @@ export default function Page() {
 
             {/* Hidden Zoho Fields */}
             <input type="hidden" name="Lead Source" value="Website" />
-            <input
-              type="hidden"
-              name="xnQsjsdp"
-              value="700024531e8bd49eeda61842c35ade4a3f32c8cb97adeb74c03e50b09bf95327"
-            />
-            <input
-              type="hidden"
-              name="xmIwtLD"
-              value="f930a1a23f5cf33381249dddf1fc60174c3c29e053c313e792d26550746d4daebf906ad47d4b0104446d4bf6100f10c5"
-            />
+            <input type="hidden" name="xnQsjsdp" value="700024531e8bd49eeda61842c35ade4a3f32c8cb97adeb74c03e50b09bf95327" />
+            <input type="hidden" name="xmIwtLD" value="f930a1a23f5cf33381249dddf1fc60174c3c29e053c313e792d26550746d4daebf906ad47d4b0104446d4bf6100f10c5" />
             <input type="hidden" name="actionType" value="TGVhZHM=" />
             <input type="hidden" name="returnURL" value="null" />
 
@@ -726,7 +727,7 @@ export default function Page() {
         </div>
       </section>
 
-      {/* Popup */}
+      {/* Success Popup */}
       <AnimatePresence>
         {showPopup && (
           <motion.div
@@ -742,7 +743,6 @@ export default function Page() {
               exit={{ scale: 0.8, opacity: 0 }}
               transition={{ duration: 0.3 }}
             >
-              {/* Close */}
               <button
                 onClick={() => setShowPopup(false)}
                 className="absolute top-3 right-3 text-gray-500 hover:text-gray-800 text-xl"
@@ -750,7 +750,6 @@ export default function Page() {
                 ✖
               </button>
 
-              {/* Success Icon */}
               <div className="flex justify-center mb-4">
                 <div className="w-14 h-14 flex items-center justify-center rounded-full bg-green-100 text-green-600 text-2xl shadow-md">
                   ✔
@@ -760,21 +759,12 @@ export default function Page() {
               <h2 className="text-2xl font-bold text-gray-900 mb-3 text-center">
                 Thank You 🎉
               </h2>
-              <p className="text-gray-700 mb-6 text-center">
+              <p className="text-gray-700 mb-6 text-center text-sm">
                 🎓 You’re on the Waitlist!
-                <br />
-                You’ve taken the first step toward joining an exclusive
-                community of students shaping their global futures with Uni
-                Discovery. 🌍
-                <br />
-                <br />
-                Our team will reach out as soon as spots open, giving you the
-                chance for a 1:1 session with the founder—a unique opportunity
-                to get personalized guidance and insights.
-                <br />
-                <br />
-                💬 Join the WhatsApp group now to stay connected, get early
-                updates, and access bonus resources before anyone else
+                <br /><br />
+                Our team will reach out for your 1:1 session with the founder soon.
+                <br /><br />
+                💬 Join the WhatsApp group for early updates and bonus resources.
               </p>
 
               <div className="flex justify-center">

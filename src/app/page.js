@@ -22,10 +22,10 @@ export default function Home() {
 <Wwer/>
 <Founder/>
 <Ourservice/>
-<Patnership/>
+<College/>
 <Coreteam/>
 <Stats/>
-<College/>
+<Patnership/>
 <WallOfLove/>
 <Footer/>
     </div>
