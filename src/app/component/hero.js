@@ -160,7 +160,7 @@ export default function Hero() {
           className="w-full h-full object-cover"
         />
         {/* Adjusted opacity from 80 to 40 so the image is visible */}
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/60 via-white/40 to-purple-50/60"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/60 via-white/60 to-purple-50/60"></div>
       </div>
 
       <section className="relative z-10 text-gray-600 body-font w-full">
