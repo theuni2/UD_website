@@ -657,7 +657,7 @@ export default function Page() {
               <PhoneInput
                 country={"in"}
                 value={phoneValue}
-                onChange={(value) => setPhoneValue(+${value})}
+                onChange={(value) => setPhoneValue(`+${value}`)}
                 containerClass="!w-full"
                 inputClass="!w-full !h-10 !bg-white/80 !border-gray-300 !rounded-lg focus:!border-indigo-500 focus:!ring-2 focus:!ring-indigo-300 !text-base"
                 buttonClass="!bg-white/80 !border-gray-300 !rounded-l-lg"
