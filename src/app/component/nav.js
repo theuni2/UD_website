@@ -1,132 +1,132 @@
-// 'use client';
+'use client';
 
-// import { useState } from 'react';
-// import { Menu, X, ChevronDown } from 'lucide-react';
+import { useState } from 'react';
+import { Menu, X, ChevronDown } from 'lucide-react';
 
-// export default function Nav() {
-//   const [isDropdownOpen, setDropdownOpen] = useState(false);
-//   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+export default function Nav() {
+  const [isDropdownOpen, setDropdownOpen] = useState(false);
+  const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-//   return (
-//     <header className="text-gray-600 body-font border-b-2 border-b-gray-200 bg-gray-50">
-//       <div className="container mx-auto flex flex-wrap p-4 items-center justify-between">
-//         {/* Logo Section */}
-//         <a className="flex title-font font-medium items-center text-gray-900" href="/">
-//           <img
-//             src="/images/logo.png"
-//             alt="logo"
-//             className="w-12 h-12 text-white p-1 bg-gray-300 border-orange-400 border rounded-full"
-//           />
-//           <span
-//             className="ml-3 font-extrabold text-2xl"
-//             style={{ fontFamily: '"Times New Roman","Times","serif"' }}
-//           >
-//             Uni Discovery
-//           </span>
-//         </a>
+  return (
+    <header className="text-gray-600 body-font border-b-2 border-b-gray-200 bg-gray-50">
+      <div className="container mx-auto flex flex-wrap p-4 items-center justify-between">
+        {/* Logo Section */}
+        <a className="flex title-font font-medium items-center text-gray-900" href="/">
+          <img
+            src="/images/logo.png"
+            alt="logo"
+            className="w-12 h-12 text-white p-1 bg-gray-300 border-orange-400 border rounded-full"
+          />
+          <span
+            className="ml-3 font-extrabold text-2xl"
+            style={{ fontFamily: '"Times New Roman","Times","serif"' }}
+          >
+            Uni Discovery
+          </span>
+        </a>
 
-//         {/* Hamburger Icon */}
-//         <button
-//           className="md:hidden text-gray-700"
-//           onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
-//         >
-//           {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-//         </button>
+        {/* Hamburger Icon */}
+        <button
+          className="md:hidden text-gray-700"
+          onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
+        >
+          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
 
-//         {/* Desktop Nav */}
-//         <nav className="hidden md:flex flex-wrap items-center text-base gap-6 relative">
-//           <a className="hover:text-orange-400 font-bold" href="/">Home</a>
-//           <a className="hover:text-orange-400 font-bold" href="/profile_building">Profile Building</a>
-//           <a className="hover:text-orange-400 font-bold" href="/counselling">College Counselling</a>
+        {/* Desktop Nav */}
+        <nav className="hidden md:flex flex-wrap items-center text-base gap-6 relative">
+          <a className="hover:text-orange-400 font-bold" href="/">Home</a>
+          <a className="hover:text-orange-400 font-bold" href="/profile_building">Profile Building</a>
+          <a className="hover:text-orange-400 font-bold" href="/counselling">College Counselling</a>
 
-//           {/* Study Dropdown */}
-//           <div className="relative">
-//             <button
-//               onClick={() => setDropdownOpen(!isDropdownOpen)}
-//               className="hover:text-orange-400 font-bold flex items-center gap-1"
-//             >
-//               Study <ChevronDown className="w-4 h-4" />
-//             </button>
+          {/* Study Dropdown */}
+          <div className="relative">
+            <button
+              onClick={() => setDropdownOpen(!isDropdownOpen)}
+              className="hover:text-orange-400 font-bold flex items-center gap-1"
+            >
+              Study <ChevronDown className="w-4 h-4" />
+            </button>
 
-//             {isDropdownOpen && (
-//               <div className="absolute z-50 mt-2 bg-white shadow-lg rounded-xl py-2 w-56 border border-gray-200">
-//                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/usa">🇺🇸 Study in USA</a>
-//                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/canada">🇨🇦 Study in Canada</a>
-//                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/hongkong">🇭🇰 Study in Hong Kong</a>
-//                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/singapore">🇸🇬 Study in Singapore</a>
-//                     <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/uk">🇬🇧 Study in United Kingdom</a>
-//     <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/china">🇨🇳 Study in China</a>
+            {isDropdownOpen && (
+              <div className="absolute z-50 mt-2 bg-white shadow-lg rounded-xl py-2 w-56 border border-gray-200">
+                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/usa">🇺🇸 Study in USA</a>
+                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/canada">🇨🇦 Study in Canada</a>
+                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/hongkong">🇭🇰 Study in Hong Kong</a>
+                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/singapore">🇸🇬 Study in Singapore</a>
+                    <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/uk">🇬🇧 Study in United Kingdom</a>
+    <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/china">🇨🇳 Study in China</a>
 
-//                 {/* Europe Group */}
-//                 <div className="px-4 pt-2 border-t border-gray-200 mt-1">
-//                   <span className="block text-gray-500 text-sm font-semibold mb-1">Europe</span>
-//                   <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/germany">🇩🇪 Germany</a>
-//                   <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/france">🇫🇷 France</a>
-//                   <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/spain">🇪🇸 Spain</a>
-//                   <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/switzerland">🇨🇭 Switzerland</a>
-//               </div>
-//               </div>
-//             )}
-//           </div>
-//         </nav>
+                {/* Europe Group */}
+                <div className="px-4 pt-2 border-t border-gray-200 mt-1">
+                  <span className="block text-gray-500 text-sm font-semibold mb-1">Europe</span>
+                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/germany">🇩🇪 Germany</a>
+                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/france">🇫🇷 France</a>
+                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/spain">🇪🇸 Spain</a>
+                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/switzerland">🇨🇭 Switzerland</a>
+              </div>
+              </div>
+            )}
+          </div>
+        </nav>
 
-//         {/* Contact Us Button */}
-//         <div className="hidden md:block">
-//           <a href="/contact">
-//             <button className="bg-blue-500 border py-2 px-4 focus:outline-none hover:bg-blue-600 border-orange-400 rounded-full text-white font-bold shadow-lg">
-//               Contact Us
-//             </button>
-//           </a>
-//         </div>
-//       </div>
+        {/* Contact Us Button */}
+        <div className="hidden md:block">
+          <a href="/contact">
+            <button className="bg-blue-500 border py-2 px-4 focus:outline-none hover:bg-blue-600 border-orange-400 rounded-full text-white font-bold shadow-lg">
+              Contact Us
+            </button>
+          </a>
+        </div>
+      </div>
 
-//       {/* Mobile Menu */}
-//       {isMobileMenuOpen && (
-//         <div className="md:hidden px-6 pb-4">
-//           <nav className="flex flex-col gap-3 text-base">
-//             <a className="hover:text-orange-400 font-bold" href="/">Home</a>
-//             <a className="hover:text-orange-400 font-bold" href="/profile_building">Profile Building</a>
-//             <a className="hover:text-orange-400 font-bold" href="/counselling">College Counselling</a>
+      {/* Mobile Menu */}
+      {isMobileMenuOpen && (
+        <div className="md:hidden px-6 pb-4">
+          <nav className="flex flex-col gap-3 text-base">
+            <a className="hover:text-orange-400 font-bold" href="/">Home</a>
+            <a className="hover:text-orange-400 font-bold" href="/profile_building">Profile Building</a>
+            <a className="hover:text-orange-400 font-bold" href="/counselling">College Counselling</a>
 
-//             {/* Study Collapsible Dropdown for Mobile */}
-//             <details className="group">
-//               <summary className="cursor-pointer hover:text-orange-400 font-bold list-none flex items-center gap-1">
-//                 Study
-//                 <ChevronDown className="w-4 h-4" />
-//               </summary>
-//               <div className="pl-4 mt-2 flex flex-col gap-2">
-//                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/usa">🇺🇸 USA</a>
-//                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/canada">🇨🇦 Canada</a>
-//                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/hongkong">🇭🇰 Hong Kong</a>
-//                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/singapore">🇸🇬 Singapore</a>
-//                     <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/uk">🇬🇧 Study in United Kingdom</a>
-//     <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/china">🇨🇳 Study in China</a>
+            {/* Study Collapsible Dropdown for Mobile */}
+            <details className="group">
+              <summary className="cursor-pointer hover:text-orange-400 font-bold list-none flex items-center gap-1">
+                Study
+                <ChevronDown className="w-4 h-4" />
+              </summary>
+              <div className="pl-4 mt-2 flex flex-col gap-2">
+                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/usa">🇺🇸 USA</a>
+                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/canada">🇨🇦 Canada</a>
+                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/hongkong">🇭🇰 Hong Kong</a>
+                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/singapore">🇸🇬 Singapore</a>
+                    <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/uk">🇬🇧 Study in United Kingdom</a>
+    <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/china">🇨🇳 Study in China</a>
 
-//                 <details className="group mt-1">
-//                   <summary className="cursor-pointer text-gray-700 font-semibold hover:text-orange-400 text-sm">
-//                     🇪🇺 Europe
-//                   </summary>
-//                   <div className="pl-4 mt-1 flex flex-col gap-1 text-sm">
-//                     <a href="/study/germany" className="hover:text-orange-400">🇩🇪 Germany</a>
-//                     <a href="/study/france" className="hover:text-orange-400">🇫🇷 France</a>
-//                     <a href="/study/spain" className="hover:text-orange-400">🇪🇸 Spain</a>
-//                     <a href="/study/switzerland" className="hover:text-orange-400">🇨🇭 Switzerland</a>
-//                              </div>
-//                 </details>
-//               </div>
-//             </details>
+                <details className="group mt-1">
+                  <summary className="cursor-pointer text-gray-700 font-semibold hover:text-orange-400 text-sm">
+                    🇪🇺 Europe
+                  </summary>
+                  <div className="pl-4 mt-1 flex flex-col gap-1 text-sm">
+                    <a href="/study/germany" className="hover:text-orange-400">🇩🇪 Germany</a>
+                    <a href="/study/france" className="hover:text-orange-400">🇫🇷 France</a>
+                    <a href="/study/spain" className="hover:text-orange-400">🇪🇸 Spain</a>
+                    <a href="/study/switzerland" className="hover:text-orange-400">🇨🇭 Switzerland</a>
+                             </div>
+                </details>
+              </div>
+            </details>
 
-//             <a href="/contact">
-//               <button className="mt-4 bg-blue-500 border py-2 px-4 w-full border-orange-400 rounded-full text-white font-bold shadow-md hover:bg-blue-600">
-//                 Contact Us
-//               </button>
-//             </a>
-//           </nav>
-//         </div>
-//       )}
-//     </header>
-//   );
-// }
+            <a href="/contact">
+              <button className="mt-4 bg-blue-500 border py-2 px-4 w-full border-orange-400 rounded-full text-white font-bold shadow-md hover:bg-blue-600">
+                Contact Us
+              </button>
+            </a>
+          </nav>
+        </div>
+      )}
+    </header>
+  );
+}
 
 
 //psychometric
@@ -1288,170 +1288,469 @@
 // }
 
 
-'use client';
+// 'use client';
 
-import { useState, useEffect } from 'react';
-import { Menu, X, ChevronDown, GraduationCap, BookOpen, MessageSquare, Award } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+// import { useState, useEffect } from 'react';
+// import { Menu, X, ChevronDown, GraduationCap, BookOpen, MessageSquare, Award } from 'lucide-react';
+// import { motion, AnimatePresence } from 'framer-motion';
 
-export default function Nav() {
-  const [openDropdown, setOpenDropdown] = useState(null);
-  const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
+// export default function Nav() {
+//   const [openDropdown, setOpenDropdown] = useState(null);
+//   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+//   const [scrolled, setScrolled] = useState(false);
 
-  useEffect(() => {
-    const handleScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+//   useEffect(() => {
+//     const handleScroll = () => setScrolled(window.scrollY > 20);
+//     window.addEventListener('scroll', handleScroll);
+//     return () => window.removeEventListener('scroll', handleScroll);
+//   }, []);
 
-  const menuItems = [
-    {
-      title: 'Mentorship',
-      key: 'services',
-      links: [
-        { label: 'Profile Building', href: '/profile_building', icon: <Award size={16} /> },
-        { label: 'College Counselling', href: '/counselling', icon: <GraduationCap size={16} /> },
-        { label: 'Test Preparation', href: '/test-prep', icon: <BookOpen size={16} /> },
-        { label: 'Essay & SOP', href: '/essay', icon: <MessageSquare size={16} /> },
-      ],
-    },
-    {
-      title: 'Destinations',
-      key: 'study',
-      links: [
-        { label: 'USA Admissions', href: '/study/us', icon: '🇺🇸' },
-        { label: 'UK & Oxbridge', href: '/study/uk', icon: '🇬🇧' },
-        { label: 'Canada', href: '/study/canada', icon: '🇨🇦' },
-        { label: 'Europe', href: '/study/germany', icon: '🇪🇺' },
-      ],
-    },
-  ];
+//   const menuItems = [
+//     {
+//       title: 'Mentorship',
+//       key: 'services',
+//       links: [
+//         { label: 'Profile Building', href: '/profile_building', icon: <Award size={16} /> },
+//         { label: 'College Counselling', href: '/counselling', icon: <GraduationCap size={16} /> },
+//         { label: 'Test Preparation', href: '/test-prep', icon: <BookOpen size={16} /> },
+//         { label: 'Essay & SOP', href: '/essay', icon: <MessageSquare size={16} /> },
+//       ],
+//     },
+//     {
+//       title: 'Destinations',
+//       key: 'study',
+//       links: [
+//         { label: 'USA Admissions', href: '/study/us', icon: '🇺🇸' },
+//         { label: 'UK & Oxbridge', href: '/study/uk', icon: '🇬🇧' },
+//         { label: 'Canada', href: '/study/canada', icon: '🇨🇦' },
+//         { label: 'Europe', href: '/study/germany', icon: '🇪🇺' },
+//       ],
+//     },
+//   ];
 
-  // Logic: Always keep text dark (gray-900) because the hero background is light.
-  const headerStyles = scrolled 
-    ? 'py-3 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm' 
-    : 'py-6 bg-transparent';
+//   // Logic: Always keep text dark (gray-900) because the hero background is light.
+//   const headerStyles = scrolled 
+//     ? 'py-3 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm' 
+//     : 'py-6 bg-transparent';
   
-  const textStyles = 'text-gray-900'; 
+//   const textStyles = 'text-gray-900'; 
 
-  return (
-    <header className={`fixed top-0 w-full z-50 transition-all duration-500 ${headerStyles}`}>
-      <div className="container mx-auto flex items-center justify-between px-8">
+//   return (
+//     <header className={`fixed top-0 w-full z-50 transition-all duration-500 ${headerStyles}`}>
+//       <div className="container mx-auto flex items-center justify-between px-8">
         
-        {/* Logo Section */}
-        <motion.a
-          href="/"
-          whileHover={{ scale: 1.02 }}
-          className="flex items-center gap-3 group"
-        >
-          <div className="relative overflow-hidden rounded-lg bg-gradient-to-br from-[#3B4CCA] to-[#6A0DAD] p-[2px]">
-            <div className="bg-white rounded-[6px] p-1">
-              <img src="/images/logo.png" alt="logo" className="w-8 h-8 object-contain" />
-            </div>
-          </div>
-          <div className="flex flex-col">
-            <span className={`text-lg leading-none font-black tracking-tighter uppercase ${textStyles}`}>
-              Uni Discovery
-            </span>
-          </div>
-        </motion.a>
+//         {/* Logo Section */}
+//         <motion.a
+//           href="/"
+//           whileHover={{ scale: 1.02 }}
+//           className="flex items-center gap-3 group"
+//         >
+//           <div className="relative overflow-hidden rounded-lg bg-gradient-to-br from-[#3B4CCA] to-[#6A0DAD] p-[2px]">
+//             <div className="bg-white rounded-[6px] p-1">
+//               <img src="/images/logo.png" alt="logo" className="w-8 h-8 object-contain" />
+//             </div>
+//           </div>
+//           <div className="flex flex-col">
+//             <span className={`text-lg leading-none font-black tracking-tighter uppercase ${textStyles}`}>
+//               Uni Discovery
+//             </span>
+//           </div>
+//         </motion.a>
 
-        {/* Desktop Navigation */}
-        <nav className="hidden lg:flex items-center gap-8">
-          <NavLink href="/" scrolled={scrolled}>Home</NavLink>
+//         {/* Desktop Navigation */}
+//         <nav className="hidden lg:flex items-center gap-8">
+//           <NavLink href="/" scrolled={scrolled}>Home</NavLink>
 
-          {menuItems.map((item) => (
-            <div 
-              key={item.key} 
-              className="relative"
-              onMouseEnter={() => setOpenDropdown(item.key)}
-              onMouseLeave={() => setOpenDropdown(null)}
-            >
-              <button className={`flex items-center gap-1.5 text-[11px] font-black tracking-[0.15em] uppercase transition-colors hover:text-[#3B4CCA] ${textStyles}`}>
-                {item.title} 
-                <ChevronDown className={`w-3 h-3 transition-transform duration-300 ${openDropdown === item.key ? 'rotate-180' : ''}`} />
-              </button>
+//           {menuItems.map((item) => (
+//             <div 
+//               key={item.key} 
+//               className="relative"
+//               onMouseEnter={() => setOpenDropdown(item.key)}
+//               onMouseLeave={() => setOpenDropdown(null)}
+//             >
+//               <button className={`flex items-center gap-1.5 text-[11px] font-black tracking-[0.15em] uppercase transition-colors hover:text-[#3B4CCA] ${textStyles}`}>
+//                 {item.title} 
+//                 <ChevronDown className={`w-3 h-3 transition-transform duration-300 ${openDropdown === item.key ? 'rotate-180' : ''}`} />
+//               </button>
 
-              <AnimatePresence>
-                {openDropdown === item.key && (
-                  <motion.div
-                    initial={{ opacity: 0, y: 15 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: 15 }}
-                    className="absolute left-1/2 -translate-x-1/2 mt-4 w-72 bg-white border border-gray-100 rounded-2xl shadow-2xl overflow-hidden p-2"
-                  >
-                    {item.links.map((link) => (
-                      <a
-                        key={link.href}
-                        href={link.href}
-                        className="flex items-center gap-3 px-4 py-3 text-[13px] text-gray-700 hover:bg-indigo-50 hover:text-[#3B4CCA] rounded-xl transition-all font-bold"
-                      >
-                        <span className="text-indigo-600">{link.icon}</span>
-                        {link.label}
-                      </a>
-                    ))}
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
-          ))}
+//               <AnimatePresence>
+//                 {openDropdown === item.key && (
+//                   <motion.div
+//                     initial={{ opacity: 0, y: 15 }}
+//                     animate={{ opacity: 1, y: 0 }}
+//                     exit={{ opacity: 0, y: 15 }}
+//                     className="absolute left-1/2 -translate-x-1/2 mt-4 w-72 bg-white border border-gray-100 rounded-2xl shadow-2xl overflow-hidden p-2"
+//                   >
+//                     {item.links.map((link) => (
+//                       <a
+//                         key={link.href}
+//                         href={link.href}
+//                         className="flex items-center gap-3 px-4 py-3 text-[13px] text-gray-700 hover:bg-indigo-50 hover:text-[#3B4CCA] rounded-xl transition-all font-bold"
+//                       >
+//                         <span className="text-indigo-600">{link.icon}</span>
+//                         {link.label}
+//                       </a>
+//                     ))}
+//                   </motion.div>
+//                 )}
+//               </AnimatePresence>
+//             </div>
+//           ))}
 
-          <NavLink href="/summer_pro" scrolled={scrolled}>Summer Residency</NavLink>
+//           <NavLink href="/summer_pro" scrolled={scrolled}>Summer Residency</NavLink>
 
-          <motion.a 
-            href="/contact"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-          >
-            <button className={`${scrolled ? 'bg-[#3B4CCA] text-white shadow-lg' : 'bg-[#3B4CCA] text-white shadow-md'} text-[10px] tracking-[0.2em] font-black px-7 py-3 rounded-full transition-all`}>
-              GET COUNSELLED
-            </button>
-          </motion.a>
-        </nav>
+//           <motion.a 
+//             href="/contact"
+//             whileHover={{ scale: 1.05 }}
+//             whileTap={{ scale: 0.95 }}
+//           >
+//             <button className={`${scrolled ? 'bg-[#3B4CCA] text-white shadow-lg' : 'bg-[#3B4CCA] text-white shadow-md'} text-[10px] tracking-[0.2em] font-black px-7 py-3 rounded-full transition-all`}>
+//               GET COUNSELLED
+//             </button>
+//           </motion.a>
+//         </nav>
 
-        {/* Mobile Toggle */}
-        <button className="lg:hidden p-2" onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}>
-          {isMobileMenuOpen ? <X className={textStyles} /> : <Menu className={textStyles} />}
-        </button>
-      </div>
+//         {/* Mobile Toggle */}
+//         <button className="lg:hidden p-2" onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}>
+//           {isMobileMenuOpen ? <X className={textStyles} /> : <Menu className={textStyles} />}
+//         </button>
+//       </div>
 
-      {/* Mobile Menu Overlay */}
-      <AnimatePresence>
-        {isMobileMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, scale: 1.1 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 1.1 }}
-            className="fixed inset-0 bg-white z-[60] flex flex-col p-8 lg:hidden"
-          >
-            <div className="flex justify-between items-center mb-12">
-               <span className="font-black tracking-tighter text-2xl text-gray-900 uppercase">Uni Discovery</span>
-               <button onClick={() => setMobileMenuOpen(false)}><X size={32} className="text-gray-900" /></button>
-            </div>
-            <div className="flex flex-col gap-6">
-              {['Home', 'Services', 'Summer Residency', 'Contact'].map((item) => (
-                <a key={item} href="#" className="text-4xl font-bold text-gray-900 hover:text-[#3B4CCA] transition-colors lowercase tracking-tighter">
-                  {item}
-                </a>
-              ))}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </header>
-  );
-}
+//       {/* Mobile Menu Overlay */}
+//       <AnimatePresence>
+//         {isMobileMenuOpen && (
+//           <motion.div
+//             initial={{ opacity: 0, scale: 1.1 }}
+//             animate={{ opacity: 1, scale: 1 }}
+//             exit={{ opacity: 0, scale: 1.1 }}
+//             className="fixed inset-0 bg-white z-[60] flex flex-col p-8 lg:hidden"
+//           >
+//             <div className="flex justify-between items-center mb-12">
+//                <span className="font-black tracking-tighter text-2xl text-gray-900 uppercase">Uni Discovery</span>
+//                <button onClick={() => setMobileMenuOpen(false)}><X size={32} className="text-gray-900" /></button>
+//             </div>
+//             <div className="flex flex-col gap-6">
+//               {['Home', 'Services', 'Summer Residency', 'Contact'].map((item) => (
+//                 <a key={item} href="#" className="text-4xl font-bold text-gray-900 hover:text-[#3B4CCA] transition-colors lowercase tracking-tighter">
+//                   {item}
+//                 </a>
+//               ))}
+//             </div>
+//           </motion.div>
+//         )}
+//       </AnimatePresence>
+//     </header>
+//   );
+// }
 
-function NavLink({ href, children, scrolled }) {
-  return (
-    <a 
-      href={href} 
-      // Force text-gray-900 for visibility
-      className="relative text-[11px] font-black tracking-[0.15em] uppercase transition-colors hover:text-[#3B4CCA] group text-gray-900"
-    >
-      {children}
-      <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] transition-all duration-300 group-hover:w-full" />
-    </a>
-  );
-}
+// function NavLink({ href, children, scrolled }) {
+//   return (
+//     <a 
+//       href={href} 
+//       // Force text-gray-900 for visibility
+//       className="relative text-[11px] font-black tracking-[0.15em] uppercase transition-colors hover:text-[#3B4CCA] group text-gray-900"
+//     >
+//       {children}
+//       <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] transition-all duration-300 group-hover:w-full" />
+//     </a>
+//   );
+// }
+
+
+// 'use client';
+
+// import { useState, useEffect } from 'react';
+// import {
+//   Menu,
+//   X,
+//   ChevronDown,
+//   GraduationCap,
+//   BookOpen,
+//   MessageSquare,
+//   Award,
+// } from 'lucide-react';
+
+// import { motion, AnimatePresence } from 'framer-motion';
+
+// export default function Nav() {
+//   const [openDropdown, setOpenDropdown] = useState(null);
+//   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+//   const [scrolled, setScrolled] = useState(false);
+
+//   useEffect(() => {
+//     const handleScroll = () => setScrolled(window.scrollY > 20);
+
+//     window.addEventListener('scroll', handleScroll);
+
+//     return () => window.removeEventListener('scroll', handleScroll);
+//   }, []);
+
+//   const menuItems = [
+//     {
+//       title: 'Mentorship',
+//       key: 'services',
+//       links: [
+//         {
+//           label: 'Profile Building',
+//           href: '/profile_building',
+//           icon: <Award size={16} />,
+//         },
+//         {
+//           label: 'College Counselling',
+//           href: '/counselling',
+//           icon: <GraduationCap size={16} />,
+//         },
+//         {
+//           label: 'Test Preparation',
+//           href: '/test-prep',
+//           icon: <BookOpen size={16} />,
+//         },
+//         {
+//           label: 'Essay & SOP',
+//           href: '/essay',
+//           icon: <MessageSquare size={16} />,
+//         },
+//       ],
+//     },
+
+//     {
+//       title: 'Destinations',
+//       key: 'study',
+//       links: [
+//         {
+//           label: 'USA Admissions',
+//           href: '/study/us',
+//           icon: '🇺🇸',
+//         },
+//         {
+//           label: 'UK & Oxbridge',
+//           href: '/study/uk',
+//           icon: '🇬🇧',
+//         },
+//         {
+//           label: 'Canada',
+//           href: '/study/canada',
+//           icon: '🇨🇦',
+//         },
+//         {
+//           label: 'Europe',
+//           href: '/study/germany',
+//           icon: '🇪🇺',
+//         },
+//       ],
+//     },
+//   ];
+
+//   /* Navbar Background */
+//   const headerStyles = scrolled
+//     ? 'py-3 bg-white/90 backdrop-blur-xl border-b border-white/20 shadow-lg'
+//     : 'py-6 bg-transparent';
+
+//   return (
+//     <header
+//       className={`fixed top-0 w-full z-50 transition-all duration-500 ${headerStyles}`}
+//     >
+//       <div className="container mx-auto flex items-center justify-between px-8">
+
+//         {/* Logo */}
+//         <motion.a
+//           href="/"
+//           whileHover={{ scale: 1.02 }}
+//           className="flex items-center gap-3 group"
+//         >
+//           <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-[#3B4CCA] to-[#6A0DAD] p-[2px] shadow-lg">
+//             <div className="bg-white rounded-[10px] p-1.5">
+//               <img
+//                 src="/images/logo.png"
+//                 alt="logo"
+//                 className="w-8 h-8 object-contain"
+//               />
+//             </div>
+//           </div>
+
+//           <div className="flex flex-col">
+//             <span
+//               className={`text-lg leading-none font-black tracking-tighter uppercase transition-all duration-300 ${
+//                 scrolled
+//                   ? 'text-gray-900'
+//                   : 'text-white drop-shadow-xl'
+//               }`}
+//             >
+//               Uni Discovery
+//             </span>
+//           </div>
+//         </motion.a>
+
+//         {/* Desktop Navigation */}
+//         <nav className="hidden lg:flex items-center gap-8">
+
+//           <NavLink href="/" scrolled={scrolled}>
+//             Home
+//           </NavLink>
+
+//           {menuItems.map((item) => (
+//             <div
+//               key={item.key}
+//               className="relative"
+//               onMouseEnter={() => setOpenDropdown(item.key)}
+//               onMouseLeave={() => setOpenDropdown(null)}
+//             >
+//               <button
+//                 className={`flex items-center gap-1.5 text-[11px] font-black tracking-[0.15em] uppercase transition-all duration-300 ${
+//                   scrolled
+//                     ? 'text-gray-900 hover:text-[#8B5CF6]'
+//                     : 'text-white hover:text-purple-300 drop-shadow-lg'
+//                 }`}
+//               >
+//                 {item.title}
+
+//                 <ChevronDown
+//                   className={`w-3 h-3 transition-transform duration-300 ${
+//                     openDropdown === item.key ? 'rotate-180' : ''
+//                   }`}
+//                 />
+//               </button>
+
+//               <AnimatePresence>
+//                 {openDropdown === item.key && (
+//                   <motion.div
+//                     initial={{ opacity: 0, y: 15 }}
+//                     animate={{ opacity: 1, y: 0 }}
+//                     exit={{ opacity: 0, y: 15 }}
+//                     transition={{ duration: 0.2 }}
+//                     className="absolute left-1/2 -translate-x-1/2 mt-4 w-72 bg-white/95 backdrop-blur-2xl border border-white/20 rounded-3xl shadow-2xl overflow-hidden p-3"
+//                   >
+//                     {item.links.map((link) => (
+//                       <a
+//                         key={link.href}
+//                         href={link.href}
+//                         className="flex items-center gap-3 px-4 py-4 text-[13px] text-gray-700 hover:bg-indigo-50 hover:text-[#3B4CCA] rounded-2xl transition-all font-bold"
+//                       >
+//                         <span className="text-indigo-600">
+//                           {link.icon}
+//                         </span>
+
+//                         {link.label}
+//                       </a>
+//                     ))}
+//                   </motion.div>
+//                 )}
+//               </AnimatePresence>
+//             </div>
+//           ))}
+
+//           <NavLink href="/summer_pro" scrolled={scrolled}>
+//             Summer Residency
+//           </NavLink>
+
+//           {/* CTA Button */}
+//           <motion.a
+//             href="/contact"
+//             whileHover={{ scale: 1.05 }}
+//             whileTap={{ scale: 0.95 }}
+//           >
+//             <button
+//               className={`text-[10px] tracking-[0.2em] font-black px-7 py-3 rounded-full transition-all duration-300 ${
+//                 scrolled
+//                   ? 'bg-[#3B4CCA] text-white shadow-xl'
+//                   : 'bg-white text-black shadow-2xl hover:bg-gray-100'
+//               }`}
+//             >
+//               GET COUNSELLED
+//             </button>
+//           </motion.a>
+//         </nav>
+
+//         {/* Mobile Menu Toggle */}
+//         <button
+//           className="lg:hidden p-2 transition-colors duration-300"
+//           onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
+//         >
+//           {isMobileMenuOpen ? (
+//             <X
+//               className={`${
+//                 scrolled ? 'text-gray-900' : 'text-white'
+//               }`}
+//             />
+//           ) : (
+//             <Menu
+//               className={`${
+//                 scrolled ? 'text-gray-900' : 'text-white'
+//               }`}
+//             />
+//           )}
+//         </button>
+//       </div>
+
+//       {/* Mobile Menu */}
+//       <AnimatePresence>
+//         {isMobileMenuOpen && (
+//           <motion.div
+//             initial={{ opacity: 0, scale: 1.05 }}
+//             animate={{ opacity: 1, scale: 1 }}
+//             exit={{ opacity: 0, scale: 1.05 }}
+//             transition={{ duration: 0.25 }}
+//             className="fixed inset-0 bg-[#050816] z-[60] flex flex-col p-8 lg:hidden"
+//           >
+//             {/* Top */}
+//             <div className="flex justify-between items-center mb-16">
+//               <span className="font-black tracking-tighter text-2xl text-white uppercase">
+//                 Uni Discovery
+//               </span>
+
+//               <button onClick={() => setMobileMenuOpen(false)}>
+//                 <X size={32} className="text-white" />
+//               </button>
+//             </div>
+
+//             {/* Mobile Links */}
+//             <div className="flex flex-col gap-8">
+//               {[
+//                 { label: 'Home', href: '/' },
+//                 { label: 'Mentorship', href: '/profile_building' },
+//                 { label: 'Destinations', href: '/study/us' },
+//                 { label: 'Summer Residency', href: '/summer_pro' },
+//                 { label: 'Contact', href: '/contact' },
+//               ].map((item) => (
+//                 <a
+//                   key={item.label}
+//                   href={item.href}
+//                   className="text-4xl font-black text-white hover:text-[#8B5CF6] transition-colors tracking-tighter"
+//                 >
+//                   {item.label}
+//                 </a>
+//               ))}
+//             </div>
+
+//             {/* Mobile CTA */}
+//             <div className="mt-auto">
+//               <a href="/contact">
+//                 <button className="w-full bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] text-white py-4 rounded-2xl font-black tracking-[0.15em] text-sm shadow-2xl">
+//                   GET COUNSELLED
+//                 </button>
+//               </a>
+//             </div>
+//           </motion.div>
+//         )}
+//       </AnimatePresence>
+//     </header>
+//   );
+// }
+
+// /* NavLink */
+// function NavLink({ href, children, scrolled }) {
+//   return (
+//     <a
+//       href={href}
+//       className={`relative text-[11px] font-black tracking-[0.15em] uppercase transition-all duration-300 group ${
+//         scrolled
+//           ? 'text-gray-900 hover:text-[#8B5CF6]'
+//           : 'text-white hover:text-purple-300 drop-shadow-lg'
+//       }`}
+//     >
+//       {children}
+
+//       <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] transition-all duration-300 group-hover:w-full" />
+//     </a>
+//   );
+// }
