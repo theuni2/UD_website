@@ -670,29 +670,32 @@ export default function Page() {
 
             {/* School */}
             <div className="relative mb-4">
-              <label className="leading-7 text-sm text-gray-600">School Name</label>
+              <label className="leading-7 text-sm text-gray-600">School Name*</label>
               <input
                 type="text"
                 name="LEADCF4"
+                required
                 className="w-full bg-white/80 rounded-lg border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 text-base outline-none py-2 px-4 transition"
               />
             </div>
 
             {/* Grade */}
             <div className="relative mb-4">
-              <label className="leading-7 text-sm text-gray-600">Grades</label>
+              <label className="leading-7 text-sm text-gray-600">Grades*</label>
               <input
                 type="text"
                 name="LEADCF3"
+                required
                 className="w-full bg-white/80 rounded-lg border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 text-base outline-none py-2 px-4 transition"
               />
             </div>
 
             {/* Service */}
             <div className="relative mb-4">
-              <label className="leading-7 text-sm text-gray-600">Service Interested In</label>
+              <label className="leading-7 text-sm text-gray-600">Service Interested In*</label>
               <select
                 name="LEADCF2"
+                required
                 className="w-full bg-white/80 rounded-lg border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 text-base outline-none py-2 px-4 transition"
               >
                 <option>College Admissions</option>
