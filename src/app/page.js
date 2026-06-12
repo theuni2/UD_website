@@ -1,5 +1,6 @@
 import Image from "next/image";
-import Nav from "./component/nav";
+// Remove the curly braces entirely
+import Nav from './component/nav';
 import Slider from './component/slider';
 import Hero from "./component/hero";
 import Wwer from "./component/wwer";
