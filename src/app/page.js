@@ -1,3 +1,6 @@
+'use client'
+
+import React, { useState } from "react";
 import Image from "next/image";
 // Remove the curly braces entirely
 import Nav from './component/nav';
@@ -12,10 +15,13 @@ import Stats from "./component/stats";
 import College from "./component/college";
 import Footer from "./component/footer";
 import WallOfLove from "./component/walloflove";
+import LeadPopup from "./component/leadpopup";
 
 
 
 export default function Home() {
+  const [popupOpen, setPopupOpen] = useState(false);
+  const [selectedLevel, setSelectedLevel] = useState("undergrad");
   return (
     <div className="bg-white">
 <Nav/>
@@ -28,6 +34,11 @@ export default function Home() {
 <Stats/>
 <Patnership/>
 <WallOfLove/>
+<LeadPopup 
+        isOpen={popupOpen} 
+        onClose={() => setPopupOpen(false)} 
+        level={selectedLevel} 
+      />
 <Footer/>
     </div>
   );
