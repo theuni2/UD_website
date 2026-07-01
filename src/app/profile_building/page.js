@@ -14,9 +14,9 @@ export default function Page() {
     <div>
       <Nav />
       <Hero />
-      <Div/>
+      {/* <Div/> */}
       <Passionproject/>
-      {/* <Programs/> */}
+      <Programs/>
       <Process/>
       <Divsecond/>
       <Patnership/>

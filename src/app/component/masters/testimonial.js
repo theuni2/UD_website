@@ -207,7 +207,7 @@ export default function PlacementGrid() {
     {
       id: 4,
       student: "Aanvi Gupta",
-      university: "London School of Economics (LSE)",
+      university: "LSE",
       program: "Advanced Master's Track",
       funding: "🇬🇧 Triple-Crown Global Selection",
       tier: "UK Top 3 Target",
@@ -216,7 +216,7 @@ export default function PlacementGrid() {
     {
       id: 5,
       student: "Jaskirat",
-      university: "London School of Economics (LSE)",
+      university: "LSE",
       program: "Master of Business Administration",
       funding: "🇪🇺 Top Euro & UK Placements",
       tier: "Elite Executive Track",
@@ -225,7 +225,7 @@ export default function PlacementGrid() {
     {
       id: 6,
       student: "Sidhant Garg",
-      university: "Royal College of Art (RCA)",
+      university: "RCA",
       program: "Master of Design (Interior Design)",
       funding: "🎨 World #1 Art & Design Institute",
       tier: "Creative Tier-1",
@@ -234,7 +234,7 @@ export default function PlacementGrid() {
     {
       id: 7,
       student: "Ashvika",
-      university: "University College London (UCL)",
+      university: "UCL",
       program: "Master's Global Track",
       funding: "🇬🇧 Russell Group Selection",
       tier: "UK Elite Track",
@@ -298,7 +298,7 @@ export default function PlacementGrid() {
               Proven Ledger
             </div>
             <h2 className="sm:text-5xl text-3xl font-bold text-gray-900 mb-4 tracking-tight">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD]">Success Ledger</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD]">Testimonials</span>
             </h2>
             <p className="text-base leading-relaxed mx-auto lg:w-2/3 text-gray-600">
               We translate ambitious student profiles into secure acceptances at the world's most elite Ivy League, UK, and European institutions.

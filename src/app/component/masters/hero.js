@@ -327,11 +327,11 @@ export default function MastersHero() {
                   </svg>
                 </button>
               </a>
-              <a href="#eligibility">
+              {/* <a href="#eligibility">
                 <button className="inline-flex items-center justify-center text-gray-700 bg-white/50 backdrop-blur-sm border-2 border-blue-600 rounded-xl py-2.5 px-7 text-lg font-semibold hover:bg-gray-100 transition-colors w-full sm:w-auto">
                   Evaluate My Profile
                 </button>
-              </a>
+              </a> */}
             </div>
 
             {/* University Placements Showcase */}
