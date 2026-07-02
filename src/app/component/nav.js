@@ -903,7 +903,12 @@ export default function Nav() {
 
             {isBlogOpen && (
               <div className="absolute right-0 z-50 mt-2 bg-white shadow-lg rounded-xl py-2 w-56 border border-gray-200">
+                
+            
                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/blogs/ib-vs-cbse-which-is-better-board-selection-india">IB vs CBSE vs IGCSE</a>
+                                                            <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/blogs/uk-university-admissions-for-indian-students-guide"> UK University Admissions for Indian Students</a>
+                                            <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student"> Study Medicine in the UK as an Indian Student</a>
+
               </div>
             )}
           </div>
@@ -976,6 +981,9 @@ export default function Nav() {
               </summary>
               <div className="pl-4 mt-2 flex flex-col gap-2">
                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/ib-vs-cbse-which-is-better-board-selection-india"> IB vs CBSE vs IGCSE</a>
+                             <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student"> Study Medicine in the UK as an Indian Student</a>
+                             <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student"> Study Medicine in the UK as an Indian Student</a>
+
               </div> 
             </details>
 

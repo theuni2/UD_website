@@ -300,10 +300,10 @@ export default function AdmitsSection() {
     { id: 14, imgUrl: "/images/admits/14.png" },
     { id: 15, imgUrl: "/images/admits/15.png" },
     { id: 16, imgUrl: "/images/admits/16.png" },
-    { id: 17, imgUrl: "/images/admits/17.png" },
-    { id: 18, imgUrl: "/images/admits/18.png" },
+    // { id: 17, imgUrl: "/images/admits/17.png" },
+    // { id: 18, imgUrl: "/images/admits/18.png" },
     { id: 19, imgUrl: "/images/admits/19.png" },
-    { id: 20, imgUrl: "/images/admits/20.png" },
+    // { id: 20, imgUrl: "/images/admits/20.png" },
   ];
   // Carousel Row 1 (Slides Left - 10 images)
   const row3Cards = [
@@ -311,8 +311,8 @@ export default function AdmitsSection() {
     { id: 2, imgUrl: "/images/admits/22.png" },
     { id: 3, imgUrl: "/images/admits/23.png" },
     { id: 4, imgUrl: "/images/admits/24.png" },
-    { id: 5, imgUrl: "/images/admits/25.png" },
-    { id: 6, imgUrl: "/images/admits/26.png" },
+    // { id: 5, imgUrl: "/images/admits/25.png" },
+    // { id: 6, imgUrl: "/images/admits/26.png" },
     { id: 7, imgUrl: "/images/admits/27.png" },
     { id: 8, imgUrl: "/images/admits/28.png" },
     { id: 9, imgUrl: "/images/admits/29.png" },
@@ -326,9 +326,9 @@ export default function AdmitsSection() {
     { id: 13, imgUrl: "/images/admits/33.png" },
     { id: 14, imgUrl: "/images/admits/34.png" },
     { id: 15, imgUrl: "/images/admits/35.png" },
-    { id: 16, imgUrl: "/images/admits/36.png" },
-    { id: 17, imgUrl: "/images/admits/37.png" },
-    { id: 18, imgUrl: "/images/admits/38.png" },
+    // { id: 16, imgUrl: "/images/admits/36.png" },
+    // { id: 17, imgUrl: "/images/admits/37.png" },
+    // { id: 18, imgUrl: "/images/admits/38.png" },
     { id: 19, imgUrl: "/images/admits/39.png" },
     { id: 20, imgUrl: "/images/admits/40.png" },
   ];

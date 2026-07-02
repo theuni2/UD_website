@@ -215,9 +215,9 @@ export default function Tutors() {
                     </span>
                   </div>
                   
-                  <button className="flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 group-hover:text-gray-900 transition-colors">
+                  {/* <button className="flex items-center gap-2 text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 group-hover:text-gray-900 transition-colors">
                     View Profile <ChevronRight className="w-3 h-3 group-hover:translate-x-1 transition-transform" />
-                  </button>
+                  </button> */}
                 </div>
               </div>
             </motion.div>

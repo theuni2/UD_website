@@ -8,7 +8,7 @@ import MastersTimeline from '../component/masters/timeline';
 import FinancialRoadmap from '../component/masters/finanace';
 import PlacementGrid from '../component/masters/testimonial';
 import FaqForm from '../component/masters/faq'
-
+import AdmitsSection from '../component/masters/admit'
 
 export default function Page() {
   return (
@@ -16,6 +16,7 @@ export default function Page() {
         <Navbar/>
         <MastersHero/>
         <MastersProfileEvaluator/>
+        <AdmitsSection/>
         <MastersNarrativeComparison/>
         <MastersTimeline/>
         {/* <FinancialRoadmap/> */}
