@@ -282,9 +282,9 @@ export default function AdmitsSection() {
   const row1Cards = [
     { id: 1, imgUrl: "/images/admits/1.png" },
     { id: 2, imgUrl: "/images/admits/2.png" },
-    { id: 3, imgUrl: "/images/admits/3.png" },
+    
     { id: 4, imgUrl: "/images/admits/4.png" },
-    { id: 5, imgUrl: "/images/admits/5.png" },
+    { id: 5, imgUrl: "/images/admits/33.png" },
     { id: 6, imgUrl: "/images/admits/6.png" },
     { id: 7, imgUrl: "/images/admits/7.png" },
     { id: 8, imgUrl: "/images/admits/8.png" },
@@ -298,24 +298,28 @@ export default function AdmitsSection() {
     { id: 12, imgUrl: "/images/admits/12.png" },
     { id: 13, imgUrl: "/images/admits/13.png" },
     { id: 14, imgUrl: "/images/admits/14.png" },
+     { id: 17, imgUrl: "/images/admits/22.png" },
     { id: 15, imgUrl: "/images/admits/15.png" },
+        { id: 3, imgUrl: "/images/admits/23.png" },
+
     { id: 16, imgUrl: "/images/admits/16.png" },
     // { id: 17, imgUrl: "/images/admits/17.png" },
     // { id: 18, imgUrl: "/images/admits/18.png" },
-    { id: 19, imgUrl: "/images/admits/19.png" },
     // { id: 20, imgUrl: "/images/admits/20.png" },
   ];
   // Carousel Row 1 (Slides Left - 10 images)
   const row3Cards = [
     { id: 1, imgUrl: "/images/admits/21.png" },
-    { id: 2, imgUrl: "/images/admits/22.png" },
-    { id: 3, imgUrl: "/images/admits/23.png" },
+   
     { id: 4, imgUrl: "/images/admits/24.png" },
     // { id: 5, imgUrl: "/images/admits/25.png" },
     // { id: 6, imgUrl: "/images/admits/26.png" },
     { id: 7, imgUrl: "/images/admits/27.png" },
     { id: 8, imgUrl: "/images/admits/28.png" },
+    { id: 5, imgUrl: "/images/admits/5.png" },
     { id: 9, imgUrl: "/images/admits/29.png" },
+        { id: 19, imgUrl: "/images/admits/19.png" },
+
     { id: 10, imgUrl: "/images/admits/30.png" },
   ];
 
@@ -323,7 +327,7 @@ export default function AdmitsSection() {
   const row4Cards = [
     { id: 11, imgUrl: "/images/admits/31.png" },
     { id: 12, imgUrl: "/images/admits/32.png" },
-    { id: 13, imgUrl: "/images/admits/33.png" },
+    { id: 13, imgUrl: "/images/admits/3.png" },
     { id: 14, imgUrl: "/images/admits/34.png" },
     { id: 15, imgUrl: "/images/admits/35.png" },
     // { id: 16, imgUrl: "/images/admits/36.png" },

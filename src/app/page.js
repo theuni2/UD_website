@@ -16,6 +16,7 @@ import College from "./component/college";
 import Footer from "./component/footer";
 import WallOfLove from "./component/walloflove";
 import LeadPopup from "./component/leadpopup";
+import ProgramsAndContinents from './component/programandcontient'
 
 
 
@@ -26,6 +27,7 @@ export default function Home() {
     <div className="bg-white">
 <Nav/>
 <Hero/>
+<ProgramsAndContinents/>
 <Wwer/>
 <Founder/>
 <Ourservice/>

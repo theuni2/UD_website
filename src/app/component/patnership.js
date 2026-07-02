@@ -57,31 +57,48 @@ export default function Patnership() {
           <img src='/images/friendicoes.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/ficci.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/curamind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/ey.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/cowe.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/soh.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/pind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/google.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/protiviti.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/pwc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/deloitte.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/pfp.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           
         {/* repeating the images */}
            <img src='/images/wicci.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+           <img src='/images/companylogo/goldman_sachs.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+           
           <img src='/images/studentagency.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/friendicoes.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/ficci.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/curamind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/cowe.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/soh.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/google.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/protiviti.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/pwc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/ey.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+
           <img src='/images/pind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/pfp.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
       </div>
       <div className="slider-right flex gap-10 mt-8">
         <img src='/images/wicci.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/studentagency.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/ey.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+
           <img src='/images/friendicoes.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/ficci.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/curamind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/cowe.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/soh.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/pind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/google.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/protiviti.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/pwc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/pfp.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
         {/* repeating the images */}
            <img src='/images/wicci.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
@@ -91,6 +108,10 @@ export default function Patnership() {
           <img src='/images/curamind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/cowe.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/soh.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/google.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/protiviti.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/pwc.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
+          <img src='/images/companylogo/ey.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/pind.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
           <img src='/images/pfp.png' alt="sliding" className='slide border-2 h-[100px] w-fit rounded-lg border-gray-300'/>
       </div>

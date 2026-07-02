@@ -848,7 +848,7 @@ export default function Nav() {
               onClick={() => { setUgOpen(!isUgOpen); setStudyOpen(false); setBlogOpen(false); }}
               className="hover:text-orange-400 font-bold flex items-center gap-1 text-[#3B4CCA]"
             >
-              Under Graduate <ChevronDown className="w-4 h-4" />
+              Undergrad <ChevronDown className="w-4 h-4" />
             </button>
 
             {isUgOpen && (
@@ -860,7 +860,7 @@ export default function Nav() {
             )}
           </div>
 
-          <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/master_prep">PG Programs</a>
+          <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/master_prep">Postgrad Programs</a>
 
           {/* Study Dropdown */}
           <div className="relative">

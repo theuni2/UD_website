@@ -7,17 +7,25 @@ export default function AdmitsSection() {
 
   // Carousel Row 1 (Slides Left - 8 images)
   const row1Cards = [
-     { id: 6, imgUrl: "/images/pg_admits/36.png" }, 
+     
+     
+     { id: 7, imgUrl: "/images/pg_admits/42.png" }, 
     { id: 1, imgUrl: "/images/pg_admits/17.png" },
+    { id: 9, imgUrl: "/images/pg_admits/44.png" },
+    { id:11, imgUrl: "/images/pg_admits/47.png" },
+     { id: 6, imgUrl: "/images/pg_admits/36.png" },
     { id: 2, imgUrl: "/images/pg_admits/18.png" },
     { id: 3, imgUrl: "/images/pg_admits/20.png" },
     { id: 5, imgUrl: "/images/pg_admits/26.png" },
+    { id: 8, imgUrl: "/images/pg_admits/43.png" },
     { id: 4, imgUrl: "/images/pg_admits/25.png" },
+
+    { id: 10, imgUrl: "/images/pg_admits/46.png" },
     { id: 7, imgUrl: "/images/pg_admits/37.png" },
     
    
      // Fixed duplicated ID 5
-    { id: 8, imgUrl: "/images/pg_admits/38.png" }, // Fixed duplicated ID 6
+    
   ];
 
   return (
