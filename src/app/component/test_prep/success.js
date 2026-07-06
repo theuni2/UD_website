@@ -110,7 +110,7 @@ export default function Success() {
           >
             <Star size={14} className="fill-[#0056b3] text-[#0056b3]" />
             <span className="text-[10px] font-black uppercase tracking-[0.3em] text-[#0056b3]">
-              The AcademiX Hall of Fame
+              Results 
             </span>
           </motion.div>
           
@@ -119,8 +119,8 @@ export default function Success() {
             whileInView={{ opacity: 1, y: 0 }}
             className="text-6xl md:text-8xl font-black text-gray-900 leading-[0.85] tracking-tighter mb-8"
           >
-            Results that <br />
-            <span className="text-[#0056b3]">Define Futures.</span>
+            Hall of Fame <br />
+            <span className="text-[#0056b3]">Testimonials</span>
           </motion.h2>
           
           <motion.p 

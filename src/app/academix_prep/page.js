@@ -15,7 +15,7 @@ export default function Page() {
 <Hero/>
 <WhyRequired/>
 <LuxuryWhyUs/>
-<Programs/>
+{/* <Programs/> */}
 <Tutors/>
 <Success/>
 <Footer/>
