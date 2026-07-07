@@ -6,13 +6,13 @@ import { Globe, GraduationCap, lineChart, Lightbulb } from "lucide-react";
 const reasons = [
   {
     title: "Global University Entry",
-    desc: "Exams like LSAT and UCAT are the primary gatekeepers for top-tier Law and Medical schools in the UK, US, and Australia. Without specialized prep, the baseline is rarely enough.",
+    desc: "Exams like LSAT and UCAT are the primary gatekeepers for top tier Law and Medical schools in the UK, US, and Australia. Without specialized prep, the baseline is rarely enough.",
     img: "https://images.unsplash.com/photo-1492538368677-f6e0afe31dcc?q=80&w=2070&auto=format&fit=crop",
     icon: <Globe className="w-6 h-6 text-[#0056b3]" />
   },
   {
     title: "The '5' Standard",
-    desc: "In AP and IB, scoring a '5' or '7' isn't just a grade—it's college credit. Our students save thousands in tuition by testing out of introductory college courses.",
+    desc: "In AP and IB, scoring a '5' or '7' isn't just a grade it's college credit. Our students save thousands in tuition by testing out of introductory college courses.",
     img: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1000",
     icon: <GraduationCap className="w-6 h-6 text-[#FACC15]" />
   },

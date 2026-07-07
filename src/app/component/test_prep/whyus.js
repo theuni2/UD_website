@@ -133,9 +133,9 @@ const features = [
     icon: <Target className="w-6 h-6 text-yellow-600" />,
     className: "md:col-span-1 bg-[#FACC15]/5 border border-[#FACC15]/20",
   },
-  {
+ {
     title: "Specialized Curriculum",
-    desc: "Exam-specific courses for AP, IB, IGCSE, LSAT, UCAT, and Olympiads—tailored to you.",
+    desc: "Exam-specific courses for AP, IB, IGCSE, ISC, TMUA, ESAT, UCAT, LNAT, LSAT, and Olympiads tailored to you.",
     icon: <Zap className="w-6 h-6 text-[#0056b3]" />,
     className: "md:col-span-2 bg-white border border-gray-100 shadow-[0_20px_50px_rgba(0,0,0,0.04)]",
   },
