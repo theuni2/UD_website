@@ -841,7 +841,7 @@ export default function Nav() {
         {/* Desktop Nav */}
         <nav className="hidden md:flex flex-wrap items-center text-base gap-4 lg:gap-6 relative">
           <a className="hover:text-orange-400 font-bold" href="/">Home</a>
-          <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
+          
 
           {/* Under Graduate Dropdown */}
           <div className="relative">
@@ -862,6 +862,7 @@ export default function Nav() {
           </div>
 
           <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/master_prep">Postgrad Programs</a>
+          <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
 
           {/* Study Dropdown */}
           <div className="relative">
@@ -930,7 +931,6 @@ export default function Nav() {
         <div className="md:hidden px-6 pb-4">
           <nav className="flex flex-col gap-3 text-base">
             <a className="hover:text-orange-400 font-bold" href="/">Home</a>
-            <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
 
             {/* Under Graduate Dropdown for Mobile */}
             <details className="group">
@@ -946,6 +946,8 @@ export default function Nav() {
             </details>
 
             <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/master_prep">PG Programs</a>
+                        <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
+
 
             {/* Study Dropdown for Mobile */}
             <details className="group">
