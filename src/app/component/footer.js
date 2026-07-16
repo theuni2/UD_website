@@ -570,7 +570,7 @@ export default function Footer() {
                 <li><a className="text-gray-600 hover:text-orange-400 transition-colors" href='/study/us'>🇺🇸 USA</a></li>
                 <li><a className="text-gray-600 hover:text-orange-400 transition-colors" href='/study/canada'>🇨🇦 Canada</a></li>
                 <li><a className="text-gray-600 hover:text-orange-400 transition-colors" href='/study/uk'>🇬🇧 United Kingdom</a></li>
-                <li><a className="text-gray-600 hover:text-orange-400 transition-colors" href='/study/singapore'>🇸🇬 Singapore</a></li>
+                {/* <li><a className="text-gray-600 hover:text-orange-400 transition-colors" href='/study/singapore'>🇸🇬 Singapore</a></li> */}
                 <li><a className="text-gray-600 hover:text-orange-400 transition-colors" href='/study/hongkong'>🇭🇰 Hong Kong</a></li>
                 <li><a className="text-gray-600 hover:text-orange-400 transition-colors" href='/study/china'>🇨🇳 China</a></li>
                 <li className="pt-1 text-gray-400 font-semibold text-xs border-t border-gray-200 mt-1">EUROPE</li>

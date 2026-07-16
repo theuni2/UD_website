@@ -878,7 +878,7 @@ export default function Nav() {
                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/us">🇺🇸 Study in USA</a>
                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/canada">🇨🇦 Study in Canada</a>
                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/hongkong">🇭🇰 Study in Hong Kong</a>
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/singapore">🇸🇬 Study in Singapore</a>
+                {/* <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/singapore">🇸🇬 Study in Singapore</a> */}
                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/uk">🇬🇧 Study in United Kingdom</a>
                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/china">🇨🇳 Study in China</a>
 
@@ -959,7 +959,7 @@ export default function Nav() {
                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/usa">🇺🇸 USA</a>
                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/canada">🇨🇦 Canada</a>
                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/hongkong">🇭🇰 Hong Kong</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/singapore">🇸🇬 Singapore</a>
+                {/* <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/singapore">🇸🇬 Singapore</a> */}
                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/uk">🇬🇧 United Kingdom</a>
                 <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/china">🇨🇳 China</a>
 
