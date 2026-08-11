@@ -398,7 +398,7 @@ export default function LuxuryHero() {
               href="/contact" 
               className="group px-14 py-5 bg-[#0056b3] text-white font-black rounded-2xl shadow-[0_20px_40px_-10px_rgba(0,86,179,0.4)] hover:bg-black transition-all hover:-translate-y-1 active:scale-95 flex items-center gap-2"
             >
-              <Plus className="w-4 h-4" /> Book Free Demo 
+              <Plus className="w-4 h-4" /> Book Demo 
             </Link>
           </motion.div>
 

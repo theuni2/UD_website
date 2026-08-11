@@ -142,7 +142,7 @@ export default function Hero() {
               style={glowPulseStyle} 
               className="text-white text-center font-medium bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] border-0 py-3 px-8 focus:outline-none hover:opacity-95 rounded-xl text-lg transition-all transform hover:scale-[1.01]"
             >
-              Book Free Consultation
+              Book Consultation
             </Link>
 
             <p className="text-xs text-center text-gray-500 mt-4">

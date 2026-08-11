@@ -304,7 +304,7 @@ export default function Hero() {
                 onClick={handleOpenPopup}
                 className="inline-flex items-center justify-center text-gray-700 bg-gray-100 border-2 border-blue-600 rounded-xl py-2 px-6 text-lg hover:bg-gradient-to-r hover:from-blue-50 hover:to-white transform transition-all active:scale-95 w-full sm:w-auto font-medium shadow-sm"
               >
-                Get Free Guide
+                Get Guide
               </button>
             </div>
 

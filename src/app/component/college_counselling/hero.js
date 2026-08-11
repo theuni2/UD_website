@@ -234,7 +234,7 @@ export default function Hero() {
               href="/contact" 
               className="text-white text-center font-semibold bg-gradient-to-r from-[#3B4CCA] via-[#5A14B5] to-[#6A0DAD] py-4 px-8 focus:outline-none rounded-2xl text-lg shadow-[0_4px_20px_rgba(90,20,181,0.4)] hover:shadow-[0_4px_30px_rgba(90,20,181,0.6)] transition-all transform hover:scale-[1.02] active:scale-[0.98]"
             >
-              Book Free Consultation
+              Book Consultation
             </Link>
 
             <p className="text-xs text-center text-gray-500 mt-4 font-medium tracking-wide">
