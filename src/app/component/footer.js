@@ -560,6 +560,9 @@ export default function Footer() {
                 <li>
                   <a className="text-[#3B4CCA] hover:text-orange-400 font-semibold transition-colors" href='/master_prep'>Postgrad Programs</a>
                 </li>
+                <li>
+                  <a className="text-[#3B4CCA] hover:text-orange-400 font-semibold transition-colors" href='/job-readiness'>Job Readiness</a>
+                </li>
               </nav>
             </div>
             

@@ -1288,6 +1288,7 @@ export default function Page() {
                 <option>Test Preparation</option>
                 <option>Psychometric Test</option>
                 <option>Boarding School Admissions</option>
+                <option>Job Readiness</option>
                 <option>All</option>
                 <option>Other</option>
               </select>

@@ -862,6 +862,7 @@ export default function Nav() {
           </div>
 
           <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/master_prep">Postgrad Programs</a>
+          <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/job-readiness">Job Readiness</a>
           <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
 
           {/* Study Dropdown */}
@@ -946,7 +947,8 @@ export default function Nav() {
             </details>
 
             <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/master_prep">PG Programs</a>
-                        <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
+            <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/job-readiness">Job Readiness</a>
+            <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
 
 
             {/* Study Dropdown for Mobile */}
