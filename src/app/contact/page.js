@@ -1350,30 +1350,20 @@ export default function Page() {
               </h2>
 
               <p className="text-gray-700 mb-6 text-center text-sm leading-relaxed">
-                🎓 <strong>You’re on the Waitlist!</strong>
+                Team will reach out to you shortly. Our previous community is currently full. Please join our new community to receive regular updates, opportunities, and important announcements from us.
                 <br /><br />
-                📅 <strong>Next Step:</strong> Book your 1:1 session directly using the link below, and join our WhatsApp group for early updates and bonus resources.
+                We look forward to having you in our new community!
               </p>
 
               <div className="flex flex-col gap-3">
-                {/* Booking CTA */}
-                {/* <a
-                  href="https://zbooking.in/4W9z8"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full text-center bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] text-white font-medium px-6 py-3 rounded-xl shadow-lg hover:scale-105 transition"
-                >
-                  📅 Book Your Consultation Slot
-                </a> */}
-
                 {/* WhatsApp Group CTA */}
                 <a
-                  href="https://chat.whatsapp.com/EAKODY0LEBm0hc8qSnoNFL"
+                  href="https://chat.whatsapp.com/I1uH8uAx1fVCSeAgAxZ0B8?s=cl&p=i&mlu=4&ilr=4"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full text-center bg-gradient-to-r from-green-500 to-green-600 text-white font-medium px-6 py-3 rounded-xl shadow-lg hover:scale-105 transition"
+                  className="w-full text-center bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold px-6 py-3 rounded-xl shadow-lg hover:scale-105 transition"
                 >
-                  💬 Join WhatsApp Group
+                  💬 Join New WhatsApp Community
                 </a>
               </div>
             </motion.div>

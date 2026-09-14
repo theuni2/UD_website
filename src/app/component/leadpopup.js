@@ -9,7 +9,7 @@
 // //   useEffect(() => {
 // //     // Check if user has already interacted with the popup before showing it
 // //     const hasInteracted = localStorage.getItem('lead_popup_interacted');
-    
+
 // //     if (!hasInteracted) {
 // //       // Delay showing the popup by 4 seconds so it's not jarring
 // //       const timer = setTimeout(() => {
@@ -70,13 +70,13 @@
 
 //   return (
 //     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm transition-opacity duration-300">
-      
+
 //       {/* Backdrop click to close */}
 //       <div className="absolute inset-0" onClick={handleClose} />
 
 //       {/* Popup Container */}
 //       <div className="relative w-full max-w-md transform overflow-hidden rounded-2xl bg-white p-6 text-left align-middle shadow-2xl transition-all duration-300 border border-slate-100">
-        
+
 //         {/* Close Button */}
 //         <button 
 //           onClick={handleClose}
@@ -127,7 +127,7 @@
 //                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
 //                 />
 //               </div>
-              
+
 //               <div>
 //                 <label className="block text-xs font-semibold text-slate-600 uppercase tracking-wider mb-1">Email Address</label>
 //                 <input 
@@ -840,7 +840,7 @@
 //               exit={{ scale: 0.9, opacity: 0 }}
 //             >
 //               <button onClick={handleCloseAll} className="absolute top-4 right-4 text-gray-400 hover:text-gray-700 text-lg">✖</button>
-              
+
 //               <h2 className="text-xl font-semibold mb-2">Download Your Free Guide</h2>
 //               <p className="text-sm text-gray-600 mb-6">Enter your details to register and claim your resource instantly.</p>
 
@@ -951,13 +951,13 @@ export default function LeadPopup({ isOpen, onClose, level }) {
 
 
 
-    const undergradLink = "https://drive.google.com/file/d/12ZwuYtoxZenjArRTuB1KulhAHAkP1vGq/view?usp=sharing"; 
+    const undergradLink = "https://drive.google.com/file/d/12ZwuYtoxZenjArRTuB1KulhAHAkP1vGq/view?usp=sharing";
     const mastersLink = "https://drive.google.com/file/d/1T87XEpxP2zlpPcZrmXlrOptghvVGHMvn/view?usp=sharing";
     const selectedLink = studentTrack === "undergrad" ? undergradLink : mastersLink;
 
     const formData = new FormData();
     formData.append("First Name", name);
-    formData.append("Last Name", "Prospect"); 
+    formData.append("Last Name", "Prospect");
     formData.append("Email", email);
     formData.append("Phone", phoneValue);
     formData.append("Company", "Uni Discovery");
@@ -965,8 +965,8 @@ export default function LeadPopup({ isOpen, onClose, level }) {
     formData.append("Lead Source", "Website Popup Form");
 
     // Dynamic CRM custom mappings (LEADCF3 = Grade field)
-    formData.append("LEADCF3", studentTrack === "undergrad" ? "Undergraduate Track" : "Masters Track"); 
-    formData.append("LEADCF2", studentTrack === "undergrad" ? "Profile Building" : "College Admissions"); 
+    formData.append("LEADCF3", studentTrack === "undergrad" ? "Undergraduate Track" : "Masters Track");
+    formData.append("LEADCF2", studentTrack === "undergrad" ? "Profile Building" : "College Admissions");
 
     // Zoho hidden authentication keys
     formData.append("xnQsjsdp", "700024531e8bd49eeda61842c35ade4a3f32c8cb97adeb74c03e50b09bf95327");
@@ -1021,7 +1021,7 @@ export default function LeadPopup({ isOpen, onClose, level }) {
   return (
     <AnimatePresence>
       {(isOpen || showSuccess) && (
-        <motion.div 
+        <motion.div
           className="fixed inset-0 flex items-center justify-center bg-black/60 backdrop-blur-sm z-50"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -1029,14 +1029,14 @@ export default function LeadPopup({ isOpen, onClose, level }) {
         >
           {!showSuccess ? (
             /* POPUP FORM CARD */
-            <motion.div 
+            <motion.div
               className="bg-white rounded-2xl p-8 relative w-full max-w-md shadow-2xl border border-gray-200 mx-4 text-gray-900"
               initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.9, opacity: 0 }}
             >
               <button onClick={handleCloseAll} className="absolute top-4 right-4 text-gray-400 hover:text-gray-700 text-lg">✖</button>
-              
+
               <h2 className="text-xl font-semibold mb-2">Download Your Free Guide</h2>
               <p className="text-sm text-gray-600 mb-6">Enter your details to register and claim your resource instantly.</p>
 
@@ -1075,27 +1075,27 @@ export default function LeadPopup({ isOpen, onClose, level }) {
             </motion.div>
           ) : (
             /* SUCCESS CONFIRMATION CARD */
-            <motion.div 
+            <motion.div
               className="bg-white rounded-2xl p-8 relative w-96 shadow-2xl border border-gray-200 text-center text-gray-900 mx-4"
               initial={{ scale: 0.8 }}
               animate={{ scale: 1 }}
             >
               <button onClick={handleCloseAll} className="absolute top-4 right-4 text-gray-400 hover:text-gray-700 text-lg">✖</button>
               <div className="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-green-100 text-green-600 text-2xl mb-4">✔</div>
-              
-              <h2 className="text-2xl font-bold mb-3">Check Your Inbox! 📩</h2>
+
+              <h2 className="text-2xl font-bold mb-3">Thank You 🎉</h2>
               <p className="text-gray-600 mb-6 text-sm leading-relaxed">
-                Your free blueprint guide **has been successfully sent to your email address**. Please check your inbox (and spam folder) to claim it.<br/><br/>
-                Our team will reach out for your 1:1 session with the founder soon. Join our community for early updates!
+                Please check your email for the guide. <br /><br />Our previous community is currently full. Please join our new community to receive regular updates, opportunities, and important announcements from us.<br /><br />
+                We look forward to having you in our new community!
               </p>
-              
-              <a 
-                href="https://chat.whatsapp.com/EAKODY0LEBm0hc8qSnoNFL" 
-                target="_blank" 
+
+              <a
+                href="https://chat.whatsapp.com/I1uH8uAx1fVCSeAgAxZ0B8?s=cl&p=i&mlu=4&ilr=4"
+                target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block w-full bg-gradient-to-r from-green-400 to-green-600 text-white font-medium py-3 rounded-xl shadow-lg transition hover:scale-102"
+                className="inline-block w-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold py-3 rounded-xl shadow-lg transition hover:scale-102"
               >
-                Join WhatsApp Group
+                Join New WhatsApp Community
               </a>
             </motion.div>
           )}

@@ -1,10 +1,11 @@
 'use client';
 
-import React, { useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import 'intl-tel-input/build/css/intlTelInput.css';
 import emailjs from '@emailjs/browser';
 
 export default function Form() {
+  const [submitted, setSubmitted] = useState(false);
   const phoneRef = useRef(null);
   const formRef = useRef(null);
 
@@ -37,8 +38,7 @@ export default function Form() {
       .then(
         (result) => {
           console.log(result.text);
-          alert('Message sent successfully!');
-          formRef.current.reset();
+          setSubmitted(true);
         },
         (error) => {
           console.log(error.text);
@@ -51,20 +51,39 @@ export default function Form() {
     <div className="bg-white">
       <section className="text-gray-600 body-font">
         <div className="container px-4 sm:px-6 md:px-10 lg:px-24 py-12 mx-auto">
-          <div className="text-center mb-10">
-            <h1 className="text-2xl sm:text-3xl font-medium text-gray-900 mb-4">
-              Schedule a 1:1 meeting with a Uni Discovery Advisor and take the first step toward your dream university journey.
-            </h1>
-            <p className="leading-relaxed text-base text-gray-600">
-              Book a FREE consultation now and receive personalized advice tailored to your admission goals.
-            </p>
-          </div>
+          {submitted ? (
+            <div className="max-w-xl mx-auto bg-white border-2 border-green-500 rounded-3xl p-8 text-center shadow-xl">
+              <div className="w-14 h-14 mx-auto flex items-center justify-center rounded-full bg-green-100 text-green-600 text-2xl mb-4">✔</div>
+              <h2 className="text-2xl font-bold text-gray-900 mb-3">Thank You 🎉</h2>
+              <p className="text-gray-700 mb-6 text-sm leading-relaxed">
+                Our previous community is currently full. Please join our new community to receive regular updates, opportunities, and important announcements from us.<br/><br/>
+                We look forward to having you in our new community!
+              </p>
+              <a
+                href="https://chat.whatsapp.com/I1uH8uAx1fVCSeAgAxZ0B8?s=cl&p=i&mlu=4&ilr=4"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block w-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold py-3 px-6 rounded-xl shadow-lg transition hover:scale-105 text-center"
+              >
+                💬 Join New WhatsApp Community
+              </a>
+            </div>
+          ) : (
+            <>
+              <div className="text-center mb-10">
+                <h1 className="text-2xl sm:text-3xl font-medium text-gray-900 mb-4">
+                  Schedule a 1:1 meeting with a Uni Discovery Advisor and take the first step toward your dream university journey.
+                </h1>
+                <p className="leading-relaxed text-base text-gray-600">
+                  Book a FREE consultation now and receive personalized advice tailored to your admission goals.
+                </p>
+              </div>
 
-          <form
-            ref={formRef}
-            onSubmit={sendEmail}
-            className="w-full max-w-2xl mx-auto p-6 sm:p-8 border-2 border-gray-300 rounded-3xl shadow-lg"
-          >
+              <form
+                ref={formRef}
+                onSubmit={sendEmail}
+                className="w-full max-w-2xl mx-auto p-6 sm:p-8 border-2 border-gray-300 rounded-3xl shadow-lg"
+              >
             <div className="flex flex-wrap -mx-2 mb-4">
               {/* Name */}
               <div className="w-full sm:w-1/2 px-2 mb-4">
@@ -176,6 +195,8 @@ export default function Form() {
               </button>
             </div>
           </form>
+            </>
+          )}
         </div>
       </section>
     </div>
