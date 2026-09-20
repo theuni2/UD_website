@@ -1095,7 +1095,17 @@ export default function LeadPopup({ isOpen, onClose, level }) {
                 rel="noopener noreferrer"
                 className="inline-block w-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold py-3 rounded-xl shadow-lg transition hover:scale-102"
               >
-                Join New WhatsApp Community
+                Join New UG WhatsApp Community
+              </a>
+               <br/>
+               <br/>
+              <a
+                href="https://chat.whatsapp.com/BXyEP4bur015xDPD25n8ps"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block w-full bg-gradient-to-r from-green-500 to-emerald-600 text-white font-semibold py-3 rounded-xl shadow-lg transition hover:scale-102"
+              >
+                Join PG WhatsApp Community
               </a>
             </motion.div>
           )}
