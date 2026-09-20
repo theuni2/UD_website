@@ -509,7 +509,7 @@ export default function Footer() {
             {/* Beautiful WhatsApp Communities */}
             <div className="flex flex-col gap-3 w-full max-w-[280px] mx-auto md:mx-0 mt-4">
               <a 
-                href="https://chat.whatsapp.com/EAKODY0LEBm0hc8qSnoNFL?mode=gi_t" 
+                href="https://chat.whatsapp.com/I1uH8uAx1fVCSeAgAxZ0B8?s=cl&p=i&mlu=4&ilr=4" 
                 target="_blank" 
                 rel="noreferrer"
                 className="group flex items-center justify-center gap-2.5 text-xs font-bold text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 py-3 px-4 rounded-xl transition-all duration-300 transform hover:-translate-y-0.5 shadow-md hover:shadow-lg"
