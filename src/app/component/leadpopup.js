@@ -953,7 +953,10 @@ export default function LeadPopup({ isOpen, onClose, level }) {
 
     const undergradLink = "https://drive.google.com/file/d/12ZwuYtoxZenjArRTuB1KulhAHAkP1vGq/view?usp=sharing";
     const mastersLink = "https://drive.google.com/file/d/1T87XEpxP2zlpPcZrmXlrOptghvVGHMvn/view?usp=sharing";
+    const undergradWhatsapp = "https://chat.whatsapp.com/I1uH8uAx1fVCSeAgAxZ0B8?s=cl&p=i&mlu=4&ilr=4";
+    const mastersWhatsapp = "https://chat.whatsapp.com/L3RySp319vw6pQCSOdHvUX?s=cl&p=a&mlu=4&ilr=4";
     const selectedLink = studentTrack === "undergrad" ? undergradLink : mastersLink;
+    const selectedWhatsapp = studentTrack === "master" ? mastersWhatsapp : undergradWhatsapp;
 
     const formData = new FormData();
     formData.append("First Name", name);
@@ -996,6 +999,9 @@ export default function LeadPopup({ isOpen, onClose, level }) {
           masters_work_ex: studentTrack === "master" ? "Masters Track" : "N/A",
           service: studentTrack === "undergrad" ? "Profile Building" : "College Admissions",
           download_link: selectedLink, // Use {{download_link}} in your EmailJS template editor
+          whatsapp_link: selectedWhatsapp, // Use {{whatsapp_link}} in your EmailJS template editor
+          masters_whatsapp_link: mastersWhatsapp,
+          undergrad_whatsapp_link: undergradWhatsapp,
         },
         "pKw9md76NO9BmXPcI"
       );
