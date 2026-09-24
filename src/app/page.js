@@ -25,23 +25,25 @@ export default function Home() {
   const [selectedLevel, setSelectedLevel] = useState("undergrad");
   return (
     <div className="bg-white">
-<Nav/>
-<Hero/>
-<ProgramsAndContinents/>
-<Wwer/>
-<Founder/>
-<Ourservice/>
-<College/>
-<Coreteam/>
-<Stats/>
-<Patnership/>
-<WallOfLove/>
-<LeadPopup 
-        isOpen={popupOpen} 
-        onClose={() => setPopupOpen(false)} 
-        level={selectedLevel} 
-      />
-<Footer/>
+      <Nav/>
+      <main>
+        <Hero/>
+        <ProgramsAndContinents/>
+        <Wwer/>
+        <Founder/>
+        <Ourservice/>
+        <College/>
+        <Coreteam/>
+        <Stats/>
+        <Patnership/>
+        <WallOfLove/>
+        <LeadPopup 
+          isOpen={popupOpen} 
+          onClose={() => setPopupOpen(false)} 
+          level={selectedLevel} 
+        />
+      </main>
+      <Footer/>
     </div>
   );
 }

@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "file": "src/app/academix_prep/page.js",
+    "route": "src/app/academix_prep",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 2,
+    "file": "src/app/admission/page.js",
+    "route": "src/app/admission",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 3,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 7,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 3,
+    "file": "src/app/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student/page.js",
+    "route": "src/app/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student",
+    "title": "How to Study Medicine in the UK as an Indian Student: 2026 Admissions Guide",
+    "description": "A complete, strategic blueprint for Indian students aiming for UK medical schools. Learn about UCAT cut-offs, CBSE/IB requirements, clinical work experience, and the UCAS timeline.",
+    "h1": [
+      "// How to Study Medicine in the UK as an Indian Student: The Complete 2026 Blueprint //",
+      "How to Study Medicine in the UK as an Indian Student: The Complete 2026 Blueprint"
+    ],
+    "h2Count": 12,
+    "hasSchema": false,
+    "hasCanonical": true,
+    "imgTotal": 2,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 4,
+    "file": "src/app/blogs/ib-vs-cbse-which-is-better-board-selection-india/page.js",
+    "route": "src/app/blogs/ib-vs-cbse-which-is-better-board-selection-india",
+    "title": "IB vs CBSE vs IGCSE: Which Board is Better for Indian Students? (2026)",
+    "description": "An honest, data-driven comparison of IB, CBSE, and IGCSE boards for Indian parents. Discover which curriculum fits your child",
+    "h1": [
+      "IB vs CBSE vs IGCSE: Which Board Should You Choose for Your Child?"
+    ],
+    "h2Count": 5,
+    "hasSchema": false,
+    "hasCanonical": true,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 5,
+    "file": "src/app/blogs/uk-university-admissions-for-indian-students-guide/page.js",
+    "route": "src/app/blogs/uk-university-admissions-for-indian-students-guide",
+    "title": "UK University Admissions for Indian Students: The Complete 2026 Guide",
+    "description": "A comprehensive, step-by-step guide on navigating UCAS, predicted grades, personal statements, and deadlines for Indian students aiming for top UK universities in 2026.",
+    "h1": [
+      "// How Indian Students Can Get Into a UK University: A Complete 2026 Guide //",
+      "How Indian Students Can Get Into a UK University: A Complete 2026 Guide"
+    ],
+    "h2Count": 12,
+    "hasSchema": false,
+    "hasCanonical": true,
+    "imgTotal": 2,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 6,
+    "file": "src/app/boardingschool/singapore/page.js",
+    "route": "src/app/boardingschool/singapore",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Boarding Schools in Singapore"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 7,
+    "file": "src/app/boardingschool/switzerland/page.js",
+    "route": "src/app/boardingschool/switzerland",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Boarding Schools in Switzerland"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 8,
+    "file": "src/app/boardingschool/uk/page.js",
+    "route": "src/app/boardingschool/uk",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Boarding Schools in the United Kingdom"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 9,
+    "file": "src/app/book-a-session/page.js",
+    "route": "src/app/book-a-session",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 10,
+    "file": "src/app/career/ai/page.js",
+    "route": "src/app/career/ai",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Artificial Intelligence Admission Counselling"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 11,
+    "file": "src/app/career/business_management/page.js",
+    "route": "src/app/career/business_management",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Business Management Admission Counselling"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 12,
+    "file": "src/app/career/cybersecurity/page.js",
+    "route": "src/app/career/cybersecurity",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Cyber Security Admission Counselling"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 13,
+    "file": "src/app/career/ds/page.js",
+    "route": "src/app/career/ds",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Data Science Admission Counselling"
+    ],
+    "h2Count": 5,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 14,
+    "file": "src/app/career/economics/page.js",
+    "route": "src/app/career/economics",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Economics Admission Counselling – Top Global Universities"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 15,
+    "file": "src/app/career/engineering/page.js",
+    "route": "src/app/career/engineering",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Engineering Admission Counselling – Top Global Universities"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 16,
+    "file": "src/app/career/it/page.js",
+    "route": "src/app/career/it",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Information Technology Admission Counselling"
+    ],
+    "h2Count": 5,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 17,
+    "file": "src/app/career/maths/page.js",
+    "route": "src/app/career/maths",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Mathematics"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 18,
+    "file": "src/app/career/medical/page.js",
+    "route": "src/app/career/medical",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Medicine Admission Counselling"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 19,
+    "file": "src/app/career/ml/page.js",
+    "route": "src/app/career/ml",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Machine Learning Admission Counselling"
+    ],
+    "h2Count": 5,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 20,
+    "file": "src/app/contact/page.js",
+    "route": "src/app/contact",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "// Career Exploration and Personal Development with Uni Discovery //",
+      "Career Exploration and Personal Development with Uni Discovery",
+      "Career Exploration and Personal Development with Uni Discovery",
+      "// Career Exploration and Personal Development with Uni Discovery //",
+      "// Career Exploration and Personal Development with Uni Discovery //",
+      "Career Exploration and Personal Development with Uni Discovery"
+    ],
+    "h2Count": 11,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 21,
+    "file": "src/app/counselling/page.js",
+    "route": "src/app/counselling",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 22,
+    "file": "src/app/courses/page.js",
+    "route": "src/app/courses",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 23,
+    "file": "src/app/essay/page.js",
+    "route": "src/app/essay",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Seek Help from Online Essay Writing Guidance for University Admission Globally"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 24,
+    "file": "src/app/faq/page.js",
+    "route": "src/app/faq",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 25,
+    "file": "src/app/job-readiness/page.js",
+    "route": "src/app/job-readiness",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "What Direct to Job Readiness"
+    ],
+    "h2Count": 6,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 15,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 26,
+    "file": "src/app/master_prep/page.js",
+    "route": "src/app/master_prep",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 27,
+    "file": "src/app/page.js",
+    "route": "src/app",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 28,
+    "file": "src/app/profile_building/page.js",
+    "route": "src/app/profile_building",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "NONE"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 29,
+    "file": "src/app/psychometric/page.js",
+    "route": "src/app/psychometric",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Psychometric Test for Students"
+    ],
+    "h2Count": 6,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 30,
+    "file": "src/app/study/canada/page.js",
+    "route": "src/app/study/canada",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in Canada"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 31,
+    "file": "src/app/study/china/page.js",
+    "route": "src/app/study/china",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in China"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 32,
+    "file": "src/app/study/france/page.js",
+    "route": "src/app/study/france",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in France"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 33,
+    "file": "src/app/study/germany/page.js",
+    "route": "src/app/study/germany",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in Germany"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 34,
+    "file": "src/app/study/hongkong/page.js",
+    "route": "src/app/study/hongkong",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in Hong Kong"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 35,
+    "file": "src/app/study/spain/page.js",
+    "route": "src/app/study/spain",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in Spain"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 36,
+    "file": "src/app/study/switzerland/page.js",
+    "route": "src/app/study/switzerland",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in Switzerland"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 37,
+    "file": "src/app/study/uk/page.js",
+    "route": "src/app/study/uk",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Study in the United Kingdom"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 38,
+    "file": "src/app/study/us/page.js",
+    "route": "src/app/study/us",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "// Study in the USA //",
+      "Study in the USA"
+    ],
+    "h2Count": 6,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 5,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 39,
+    "file": "src/app/summer_pro/creative_problem_solving/page.js",
+    "route": "src/app/summer_pro/creative_problem_solving",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Creative Problem Solving Summer Course"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 40,
+    "file": "src/app/summer_pro/digital_marketing/page.js",
+    "route": "src/app/summer_pro/digital_marketing",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Digital Marketing Summer Programme"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 41,
+    "file": "src/app/summer_pro/entrepreneur/page.js",
+    "route": "src/app/summer_pro/entrepreneur",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "// Entrepreneurship Summer Course //",
+      "Entrepreneurship Summer Course"
+    ],
+    "h2Count": 7,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 2,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 42,
+    "file": "src/app/summer_pro/interview/page.js",
+    "route": "src/app/summer_pro/interview",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "University Interview Skills Programme"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 43,
+    "file": "src/app/summer_pro/leadership/page.js",
+    "route": "src/app/summer_pro/leadership",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Leadership Summer Programme"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 1,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 44,
+    "file": "src/app/summer_pro/page.js",
+    "route": "src/app/summer_pro",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Top Global Summer Programmes"
+    ],
+    "h2Count": 2,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 3,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 45,
+    "file": "src/app/test-prep/page.js",
+    "route": "src/app/test-prep",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "// Prepare for Global Entrance Exams //",
+      "Ace Your Global{\" \"} Entrance Exams"
+    ],
+    "h2Count": 4,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 0,
+    "imgNoAltCount": 0
+  },
+  {
+    "id": 46,
+    "file": "src/app/workshop/page.js",
+    "route": "src/app/workshop",
+    "title": "NONE (Inherits root layout: My Website)",
+    "description": "NONE (Inherits root layout: My Next.js Website)",
+    "h1": [
+      "Hands-On Skill Building Workshop"
+    ],
+    "h2Count": 0,
+    "hasSchema": false,
+    "hasCanonical": false,
+    "imgTotal": 6,
+    "imgNoAltCount": 0
+  }
+]

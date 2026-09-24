@@ -158,10 +158,10 @@ export default function Ourservice() {
                 </p>
                 <div className="text-center">
                   <a
-                    className="text-indigo-500 inline-flex items-center mt-3"
-                    href="/profile_building"
+                    className="text-indigo-500 inline-flex items-center mt-3 font-medium"
+                    href="/profile-building"
                   >
-                    Learn More
+                    Explore Profile Building
                     <svg
                       fill="none"
                       stroke="currentColor"
@@ -196,10 +196,10 @@ export default function Ourservice() {
                 </p>
                 <div className="text-center">
                   <a
-                    className="text-indigo-500 inline-flex items-center mt-3"
+                    className="text-indigo-500 inline-flex items-center mt-3 font-medium"
                     href="/counselling"
                   >
-                    Learn More
+                    Explore College Counselling
                     <svg
                       fill="none"
                       stroke="currentColor"
@@ -234,10 +234,10 @@ export default function Ourservice() {
                 </p>
                 <div className="text-center">
                   <a
-                    className="text-indigo-500 inline-flex items-center mt-3"
+                    className="text-indigo-500 inline-flex items-center mt-3 font-medium"
                     href="/test-prep"
                   >
-                    Learn More
+                    Explore Test Preparation
                     <svg
                       fill="none"
                       stroke="currentColor"
@@ -272,10 +272,10 @@ export default function Ourservice() {
                 </p>
                 <div className="text-center">
                   <a
-                    className="text-indigo-500 inline-flex items-center mt-3"
+                    className="text-indigo-500 inline-flex items-center mt-3 font-medium"
                     href="/psychometric-test"
                   >
-                    Learn More
+                    Explore Psychometric Test
                     <svg
                       fill="none"
                       stroke="currentColor"
@@ -311,10 +311,10 @@ Essay, SOP, LOR
                 </p>
                 <div className="text-center">
                   <a
-                    className="text-indigo-500 inline-flex items-center mt-3"
+                    className="text-indigo-500 inline-flex items-center mt-3 font-medium"
                     href="/essay"
                   >
-                    Learn More
+                    Explore Essay & SOP Guidance
                     <svg
                       fill="none"
                       stroke="currentColor"
@@ -350,10 +350,10 @@ Interview Preparation
                 </p>
                 <div className="text-center">
                   <a
-                    className="text-indigo-500 inline-flex items-center mt-3"
+                    className="text-indigo-500 inline-flex items-center mt-3 font-medium"
                     href="/summer_pro/interview"
                   >
-                    Learn More
+                    Explore Interview Prep
                     <svg
                       fill="none"
                       stroke="currentColor"

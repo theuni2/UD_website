@@ -542,10 +542,11 @@ export default function Footer() {
               <h2 className="title-font text-gray-900 tracking-widest text-sm mb-4 font-bold uppercase">Undergrad</h2>
               <nav className="list-none mb-10 flex flex-col gap-2">
                 <li>
-                  <a className="text-gray-600 hover:text-orange-400 transition-colors" href='/profile_building'>Profile Building</a>
-                </li>
-                <li>
                   <a className="text-gray-600 hover:text-orange-400 transition-colors" href='/counselling'>College Counselling</a>
+                </li>
+
+                <li>
+                  <a className="text-gray-600 hover:text-orange-400 transition-colors" href='/profile-building'>Profile Building</a>
                 </li>
                 <li>
                   <a className="text-[#3B4CCA] hover:text-orange-400 font-semibold transition-colors" href='/admission'>Our Admits</a>
@@ -558,7 +559,7 @@ export default function Footer() {
               <h2 className="title-font text-gray-900 tracking-widest text-sm mb-4 font-bold uppercase">Post Graduate</h2>
               <nav className="list-none mb-10 flex flex-col gap-2">
                 <li>
-                  <a className="text-[#3B4CCA] hover:text-orange-400 font-semibold transition-colors" href='/master_prep'>Postgrad Programs</a>
+                  <a className="text-[#3B4CCA] hover:text-orange-400 font-semibold transition-colors" href='/masters-admissions'>Masters & MBA Admissions</a>
                 </li>
                 <li>
                   <a className="text-[#3B4CCA] hover:text-orange-400 font-semibold transition-colors" href='/job-readiness'>Job Readiness</a>
@@ -613,13 +614,13 @@ export default function Footer() {
                   <path d="M16.002 2.001c-7.74 0-14 6.26-14 14 0 2.48.645 4.93 1.87 7.08L2 30l6.99-1.83c2.04 1.12 4.33 1.71 6.75 1.71 7.74 0 14-6.26 14-14s-6.26-14-14-14zm0 25.45c-2.18 0-4.32-.6-6.18-1.74l-.44-.27-4.15 1.09 1.11-4.03-.29-.46c-1.16-1.84-1.78-3.96-1.78-6.11 0-6.29 5.12-11.41 11.41-11.41 6.29 0 11.41 5.12 11.41 11.41s-5.12 11.41-11.41 11.41zm6.39-8.56c-.35-.17-2.04-1.01-2.36-1.12-.31-.11-.54-.17-.76.17s-.87 1.12-1.06 1.35c-.2.23-.39.25-.73.08-.35-.17-1.47-.54-2.8-1.72-1.03-.92-1.73-2.06-1.93-2.41s-.02-.54.15-.71c.15-.15.35-.39.52-.59.17-.2.23-.35.35-.58.11-.23.06-.43-.03-.6-.08-.17-.76-1.84-1.04-2.51-.27-.65-.55-.56-.76-.57-.2-.01-.43-.01-.66-.01s-.6.09-.91.43c-.31.34-1.2 1.17-1.2 2.84s1.23 3.29 1.41 3.52c.17.23 2.42 3.7 5.87 5.19.82.35 1.46.56 1.96.71.82.26 1.56.22 2.14.13.65-.1 2.04-.83 2.33-1.63.29-.79.29-1.47.2-1.63-.08-.15-.31-.23-.66-.4z"/>
                 </svg>
               </a>
-              <a className="ml-3 text-gray-50 hover:text-pink-200 transition-colors" href='https://www.instagram.com/theunidiscovery/'>
+              <a className="ml-3 text-gray-50 hover:text-pink-200 transition-colors" href='https://www.instagram.com/theunidiscovery/' aria-label="Instagram">
                 <svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" className="w-5 h-5" viewBox="0 0 24 24">
                   <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
                   <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
                 </svg>
               </a>
-              <a className="ml-3 text-gray-50 hover:text-blue-200 transition-colors" href='https://www.linkedin.com/company/88430357/'>
+              <a className="ml-3 text-gray-50 hover:text-blue-200 transition-colors" href='https://www.linkedin.com/company/88430357/' aria-label="LinkedIn">
                 <svg fill="currentColor" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="0" className="w-5 h-5" viewBox="0 0 24 24">
                   <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
                   <circle cx="4" cy="4" r="2" stroke="none"></circle>

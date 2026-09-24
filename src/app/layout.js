@@ -4,13 +4,105 @@ import "./globals.css";
 import Script from "next/script";
 
 export const metadata = {
-  title: "My Website",
-  description: "My Next.js Website",
+  metadataBase: new URL("https://www.theunidiscovery.com"),
+  title: {
+    default: "Uni Discovery | Global University Admissions & Profile Building",
+    template: "%s | Uni Discovery",
+  },
+  description:
+    "Personalized Ivy League, US, UK, and global university admissions consulting, student profile building, research mentorship, and test preparation.",
+  keywords: [
+    "University Admissions Consultant",
+    "Ivy League Admissions Guidance",
+    "Profile Building High School",
+    "US College Admissions",
+    "UK University Admissions",
+    "Oxbridge Admissions Consultant",
+    "College Counselling India",
+    "College Counselling Dubai",
+    "Research Opportunities High School",
+    "Uni Discovery",
+  ],
+  authors: [{ name: "Ananya Sachdev", url: "https://www.theunidiscovery.com" }],
+  creator: "Uni Discovery",
+  publisher: "Uni Discovery",
+  alternates: {
+    canonical: "./",
+  },
+  openGraph: {
+    title: "Uni Discovery | Global University Admissions & Profile Building",
+    description:
+      "Personalized Ivy League, US, UK, and global university admissions consulting, student profile building, research mentorship, and test preparation.",
+    url: "https://www.theunidiscovery.com",
+    siteName: "Uni Discovery",
+    images: [
+      {
+        url: "/images/hero.png",
+        width: 1200,
+        height: 630,
+        alt: "Uni Discovery - Global University Admissions & Profile Building",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Uni Discovery | Global University Admissions & Profile Building",
+    description:
+      "Personalized Ivy League, US, UK, and global university admissions consulting, student profile building, research mentorship, and test preparation.",
+    images: ["/images/hero.png"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
 };
 
 export default function RootLayout({ children }) {
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    name: "Uni Discovery",
+    url: "https://www.theunidiscovery.com",
+    logo: "https://www.theunidiscovery.com/images/Uni%20Discovery-02.png",
+    sameAs: [
+      "https://www.instagram.com/theunidiscovery/",
+      "https://www.linkedin.com/company/88430357/",
+    ],
+    description:
+      "Global university admissions counselling, student profile building, research mentorship, and career exploration.",
+    founder: {
+      "@type": "Person",
+      name: "Ananya Sachdev",
+      jobTitle: "Founder",
+      alumniOf: "Columbia University",
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: "+91-8146768347",
+      contactType: "customer service",
+      email: "info@theunidiscovery.com",
+    },
+  };
+
   return (
     <html lang="en">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema),
+          }}
+        />
+      </head>
       <body>
         {children}
 

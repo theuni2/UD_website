@@ -1,4 +1,24 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const nextConfig = {
+  async redirects() {
+    return [
+      {
+        source: '/profile_building',
+        destination: '/profile-building',
+        permanent: true,
+      },
+      {
+        source: '/master_prep',
+        destination: '/masters-admissions',
+        permanent: true,
+      },
+      {
+        source: '/academix_prep',
+        destination: '/academic-prep',
+        permanent: true,
+      },
+    ];
+  },
+};
 
 export default nextConfig;

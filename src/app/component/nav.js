@@ -832,6 +832,7 @@ export default function Nav() {
 
         {/* Hamburger Icon */}
         <button
+          aria-label="Toggle navigation menu"
           className="md:hidden text-gray-700 focus:outline-none"
           onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
         >
@@ -854,16 +855,16 @@ export default function Nav() {
 
             {isUgOpen && (
               <div className="absolute left-0 z-50 mt-2 bg-white shadow-lg rounded-xl py-2 w-56 border border-gray-200">
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/profile_building">Profile Building</a>
+                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/profile-building">Profile Building</a>
                 <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/counselling">College Counselling</a>
                 <a className="block px-4 py-2 text-[#3B4CCA] hover:bg-orange-100 font-semibold" href="/admission">Our Admits</a>
               </div>
             )}
           </div>
 
-          <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/master_prep">Postgrad Programs</a>
+          <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/masters-admissions">Postgrad Admissions</a>
           <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/job-readiness">Job Readiness</a>
-          <a className="hover:text-orange-400 font-bold" href="/academix_prep">Test Prep</a>
+          <a className="hover:text-orange-400 font-bold" href="/test-prep">Test Prep</a>
 
           {/* Study Dropdown */}
           <div className="relative">
