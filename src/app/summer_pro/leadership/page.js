@@ -134,13 +134,13 @@ export default function LeadershipSummerProgramme() {
           </ul>
         </section>
 
-        {/* How UniDiscovery Helps */}
+        {/* How Uni Discovery Helps */}
         <section className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800">
-            How UniDiscovery Supports Your Leadership Journey
+            How Uni Discovery Supports Your Leadership Journey
           </h2>
           <p className="text-gray-700 text-lg md:text-xl leading-relaxed">
-            UniDiscovery helps young leaders unlock their potential through immersive programmes, personalized mentorship, and skill-building experiences. Our curriculum ensures every participant grows into a confident, capable leader ready for the global stage.
+            Uni Discovery helps young leaders unlock their potential through immersive programmes, personalized mentorship, and skill-building experiences. Our curriculum ensures every participant grows into a confident, capable leader ready for the global stage.
           </p>
           <ul className="list-disc list-inside text-gray-700 text-lg space-y-2">
             <li>Workshops with leadership coaches and executives.</li>

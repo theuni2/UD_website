@@ -27,7 +27,7 @@ export default function EssayWritingGuidance() {
             Seek Help from Online Essay Writing Guidance for University Admission Globally
           </h1>
           <p className="mt-4 text-lg">
-            Master the art of crafting impactful admission essays with expert guidance from UniDiscovery.
+            Master the art of crafting impactful admission essays with expert guidance from Uni Discovery.
           </p>
         </div>
       </section>
@@ -42,7 +42,7 @@ export default function EssayWritingGuidance() {
           </p>
           <p>
             Essay writing is one of the most important steps in building a profile. It allows you to present 
-            your personality, ambitions, and intellectual curiosity to admission panels. With UniDiscovery’s 
+            your personality, ambitions, and intellectual curiosity to admission panels. With Uni Discovery’s 
             essay writing guidance, you can enhance your writing skills and prepare effective essays for global university admissions.
           </p>
         </div>
@@ -137,7 +137,7 @@ export default function EssayWritingGuidance() {
           Ready to Perfect Your Admission Essay?
         </h2>
         <p className="text-lg mb-8">
-          Join UniDiscovery’s Essay Writing Guidance Program and unlock your potential to impress admission panels worldwide.
+          Join Uni Discovery’s Essay Writing Guidance Program and unlock your potential to impress admission panels worldwide.
         </p>
         <a
           href="/contact"

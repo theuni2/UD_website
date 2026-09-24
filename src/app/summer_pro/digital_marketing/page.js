@@ -113,7 +113,7 @@ export default function DigitalMarketingSummerProgramme() {
               },
               {
                 title: 'Industry Certification',
-                desc: 'Receive a recognized completion certificate and internship opportunity with UniDiscovery partners.',
+                desc: 'Receive a recognized completion certificate and internship opportunity with Uni Discovery partners.',
               },
               {
                 title: 'Networking Opportunities',
@@ -135,13 +135,13 @@ export default function DigitalMarketingSummerProgramme() {
           </ul>
         </section>
 
-        {/* How UniDiscovery Helps */}
+        {/* How Uni Discovery Helps */}
         <section className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800">
             How Uni Discovery Supports Your Digital Marketing Journey
           </h2>
           <p className="text-gray-700 text-lg md:text-xl leading-relaxed">
-            UniDiscovery helps aspiring marketers achieve excellence by providing expert guidance, live workshops, and global exposure opportunities. Whether you’re a student or professional, our tailored mentoring helps you grow in the fast-paced digital industry.
+            Uni Discovery helps aspiring marketers achieve excellence by providing expert guidance, live workshops, and global exposure opportunities. Whether you’re a student or professional, our tailored mentoring helps you grow in the fast-paced digital industry.
           </p>
           <ul className="list-disc list-inside text-gray-700 text-lg space-y-2">
             <li>Guidance from certified digital marketing professionals.</li>

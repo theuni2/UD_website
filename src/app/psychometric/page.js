@@ -149,13 +149,13 @@ export default function PsychometricTest() {
           </ul>
         </section>
 
-        {/* How UniDiscovery Helps */}
+        {/* How Uni Discovery Helps */}
         <section className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800">
-            How UniDiscovery Supports Psychometric Testing
+            How Uni Discovery Supports Psychometric Testing
           </h2>
           <p className="text-gray-700 text-lg md:text-xl leading-relaxed">
-            At UniDiscovery, we guide schools, parents, and students through the entire psychometric testing journey — from choosing the right assessment
+            At Uni Discovery, we guide schools, parents, and students through the entire psychometric testing journey — from choosing the right assessment
             to understanding and applying the results. Our experts ensure the process is professional, insightful, and student-centered.
           </p>
           <ul className="list-disc list-inside text-gray-700 text-lg space-y-2">

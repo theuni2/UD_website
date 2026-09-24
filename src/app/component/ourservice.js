@@ -273,7 +273,7 @@ export default function Ourservice() {
                 <div className="text-center">
                   <a
                     className="text-indigo-500 inline-flex items-center mt-3 font-medium"
-                    href="/psychometric-test"
+                    href="/psychometric"
                   >
                     Explore Psychometric Test
                     <svg

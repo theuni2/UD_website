@@ -677,8 +677,8 @@ export default function JobReadinessPage() {
             Book a 1:1 session to audit your profile, identify target global roles, and map your 8-week path.
           </p>
 
-          <button
-            onClick={() => setPopupOpen(true)}
+          <Link
+            href="/contact"
             style={{
               animation: 'glowPulse 2s infinite',
               boxShadow: '0 0 10px rgba(106, 13, 173, 0.6)',
@@ -686,7 +686,7 @@ export default function JobReadinessPage() {
             className="inline-flex items-center justify-center text-white bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] border-0 py-3.5 px-8 rounded-xl text-lg shadow-lg transform transition-all duration-300 hover:scale-105 font-bold"
           >
             Book a 1:1 Session &rarr;
-          </button>
+          </Link>
         </div>
       </section>
 

@@ -134,13 +134,13 @@ export default function UniversityInterviewSkills() {
           </ul>
         </section>
 
-        {/* How UniDiscovery Helps */}
+        {/* How Uni Discovery Helps */}
         <section className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800">
             How Uni Discovery Prepares You for Success
           </h2>
           <p className="text-gray-700 text-lg md:text-xl leading-relaxed">
-            UniDiscovery’s personalized coaching ensures that every student is prepared not just to answer questions, but to make a memorable impression. Our mock interviews and feedback sessions are designed to bring out your confidence and uniqueness.
+            Uni Discovery’s personalized coaching ensures that every student is prepared not just to answer questions, but to make a memorable impression. Our mock interviews and feedback sessions are designed to bring out your confidence and uniqueness.
           </p>
           <ul className="list-disc list-inside text-gray-700 text-lg space-y-2">
             <li>Personalized coaching sessions with global counsellors.</li>

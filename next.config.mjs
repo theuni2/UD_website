@@ -17,6 +17,11 @@ const nextConfig = {
         destination: '/academic-prep',
         permanent: true,
       },
+      {
+        source: '/psychometric-test',
+        destination: '/psychometric',
+        permanent: true,
+      },
     ];
   },
 };

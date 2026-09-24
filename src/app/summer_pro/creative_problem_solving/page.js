@@ -108,13 +108,13 @@ export default function CreativeProblemSolving() {
           </ul>
         </section>
 
-        {/* How UniDiscovery Helps */}
+        {/* How Uni Discovery Helps */}
         <section className="space-y-6">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800">
             How Uni Discovery Supports Your Learning Journey
           </h2>
           <p className="text-gray-700 text-lg md:text-xl leading-relaxed">
-            At UniDiscovery, we provide more than just learning — we help you transform your way of thinking. 
+            At Uni Discovery, we provide more than just learning — we help you transform your way of thinking. 
             Our expert mentors and practical teaching methodology ensure every participant leaves with enhanced creativity, confidence, and problem-solving skills.
           </p>
           <ul className="list-disc list-inside text-gray-700 text-lg space-y-2">
