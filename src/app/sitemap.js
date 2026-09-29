@@ -14,6 +14,7 @@ export default async function sitemap() {
     { url: `${baseUrl}/academic-prep`, lastModified, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/test-prep`, lastModified, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/admission`, lastModified, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${baseUrl}/book`, lastModified, changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/book-a-session`, lastModified, changeFrequency: "daily", priority: 0.9 },
     { url: `${baseUrl}/contact`, lastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/faq`, lastModified, changeFrequency: "monthly", priority: 0.6 },
@@ -68,6 +69,16 @@ export default async function sitemap() {
     { url: `${baseUrl}/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student`, lastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/blogs/ib-vs-cbse-which-is-better-board-selection-india`, lastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/blogs/uk-university-admissions-for-indian-students-guide`, lastModified, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/blogs/sat-vs-act-for-indian-students`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/college-application-essay-guide`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/us-college-admissions-timeline-india`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/extracurriculars-for-ivy-league-admissions`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/ucas-personal-statement-guide-2026`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/masters-us-vs-uk-india`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/psychometric-test-career-guidance-students`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/top-boarding-schools-uk-indian-students`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/ib-vs-a-levels-vs-cbse-global-universities`, lastModified, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${baseUrl}/blogs/mba-admissions-2026-what-business-schools-want`, lastModified, changeFrequency: "monthly", priority: 0.75 },
   ];
 
   return routes;
