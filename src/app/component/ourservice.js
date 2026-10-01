@@ -133,9 +133,9 @@ export default function Ourservice() {
             <div className="h-1 bg-gray-200 rounded overflow-hidden w-24 mb-4">
               <div className="w-full h-full bg-indigo-500"></div>
             </div>
-            <h1 className="text-gray-900 font-bold title-font text-3xl text-center">
+            <h2 className="text-gray-900 font-bold title-font text-3xl text-center">
               Our Services
-            </h1>
+            </h2>
           </div>
 
           {/* Cards Section */}

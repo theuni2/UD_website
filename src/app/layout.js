@@ -53,6 +53,11 @@ export const metadata = {
       "Personalized Ivy League, US, UK, and global university admissions consulting, student profile building, research mentorship, and test preparation.",
     images: ["/images/hero.png"],
   },
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/images/logo.png",
+  },
   robots: {
     index: true,
     follow: true,
@@ -96,6 +101,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <link rel="apple-touch-icon" href="/images/logo.png" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

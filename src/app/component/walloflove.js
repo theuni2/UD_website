@@ -13,9 +13,9 @@ export default function WallOfLove() {
     {/* <div className="bg-gradient-to-br from-orange-600 via-black to-black text-white min-h-screen"> */}
       {/* Header */}
       <div className="text-center py-12">
-        <h1 className="sm:text-5xl text-3xl font-extrabold tracking-wide text-white drop-shadow-lg">
+        <h2 className="sm:text-5xl text-3xl font-extrabold tracking-wide text-white drop-shadow-lg">
           Wall Of Love <span className="text-pink-300">♡</span>
-        </h1>
+        </h2>
         <p className="text-md text-orange-200 mt-3">Messages from our students who made it!</p>
       </div>
 

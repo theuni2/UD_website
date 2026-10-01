@@ -177,9 +177,9 @@ export default function Coreteam() {
         
         {/* Section Header */}
         <div className="text-center mb-20">
-          <h1 className="text-4xl md:text-5xl font-black text-gray-900 mb-4">
+          <h2 className="text-4xl md:text-5xl font-black text-gray-900 mb-4">
             Meet Our <span className="animated-gradient-text">Core Team</span>
-          </h1>
+          </h2>
           <div className="w-24 h-1.5 mx-auto bg-gradient-to-r from-[#3B4CCA] to-[#6A0DAD] rounded-full mb-6"></div>
           <p className="text-lg text-gray-500 max-w-2xl mx-auto leading-relaxed">
             A collective of Ivy League alumni and industry veterans dedicated to bridging the gap between ambition and global acceptance.
@@ -205,12 +205,12 @@ export default function Coreteam() {
 
                 {/* Content */}
                 <div className="p-6">
-                  <h2 className="text-[#6A0DAD] text-xs font-bold tracking-widest uppercase mb-1">
+                  <span className="block text-[#6A0DAD] text-xs font-bold tracking-widest uppercase mb-1">
                     {member.role}
-                  </h2>
-                  <h1 className="title-font text-xl font-bold text-gray-900 mb-3 group-hover:text-[#3B4CCA] transition-colors">
+                  </span>
+                  <h3 className="title-font text-xl font-bold text-gray-900 mb-3 group-hover:text-[#3B4CCA] transition-colors">
                     {member.name}
-                  </h1>
+                  </h3>
                   <p className="leading-relaxed text-sm text-gray-600">
                     {member.bio}
                   </p>

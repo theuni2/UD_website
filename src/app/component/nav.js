@@ -1,227 +1,415 @@
 'use client';
 
-import { useState } from 'react';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { useState, useEffect, useRef } from 'react';
+import Link from 'next/link';
+import { Menu, X, ChevronDown, BookOpen } from 'lucide-react';
 
 export default function Nav() {
-  const [isUgOpen, setUgOpen] = useState(false); // State for Under Graduate Dropdown
-  const [isStudyOpen, setStudyOpen] = useState(false);
-  const [isBlogOpen, setBlogOpen] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState(null); // 'ug' | 'study' | 'blog' | null
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileExpanded, setMobileExpanded] = useState({
+    ug: false,
+    study: false,
+    blog: false,
+  });
+
+  const navRef = useRef(null);
+
+  // Close dropdown when clicking outside
+  useEffect(() => {
+    function handleClickOutside(event) {
+      if (navRef.current && !navRef.current.contains(event.target)) {
+        setActiveDropdown(null);
+      }
+    }
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
+
+  const toggleDropdown = (name) => {
+    setActiveDropdown(activeDropdown === name ? null : name);
+  };
+
+  const closeDropdowns = () => {
+    setActiveDropdown(null);
+    setMobileMenuOpen(false);
+  };
+
+  const toggleMobileSection = (section) => {
+    setMobileExpanded(prev => ({ ...prev, [section]: !prev[section] }));
+  };
 
   return (
-    <header className="text-gray-600 body-font border-b-2 border-b-gray-200 bg-gray-50">
-      <div className="container mx-auto flex flex-wrap p-4 items-center justify-between">
-        {/* Logo Section */}
-        <a className="flex title-font font-medium items-center text-gray-900" href="/">
-          <img
-            src="/images/logo.png"
-            alt="logo"
-            className="w-12 h-12 text-white p-1 bg-gray-300 border-orange-400 border rounded-full"
-          />
-          <span
-            className="ml-3 font-extrabold text-xl lg:text-2xl whitespace-nowrap"
-            style={{ fontFamily: '"Times New Roman","Times","serif"' }}
-          >
-            Uni Discovery
-          </span>
-        </a>
-
-        {/* Hamburger Icon */}
-        <button
-          aria-label="Toggle navigation menu"
-          className="md:hidden text-gray-700 focus:outline-none"
-          onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
-        >
-          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
-
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex flex-wrap items-center text-base gap-4 lg:gap-6 relative">
-          <a className="hover:text-orange-400 font-bold" href="/">Home</a>
+    <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200/80 transition-all">
+      <div ref={navRef} className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6">
+        <div className="flex items-center justify-between h-16 lg:h-18">
           
-
-          {/* Under Graduate Dropdown */}
-          <div className="relative">
-            <button
-              onClick={() => { setUgOpen(!isUgOpen); setStudyOpen(false); setBlogOpen(false); }}
-              className="hover:text-orange-400 font-bold flex items-center gap-1 text-[#3B4CCA]"
+          {/* Logo Section */}
+          <Link 
+            href="/" 
+            onClick={closeDropdowns} 
+            className="flex items-center gap-2.5 shrink-0 group"
+          >
+            <img
+              src="/images/logo.png"
+              alt="Uni Discovery Logo"
+              className="w-9 h-9 sm:w-10 sm:h-10 text-white p-0.5 bg-gray-100 border border-orange-400 rounded-full object-contain transition-transform duration-200 group-hover:scale-105"
+            />
+            <span
+              className="font-extrabold text-lg sm:text-xl lg:text-[22px] whitespace-nowrap text-gray-900 tracking-tight"
+              style={{ fontFamily: '"Times New Roman","Times","serif"' }}
             >
-              Undergrad <ChevronDown className="w-4 h-4" />
-            </button>
+              Uni Discovery
+            </span>
+          </Link>
 
-            {isUgOpen && (
-              <div className="absolute left-0 z-50 mt-2 bg-white shadow-lg rounded-xl py-2 w-56 border border-gray-200">
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/profile-building">Profile Building</a>
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/counselling">College Counselling</a>
-                <a className="block px-4 py-2 text-[#3B4CCA] hover:bg-orange-100 font-semibold" href="/admission">Our Admits</a>
-              </div>
-            )}
-          </div>
-
-          <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/masters-admissions">Postgrad Admissions</a>
-          <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/job-readiness">Job Readiness</a>
-          <a className="hover:text-orange-400 font-bold" href="/test-prep">Test Prep</a>
-
-          {/* Study Dropdown */}
-          <div className="relative">
-            <button
-              onClick={() => { setStudyOpen(!isStudyOpen); setUgOpen(false); setBlogOpen(false); }}
-              className="hover:text-orange-400 font-bold flex items-center gap-1"
+          {/* Desktop Nav - Exactly original options with reduced font size & compact spacing */}
+          <nav className="hidden lg:flex items-center gap-1 xl:gap-2 text-[13px] font-medium text-gray-700">
+            
+            {/* Home */}
+            <Link 
+              href="/" 
+              className="px-2 py-1.5 rounded-md hover:text-orange-500 hover:bg-orange-50/50 transition-colors"
             >
-              Study <ChevronDown className="w-4 h-4" />
-            </button>
+              Home
+            </Link>
 
-            {isStudyOpen && (
-              <div className="absolute right-0 z-50 mt-2 bg-white shadow-lg rounded-xl py-2 w-56 border border-gray-200">
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/us">🇺🇸 Study in USA</a>
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/canada">🇨🇦 Study in Canada</a>
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/hongkong">🇭🇰 Study in Hong Kong</a>
-                {/* <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/singapore">🇸🇬 Study in Singapore</a> */}
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/uk">🇬🇧 Study in United Kingdom</a>
-                <a className="block px-4 py-2 text-gray-700 hover:bg-orange-100 font-medium" href="/study/china">🇨🇳 Study in China</a>
+            {/* Undergrad Dropdown */}
+            <div 
+              className="relative"
+              onMouseEnter={() => setActiveDropdown('ug')}
+              onMouseLeave={() => setActiveDropdown(null)}
+            >
+              <button
+                onClick={() => toggleDropdown('ug')}
+                className={`px-2 py-1.5 rounded-md flex items-center gap-1 transition-colors ${
+                  activeDropdown === 'ug'
+                    ? 'text-blue-600 bg-blue-50/70 font-semibold'
+                    : 'text-[#3B4CCA] font-semibold hover:text-orange-500 hover:bg-orange-50/50'
+                }`}
+              >
+                <span>Undergrad</span>
+                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === 'ug' ? 'rotate-180' : ''}`} />
+              </button>
 
-                {/* Europe Group */}
-                <div className="px-4 pt-2 border-t border-gray-200 mt-1">
-                  <span className="block text-gray-500 text-sm font-semibold mb-1">Europe</span>
-                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/germany">🇩🇪 Germany</a>
-                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/france">🇫🇷 France</a>
-                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/spain">🇪🇸 Spain</a>
-                  <a className="block text-gray-700 hover:text-orange-400 font-medium text-sm py-1" href="/study/switzerland">🇨🇭 Switzerland</a>
+              {activeDropdown === 'ug' && (
+                <div className="absolute top-full left-0 pt-1.5 w-52 animate-in fade-in slide-in-from-top-1 duration-150">
+                  <div className="bg-white rounded-xl shadow-lg border border-gray-200/80 py-1.5 ring-1 ring-black/5">
+                    <Link 
+                      href="/profile-building" 
+                      onClick={closeDropdowns}
+                      className="block px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      Profile Building
+                    </Link>
+                    <Link 
+                      href="/counselling" 
+                      onClick={closeDropdowns}
+                      className="block px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      College Counselling
+                    </Link>
+                    <Link 
+                      href="/admission" 
+                      onClick={closeDropdowns}
+                      className="block px-3.5 py-1.5 text-xs text-[#3B4CCA] hover:bg-orange-50 hover:text-orange-500 font-semibold transition-colors"
+                    >
+                      Our Admits
+                    </Link>
+                  </div>
                 </div>
-              </div>
-            )}
-          </div>
+              )}
+            </div>
 
-          {/* Blog Dropdown */}
-          <div className="relative">
-            <button
-              onClick={() => { setBlogOpen(!isBlogOpen); setUgOpen(false); setStudyOpen(false); }}
-              className="hover:text-orange-400 font-bold flex items-center gap-1"
+            {/* Postgrad Admissions */}
+            <Link 
+              href="/masters-admissions" 
+              className="px-2 py-1.5 rounded-md font-semibold text-[#3B4CCA] hover:text-orange-500 hover:bg-orange-50/50 transition-colors whitespace-nowrap"
             >
-              Blog <ChevronDown className="w-4 h-4" />
-            </button>
+              Postgrad Admissions
+            </Link>
 
-            {isBlogOpen && (
-              <div className="absolute right-0 z-50 mt-2 bg-white shadow-xl rounded-2xl py-3 w-80 md:w-96 border border-gray-200 max-h-[480px] overflow-y-auto">
-                <div className="px-4 py-1 text-xs font-bold text-gray-400 uppercase tracking-wider">Admissions & Strategy</div>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/us-college-admissions-timeline-india">🇺🇸 US College Admissions Timeline</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/extracurriculars-for-ivy-league-admissions">🏆 Extracurriculars for Ivy League</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/uk-university-admissions-for-indian-students-guide">🇬🇧 UK University Admissions Guide</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student">🩺 Study Medicine in the UK</a>
+            {/* Job Readiness */}
+            <Link 
+              href="/job-readiness" 
+              className="px-2 py-1.5 rounded-md font-semibold text-[#3B4CCA] hover:text-orange-500 hover:bg-orange-50/50 transition-colors whitespace-nowrap"
+            >
+              Job Readiness
+            </Link>
 
-                <div className="px-4 pt-3 pb-1 text-xs font-bold text-gray-400 uppercase tracking-wider border-t border-gray-100 mt-2">Test Prep & Board Selection</div>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/sat-vs-act-for-indian-students">📝 SAT vs ACT: Complete 2026 Guide</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/ib-vs-a-levels-vs-cbse-global-universities">📚 IB vs A-Levels vs CBSE</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/ib-vs-cbse-which-is-better-board-selection-india">🎯 IB vs CBSE vs IGCSE</a>
+            {/* Test Prep */}
+            <Link 
+              href="/test-prep" 
+              className="px-2 py-1.5 rounded-md font-medium text-gray-700 hover:text-orange-500 hover:bg-orange-50/50 transition-colors whitespace-nowrap"
+            >
+              Test Prep
+            </Link>
 
-                <div className="px-4 pt-3 pb-1 text-xs font-bold text-gray-400 uppercase tracking-wider border-t border-gray-100 mt-2">Essays, Postgrad & Career</div>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/college-application-essay-guide">✍️ US College Essay Guide</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/ucas-personal-statement-guide-2026">📄 UCAS Personal Statement (2026 Format)</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/masters-us-vs-uk-india">🎓 Masters in US vs UK</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/mba-admissions-2026-what-business-schools-want">💼 MBA Admissions: Beyond GMAT</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/psychometric-test-career-guidance-students">🧭 Psychometric Tests for Career</a>
-                <a className="block px-4 py-1.5 text-sm text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium" href="/blogs/top-boarding-schools-uk-indian-students">🏫 Top UK Boarding Schools</a>
-              </div>
-            )}
+            {/* Study Dropdown */}
+            <div 
+              className="relative"
+              onMouseEnter={() => setActiveDropdown('study')}
+              onMouseLeave={() => setActiveDropdown(null)}
+            >
+              <button
+                onClick={() => toggleDropdown('study')}
+                className={`px-2 py-1.5 rounded-md flex items-center gap-1 transition-colors ${
+                  activeDropdown === 'study'
+                    ? 'text-orange-500 bg-orange-50/50 font-semibold'
+                    : 'text-gray-700 font-medium hover:text-orange-500 hover:bg-orange-50/50'
+                }`}
+              >
+                <span>Study</span>
+                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === 'study' ? 'rotate-180' : ''}`} />
+              </button>
+
+              {activeDropdown === 'study' && (
+                <div className="absolute top-full left-0 pt-1.5 w-64 animate-in fade-in slide-in-from-top-1 duration-150">
+                  <div className="bg-white rounded-xl shadow-lg border border-gray-200/80 py-2 ring-1 ring-black/5">
+                    <Link href="/study/us" onClick={closeDropdowns} className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors">
+                      <span>🇺🇸</span> Study in USA
+                    </Link>
+                    <Link href="/study/canada" onClick={closeDropdowns} className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors">
+                      <span>🇨🇦</span> Study in Canada
+                    </Link>
+                    <Link href="/study/hongkong" onClick={closeDropdowns} className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors">
+                      <span>🇭🇰</span> Study in Hong Kong
+                    </Link>
+                    <Link href="/study/uk" onClick={closeDropdowns} className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors whitespace-nowrap">
+                      <span>🇬🇧</span> Study in United Kingdom
+                    </Link>
+                    <Link href="/study/china" onClick={closeDropdowns} className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors">
+                      <span>🇨🇳</span> Study in China
+                    </Link>
+
+                    {/* Europe Group */}
+                    <div className="px-3.5 pt-2 border-t border-gray-100 mt-1">
+                      <span className="block text-gray-400 text-[11px] font-bold uppercase tracking-wider mb-1">Europe</span>
+                      <div className="grid grid-cols-2 gap-1">
+                        <Link href="/study/germany" onClick={closeDropdowns} className="text-xs text-gray-700 hover:text-orange-500 font-medium py-1">🇩🇪 Germany</Link>
+                        <Link href="/study/france" onClick={closeDropdowns} className="text-xs text-gray-700 hover:text-orange-500 font-medium py-1">🇫🇷 France</Link>
+                        <Link href="/study/spain" onClick={closeDropdowns} className="text-xs text-gray-700 hover:text-orange-500 font-medium py-1">🇪🇸 Spain</Link>
+                        <Link href="/study/switzerland" onClick={closeDropdowns} className="text-xs text-gray-700 hover:text-orange-500 font-medium py-1">🇨🇭 Switzerland</Link>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Blog Dropdown */}
+            <div 
+              className="relative"
+              onMouseEnter={() => setActiveDropdown('blog')}
+              onMouseLeave={() => setActiveDropdown(null)}
+            >
+              <button
+                onClick={() => toggleDropdown('blog')}
+                className={`px-2 py-1.5 rounded-md flex items-center gap-1 transition-colors ${
+                  activeDropdown === 'blog'
+                    ? 'text-orange-500 bg-orange-50/50 font-semibold'
+                    : 'text-gray-700 font-medium hover:text-orange-500 hover:bg-orange-50/50'
+                }`}
+              >
+                <span>Blog</span>
+                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === 'blog' ? 'rotate-180' : ''}`} />
+              </button>
+
+              {activeDropdown === 'blog' && (
+                <div className="absolute top-full right-0 pt-1.5 w-80 md:w-96 animate-in fade-in slide-in-from-top-1 duration-150">
+                  <div className="bg-white rounded-xl shadow-xl border border-gray-200/80 py-2.5 px-1 max-h-[460px] overflow-y-auto ring-1 ring-black/5">
+                    <div className="px-3 py-1 text-[11px] font-bold text-gray-400 uppercase tracking-wider">Admissions & Strategy</div>
+                    <Link href="/blogs/us-college-admissions-timeline-india" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🇺🇸 US College Admissions Timeline
+                    </Link>
+                    <Link href="/blogs/extracurriculars-for-ivy-league-admissions" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🏆 Extracurriculars for Ivy League
+                    </Link>
+                    <Link href="/blogs/uk-university-admissions-for-indian-students-guide" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🇬🇧 UK University Admissions Guide
+                    </Link>
+                    <Link href="/blogs/how-to-study-medicine-in-the-uk-as-an-indian-student" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🩺 Study Medicine in the UK
+                    </Link>
+
+                    <div className="px-3 pt-2.5 pb-1 text-[11px] font-bold text-gray-400 uppercase tracking-wider border-t border-gray-100 mt-1.5">Test Prep & Board Selection</div>
+                    <Link href="/blogs/sat-vs-act-for-indian-students" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      📝 SAT vs ACT: Complete 2026 Guide
+                    </Link>
+                    <Link href="/blogs/ib-vs-a-levels-vs-cbse-global-universities" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      📚 IB vs A-Levels vs CBSE
+                    </Link>
+                    <Link href="/blogs/ib-vs-cbse-which-is-better-board-selection-india" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🎯 IB vs CBSE vs IGCSE
+                    </Link>
+
+                    <div className="px-3 pt-2.5 pb-1 text-[11px] font-bold text-gray-400 uppercase tracking-wider border-t border-gray-100 mt-1.5">Essays, Postgrad & Career</div>
+                    <Link href="/blogs/college-application-essay-guide" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      ✍️ US College Essay Guide
+                    </Link>
+                    <Link href="/blogs/ucas-personal-statement-guide-2026" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      📄 UCAS Personal Statement (2026 Format)
+                    </Link>
+                    <Link href="/blogs/masters-us-vs-uk-india" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🎓 Masters in US vs UK
+                    </Link>
+                    <Link href="/blogs/mba-admissions-2026-what-business-schools-want" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      💼 MBA Admissions: Beyond GMAT
+                    </Link>
+                    <Link href="/blogs/psychometric-test-career-guidance-students" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🧭 Psychometric Tests for Career
+                    </Link>
+                    <Link href="/blogs/top-boarding-schools-uk-indian-students" onClick={closeDropdowns} className="block px-3 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium rounded-md transition-colors">
+                      🏫 Top UK Boarding Schools
+                    </Link>
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* Book Link */}
+            <Link 
+              href="/book" 
+              onClick={closeDropdowns}
+              className="ml-1 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold text-[#E05A1B] bg-orange-50 hover:bg-orange-100 border border-orange-200/70 transition-colors whitespace-nowrap"
+            >
+              <span>📖</span> Our Book
+            </Link>
+
+          </nav>
+
+          {/* Contact Us Button */}
+          <div className="hidden lg:block shrink-0">
+            <Link href="/contact" onClick={closeDropdowns}>
+              <button className="bg-blue-500 hover:bg-blue-600 text-white text-xs lg:text-[13px] font-bold py-2 px-4 rounded-full shadow-sm hover:shadow transition-all">
+                Contact Us
+              </button>
+            </Link>
           </div>
 
-          {/* Book Link */}
-          <a className="hover:text-orange-500 font-extrabold text-[#E05A1B] flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-orange-50 hover:bg-orange-100 transition-colors" href="/book">
-            <span>📖</span> Our Book
-          </a>
-        </nav>
+          {/* Hamburger Menu for Mobile */}
+          <button
+            aria-label="Toggle navigation menu"
+            className="lg:hidden text-gray-700 focus:outline-none p-1.5 rounded-lg hover:bg-gray-100"
+            onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
+          >
+            {isMobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
+          </button>
 
-        {/* Contact Us Button */}
-        <div className="hidden md:block">
-          <a href="/contact">
-            <button className="bg-blue-500 border py-2 px-4 focus:outline-none hover:bg-blue-600 border-orange-400 rounded-full text-white font-bold shadow-lg">
-              Contact Us
-            </button>
-          </a>
         </div>
       </div>
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="md:hidden px-6 pb-4">
-          <nav className="flex flex-col gap-3 text-base">
-            <a className="hover:text-orange-400 font-bold" href="/">Home</a>
+        <div className="lg:hidden px-4 pb-5 pt-2 border-t border-gray-100 bg-white shadow-lg max-h-[85vh] overflow-y-auto">
+          <nav className="flex flex-col gap-2.5 text-sm">
+            <Link 
+              className="hover:text-orange-400 font-bold py-1" 
+              href="/" 
+              onClick={closeDropdowns}
+            >
+              Home
+            </Link>
 
             {/* Under Graduate Dropdown for Mobile */}
-            <details className="group">
-              <summary className="cursor-pointer hover:text-orange-400 font-bold list-none flex items-center gap-1 text-[#3B4CCA]">
-                Undergrad
-                <ChevronDown className="w-4 h-4 transition-transform group-open:rotate-180" />
-              </summary>
-              <div className="pl-4 mt-2 flex flex-col gap-2">
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/profile-building">Profile Building</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/counselling">College Counselling</a>
-                <a className="text-[#3B4CCA] font-semibold hover:text-orange-400" href="/admission">Our Admits</a>
-              </div>
-            </details>
+            <div className="py-1">
+              <button 
+                onClick={() => toggleMobileSection('ug')}
+                className="w-full flex items-center justify-between font-bold text-[#3B4CCA] hover:text-orange-400"
+              >
+                <span>Undergrad</span>
+                <ChevronDown className={`w-4 h-4 transition-transform ${mobileExpanded.ug ? 'rotate-180' : ''}`} />
+              </button>
+              {mobileExpanded.ug && (
+                <div className="pl-4 mt-2 flex flex-col gap-2 text-xs">
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/profile-building" onClick={closeDropdowns}>Profile Building</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/counselling" onClick={closeDropdowns}>College Counselling</Link>
+                  <Link className="text-[#3B4CCA] font-semibold hover:text-orange-400" href="/admission" onClick={closeDropdowns}>Our Admits</Link>
+                </div>
+              )}
+            </div>
 
-            <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/masters-admissions">Postgrad Admissions</a>
-            <a className="hover:text-orange-400 font-bold text-[#3B4CCA]" href="/job-readiness">Job Readiness</a>
-            <a className="hover:text-orange-400 font-bold" href="/test-prep">Test Prep</a>
+            <Link className="hover:text-orange-400 font-bold text-[#3B4CCA] py-1" href="/masters-admissions" onClick={closeDropdowns}>
+              Postgrad Admissions
+            </Link>
+            
+            <Link className="hover:text-orange-400 font-bold text-[#3B4CCA] py-1" href="/job-readiness" onClick={closeDropdowns}>
+              Job Readiness
+            </Link>
+            
+            <Link className="hover:text-orange-400 font-bold py-1" href="/test-prep" onClick={closeDropdowns}>
+              Test Prep
+            </Link>
 
             {/* Study Dropdown for Mobile */}
-            <details className="group">
-              <summary className="cursor-pointer hover:text-orange-400 font-bold list-none flex items-center gap-1">
-                Study
-                <ChevronDown className="w-4 h-4 transition-transform group-open:rotate-180" />
-              </summary>
-              <div className="pl-4 mt-2 flex flex-col gap-2">
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/us">🇺🇸 USA</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/canada">🇨🇦 Canada</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/hongkong">🇭🇰 Hong Kong</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/uk">🇬🇧 United Kingdom</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/study/china">🇨🇳 China</a>
+            <div className="py-1">
+              <button 
+                onClick={() => toggleMobileSection('study')}
+                className="w-full flex items-center justify-between font-bold text-gray-800 hover:text-orange-400"
+              >
+                <span>Study</span>
+                <ChevronDown className={`w-4 h-4 transition-transform ${mobileExpanded.study ? 'rotate-180' : ''}`} />
+              </button>
+              {mobileExpanded.study && (
+                <div className="pl-4 mt-2 flex flex-col gap-2 text-xs">
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/study/us" onClick={closeDropdowns}>🇺🇸 USA</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/study/canada" onClick={closeDropdowns}>🇨🇦 Canada</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/study/hongkong" onClick={closeDropdowns}>🇭🇰 Hong Kong</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/study/uk" onClick={closeDropdowns}>🇬🇧 United Kingdom</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/study/china" onClick={closeDropdowns}>🇨🇳 China</Link>
 
-                <details className="group mt-1">
-                  <summary className="cursor-pointer text-gray-700 font-semibold hover:text-orange-400 text-sm list-none flex items-center gap-1">
-                    🇪🇺 Europe <ChevronDown className="w-3 h-3 transition-transform group-open:rotate-180" />
-                  </summary>
-                  <div className="pl-4 mt-1 flex flex-col gap-1 text-sm">
-                    <a href="/study/germany" className="hover:text-orange-400">🇩🇪 Germany</a>
-                    <a href="/study/france" className="hover:text-orange-400">🇫🇷 France</a>
-                    <a href="/study/spain" className="hover:text-orange-400">🇪🇸 Spain</a>
-                    <a href="/study/switzerland" className="hover:text-orange-400">🇨🇭 Switzerland</a>
+                  <div className="mt-1 pt-1 border-t border-gray-100">
+                    <span className="block text-gray-500 font-semibold text-[11px] mb-1">Europe</span>
+                    <div className="pl-2 flex flex-col gap-1">
+                      <Link href="/study/germany" onClick={closeDropdowns} className="hover:text-orange-400">🇩🇪 Germany</Link>
+                      <Link href="/study/france" onClick={closeDropdowns} className="hover:text-orange-400">🇫🇷 France</Link>
+                      <Link href="/study/spain" onClick={closeDropdowns} className="hover:text-orange-400">🇪🇸 Spain</Link>
+                      <Link href="/study/switzerland" onClick={closeDropdowns} className="hover:text-orange-400">🇨🇭 Switzerland</Link>
+                    </div>
                   </div>
-                </details>
-              </div>
-            </details>
+                </div>
+              )}
+            </div>
 
             {/* Blog Dropdown for Mobile */}
-            <details className="group">
-              <summary className="cursor-pointer hover:text-orange-400 font-bold list-none flex items-center gap-1">
-                Blog
-                <ChevronDown className="w-4 h-4 transition-transform group-open:rotate-180" />
-              </summary>
-              <div className="pl-4 mt-2 flex flex-col gap-2 text-sm">
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/us-college-admissions-timeline-india">🇺🇸 US Admissions Timeline</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/extracurriculars-for-ivy-league-admissions">🏆 Extracurriculars for Ivy League</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/sat-vs-act-for-indian-students">📝 SAT vs ACT Guide</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/college-application-essay-guide">✍️ College Essay Guide</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/ucas-personal-statement-guide-2026">📄 UCAS Personal Statement</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/uk-university-admissions-for-indian-students-guide">🇬🇧 UK Admissions Guide</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/ib-vs-a-levels-vs-cbse-global-universities">📚 IB vs A-Levels vs CBSE</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/masters-us-vs-uk-india">🎓 Masters in US vs UK</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/mba-admissions-2026-what-business-schools-want">💼 MBA Admissions: Beyond GMAT</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/psychometric-test-career-guidance-students">🧭 Psychometric Test Guide</a>
-                <a className="text-gray-700 font-medium hover:text-orange-400" href="/blogs/top-boarding-schools-uk-indian-students">🏫 UK Boarding Schools</a>
-              </div> 
-            </details>
+            <div className="py-1">
+              <button 
+                onClick={() => toggleMobileSection('blog')}
+                className="w-full flex items-center justify-between font-bold text-gray-800 hover:text-orange-400"
+              >
+                <span>Blog</span>
+                <ChevronDown className={`w-4 h-4 transition-transform ${mobileExpanded.blog ? 'rotate-180' : ''}`} />
+              </button>
+              {mobileExpanded.blog && (
+                <div className="pl-4 mt-2 flex flex-col gap-1.5 text-xs text-gray-700">
+                  <Link className="hover:text-orange-400" href="/blogs/us-college-admissions-timeline-india" onClick={closeDropdowns}>🇺🇸 US Admissions Timeline</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/extracurriculars-for-ivy-league-admissions" onClick={closeDropdowns}>🏆 Extracurriculars for Ivy League</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/sat-vs-act-for-indian-students" onClick={closeDropdowns}>📝 SAT vs ACT Guide</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/college-application-essay-guide" onClick={closeDropdowns}>✍️ College Essay Guide</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/ucas-personal-statement-guide-2026" onClick={closeDropdowns}>📄 UCAS Personal Statement</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/uk-university-admissions-for-indian-students-guide" onClick={closeDropdowns}>🇬🇧 UK Admissions Guide</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/ib-vs-a-levels-vs-cbse-global-universities" onClick={closeDropdowns}>📚 IB vs A-Levels vs CBSE</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/masters-us-vs-uk-india" onClick={closeDropdowns}>🎓 Masters in US vs UK</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/mba-admissions-2026-what-business-schools-want" onClick={closeDropdowns}>💼 MBA Admissions: Beyond GMAT</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/psychometric-test-career-guidance-students" onClick={closeDropdowns}>🧭 Psychometric Test Guide</Link>
+                  <Link className="hover:text-orange-400" href="/blogs/top-boarding-schools-uk-indian-students" onClick={closeDropdowns}>🏫 UK Boarding Schools</Link>
+                </div> 
+              )}
+            </div>
 
-            <a className="hover:text-orange-500 font-bold text-[#E05A1B] flex items-center gap-1.5 py-1" href="/book">
+            <Link 
+              className="hover:text-orange-500 font-bold text-[#E05A1B] flex items-center gap-1.5 py-1" 
+              href="/book"
+              onClick={closeDropdowns}
+            >
               <span>📖</span> Our Book
-            </a>
+            </Link>
 
-            <a href="/contact">
-              <button className="mt-4 bg-blue-500 border py-2 px-4 w-full border-orange-400 rounded-full text-white font-bold shadow-md hover:bg-blue-600">
+            <Link href="/contact" onClick={closeDropdowns}>
+              <button className="mt-3 bg-blue-500 py-2 px-4 w-full rounded-full text-white font-bold shadow hover:bg-blue-600">
                 Contact Us
               </button>
-            </a>
+            </Link>
           </nav>
         </div>
       )}

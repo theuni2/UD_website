@@ -46,10 +46,10 @@ export default function Founder() {
             Visionary & Mentor
           </div>
           
-          <h1 className="title-font sm:text-5xl text-4xl mb-6 font-extrabold text-gray-900 leading-tight">
+          <h2 className="title-font sm:text-5xl text-4xl mb-6 font-extrabold text-gray-900 leading-tight">
             Meet the <br />
             <span className="animated-gradient-text">Founder</span>
-          </h1>
+          </h2>
 
           <p className="mb-6 text-lg leading-relaxed text-gray-700">
             <span className="font-bold text-gray-900 text-xl">Ananya Sachdev</span> is a two-time Founder, LinkedIn Influencer, and TEDx speaker. A former Delhi national player & <span className="text-[#3B4CCA] font-bold">SRCC captain</span> in Basketball, she brings the same competitive edge to global education.

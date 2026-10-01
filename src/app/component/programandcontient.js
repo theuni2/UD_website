@@ -69,7 +69,7 @@ export default function ProgramsAndContinents() {
               <div className="grid grid-cols-2 gap-4">
                 {postgradPrograms.map((prog, idx) => (
                   <div key={idx} className="bg-white border border-gray-100 p-4 rounded-2xl shadow-sm hover:border-purple-300 transition-colors">
-                    <h4 className="font-bold text-gray-900 text-base">{prog.name}</h4>
+                    <p className="font-bold text-gray-900 text-base">{prog.name}</p>
                     <p className="text-xs text-gray-500 mt-1">{prog.desc}</p>
                   </div>
                 ))}

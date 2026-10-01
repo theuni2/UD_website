@@ -4,7 +4,7 @@ export default function College() {
   return (
     <div>
          <section className='overflow-x-hidden mb-16' >
-          <h1 className="text-4xl font-bold mt-36 text-center text-gray-900">Our Placement</h1>
+          <h2 className="text-4xl font-bold mt-36 text-center text-gray-900">Our Placements & University Admits</h2>
       <p className="text-center text-gray-600 mt-4"> We’ve helped students secure admissions at top colleges and institutions across the globe—powered by expert mentorship, strong partnerships, and real-world project experience.
 
 </p>

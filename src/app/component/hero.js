@@ -270,10 +270,9 @@ export default function Hero() {
               Turning Dreams into <span className="animated-gradient-text">Acceptance Letters</span>
             </h1>
 
-            <p className="mb-8 leading-relaxed">
-              Premium mentorship for global college admissions. <br />
-              We prep students for the <span className="font-bold">3Cs: Colleges, Courses & Careers.</span><br />
-              From profile building to application success — we guide you to the <span className="font-bold">world's top 30 universities.</span>
+            <p className="mb-8 leading-relaxed text-base sm:text-lg text-gray-700">
+              Turning dreams into acceptance letters through premier global university admissions consulting and strategic profile building. 
+              We prepare ambitious students for the <span className="font-bold text-gray-900">3Cs: Colleges, Courses & Careers</span> — guiding you from early profile development to acceptance at the <span className="font-bold text-gray-900">world's top 30 universities.</span>
             </p>
 
             {/* Responsive Button Group */}
