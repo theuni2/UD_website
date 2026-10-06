@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" fill="none">
+  <circle cx="65" cy="65" r="60" stroke="#b91c1c" stroke-width="3" fill="#ffffff"/>
+  <circle cx="65" cy="65" r="54" stroke="#b91c1c" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="M52 42h26v8h-9v34c0 6-4 10-11 10-5 0-9-3-10-7l7-3c1 2 2 3 4 3 2 0 4-1 4-4V42h-7v-8z" fill="#b91c1c"/>
+  <text x="65" y="24" font-family="'Times New Roman', serif" font-weight="bold" font-size="10" fill="#b91c1c" text-anchor="middle" letter-spacing="3">THE JUILLIARD</text>
+  <text x="65" y="112" font-family="'Times New Roman', serif" font-weight="bold" font-size="10" fill="#b91c1c" text-anchor="middle" letter-spacing="3">SCHOOL</text>
+  <text x="65" y="122" font-family="'Times New Roman', serif" font-weight="bold" font-size="7" fill="#b91c1c" text-anchor="middle" letter-spacing="1.5">NEW YORK</text>
+</svg>

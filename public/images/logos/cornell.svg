@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 90" fill="none">
+  <g transform="translate(10, 10)">
+    <circle cx="35" cy="35" r="32" fill="#B31B1B" stroke="#ffffff" stroke-width="2"/>
+    <path d="M20 25h30v25c0 10-15 15-15 15s-15-5-15-15V25z" fill="#ffffff"/>
+    <text x="35" y="46" font-family="'Times New Roman', serif" font-weight="bold" font-size="18" fill="#B31B1B" text-anchor="middle">C</text>
+  </g>
+  <text x="85" y="44" font-family="'Times New Roman', Georgia, serif" font-weight="bold" font-size="24" fill="#B31B1B" letter-spacing="1.5">Cornell</text>
+  <text x="86" y="60" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="9" fill="#222222" letter-spacing="2">UNIVERSITY</text>
+</svg>

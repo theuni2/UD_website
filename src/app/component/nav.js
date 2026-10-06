@@ -93,7 +93,7 @@ export default function Nav() {
               </button>
 
               {activeDropdown === 'ug' && (
-                <div className="absolute top-full left-0 pt-1.5 w-52 animate-in fade-in slide-in-from-top-1 duration-150">
+                <div className="absolute top-full left-0 pt-1.5 w-56 animate-in fade-in slide-in-from-top-1 duration-150">
                   <div className="bg-white rounded-xl shadow-lg border border-gray-200/80 py-1.5 ring-1 ring-black/5">
                     <Link 
                       href="/profile-building" 
@@ -108,6 +108,20 @@ export default function Nav() {
                       className="block px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
                     >
                       College Counselling
+                    </Link>
+                    <Link 
+                      href="/performing-arts" 
+                      onClick={closeDropdowns}
+                      className="block px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      Performing & Fine Arts
+                    </Link>
+                    <Link 
+                      href="/sports-recruitment" 
+                      onClick={closeDropdowns}
+                      className="block px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      Sports Recruitment
                     </Link>
                     <Link 
                       href="/admission" 
@@ -324,6 +338,8 @@ export default function Nav() {
                 <div className="pl-4 mt-2 flex flex-col gap-2 text-xs">
                   <Link className="text-gray-700 font-medium hover:text-orange-400" href="/profile-building" onClick={closeDropdowns}>Profile Building</Link>
                   <Link className="text-gray-700 font-medium hover:text-orange-400" href="/counselling" onClick={closeDropdowns}>College Counselling</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/performing-arts" onClick={closeDropdowns}>Performing & Fine Arts</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/sports-recruitment" onClick={closeDropdowns}>Sports Recruitment</Link>
                   <Link className="text-[#3B4CCA] font-semibold hover:text-orange-400" href="/admission" onClick={closeDropdowns}>Our Admits</Link>
                 </div>
               )}

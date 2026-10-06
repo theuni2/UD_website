@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90" fill="none">
+  <rect width="36" height="48" y="21" fill="#57068c" rx="4"/>
+  <path d="M18 31v28M10 39h16M13 33l5-6 5 6" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="44" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="28" fill="#57068c" letter-spacing="-0.5">NYU</text>
+  <line x1="112" y1="24" x2="112" y2="66" stroke="#57068c" stroke-width="2"/>
+  <text x="122" y="38" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="12" fill="#57068c" letter-spacing="1.2">TISCH SCHOOL</text>
+  <text x="122" y="52" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="12" fill="#57068c" letter-spacing="1.2">OF THE ARTS</text>
+</svg>

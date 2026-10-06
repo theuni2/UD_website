@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 85" fill="none">
+  <!-- Brown Shield -->
+  <g transform="translate(10, 8)">
+    <path d="M0 0h50v35c0 20-25 32-25 32S0 55 0 35V0z" fill="#c41e3a" stroke="#4a151d" stroke-width="2"/>
+    <path d="M25 0v67 M0 25h50" stroke="#ffffff" stroke-width="4"/>
+    <rect x="5" y="5" width="16" height="15" fill="#ffffff" rx="2"/>
+    <rect x="29" y="5" width="16" height="15" fill="#ffffff" rx="2"/>
+    <rect x="5" y="29" width="16" height="15" fill="#ffffff" rx="2"/>
+    <rect x="29" y="29" width="16" height="15" fill="#ffffff" rx="2"/>
+    <path d="M8 8h10v9H8z M32 8h10v9h-10z M8 32h10v9H8z M32 32h10v9h-10z" fill="#c41e3a"/>
+  </g>
+  <text x="75" y="40" font-family="'Times New Roman', Georgia, serif" font-weight="bold" font-size="28" fill="#4a151d" letter-spacing="3">BROWN</text>
+  <text x="75" y="58" font-family="'Times New Roman', Georgia, serif" font-weight="600" font-size="14" fill="#4a151d" letter-spacing="4">UNIVERSITY</text>
+</svg>

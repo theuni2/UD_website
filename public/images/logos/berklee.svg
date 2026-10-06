@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" fill="none">
+  <!-- Shield outline -->
+  <path d="M25 25h80v45c0 28-40 45-40 45S25 98 25 70V25z" fill="#ffcc00" stroke="#000000" stroke-width="3"/>
+  <path d="M30 30h70v38c0 24-35 39-35 39S30 92 30 68V30z" fill="#ffffff"/>
+  <text x="65" y="22" font-family="'Times New Roman', serif" font-weight="bold" font-size="12" fill="#000000" text-anchor="middle" letter-spacing="1">Berklee</text>
+  <text x="65" y="75" font-family="'Times New Roman', Georgia, serif" font-weight="bold" font-size="46" fill="#000000" text-anchor="middle">B</text>
+  <path d="M40 102c10 8 40 8 50 0" stroke="#000000" stroke-width="2" fill="none"/>
+  <text x="65" y="118" font-family="'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="7" fill="#000000" text-anchor="middle" letter-spacing="0.8">College of Music</text>
+</svg>
