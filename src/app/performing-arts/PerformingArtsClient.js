@@ -214,28 +214,35 @@ export default function PerformingArtsClient() {
 
   const studentAdmitSpotlights = [
     {
-      name: 'Aanya S.',
-      discipline: 'Musical Theatre & Acting',
-      school: 'NYU Tisch School of the Arts',
-      scholarship: '$38,000 / yr Talent Grant',
-      image: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80',
-      quote: 'Uni Discovery transformed my monologues and prescreens. Their mock audition panel gave me the exact confidence needed for Tisch callbacks!'
+      name: 'Vaani Yadav',
+      discipline: 'Art & Material Exploration',
+      school: 'Comprehensive Fine Arts & Spatial Design Portfolio',
+      badge: 'Material Studies & Slabbing Technique',
+      image: '/images/testimonial/vaani_yadav.png',
+      projects: [
+        'Art in Architecture: Musical Pillars of Hampi',
+        'Clay Architectural Relief (Slabbing Technique)',
+        'Jharokha in a Bloom (Rajasthani Interior)',
+        'Plaster of Paris (POP) Carving & Cappadocia',
+        'Mandala Dot Art (32x32 Acrylic on Canvas)',
+        'Crochet Table Ensemble & Material Studies'
+      ],
+      quote: 'Uni Discovery guided me through every phase of my portfolio development—from studying the acoustic pillars of Hampi and architectural clay slabbing to material exploration with plaster, ceramic, and textiles.'
     },
     {
-      name: 'Rohan M.',
-      discipline: 'Violin Performance',
-      school: 'The Juilliard School',
-      scholarship: 'Full Tuition Fellowship',
-      image: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80',
-      quote: 'From ABRSM DipABRSM milestone planning to acoustic mastering on my prescreen recordings, their guidance was world-class.'
-    },
-    {
-      name: 'Tara K.',
-      discipline: 'Fashion & Fine Art',
-      school: 'Central Saint Martins (UAL)',
-      scholarship: 'Dean’s International Merit Award',
-      image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80',
-      quote: 'My portfolio curation and sketchbook storytelling completely stood out on the UAL portal. I received offers from CSM and Parsons!'
+      name: 'Siddhant Garg',
+      discipline: 'Interior Architecture & Spatial Design',
+      school: 'IIAD / Kingston University & Lingaya’s University',
+      badge: 'Spatial Planning & Placemaking',
+      image: '/images/testimonial/siddhant_garg.png',
+      projects: [
+        'Sunder Nursery Heritage Placemaking',
+        'MCD Pink Toilet Vasant Vihar Project',
+        'Ying Yang Ergonomic Furniture Design',
+        'Biophilic Bliss (DIY Hydroponics Space)',
+        'Tollygunge Library & Commercial Lounge'
+      ],
+      quote: 'Uni Discovery’s mentorship on spatial planning, construction sets, and placemaking for live projects like Sunder Nursery and the Pink Toilet initiative helped me build an industry-leading interior architecture profile.'
     }
   ];
 
@@ -486,31 +493,6 @@ export default function PerformingArtsClient() {
             </motion.div>
 
           </div>
-
-          {/* Stats Bar */}
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3, duration: 0.6 }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-4 p-5 rounded-2xl bg-white/90 backdrop-blur-md border border-orange-100 shadow-sm"
-          >
-            <div className="text-center p-2">
-              <div className="text-2xl sm:text-3xl font-extrabold text-orange-600">98%</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">Top-Choice Admits</div>
-            </div>
-            <div className="text-center p-2 border-l border-gray-100">
-              <div className="text-2xl sm:text-3xl font-extrabold text-gray-900">150+</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">Conservatory Offers</div>
-            </div>
-            <div className="text-center p-2 border-l border-gray-100">
-              <div className="text-2xl sm:text-3xl font-extrabold text-orange-600">$4.2M+</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">Talent Scholarships</div>
-            </div>
-            <div className="text-center p-2 border-l border-gray-100">
-              <div className="text-2xl sm:text-3xl font-extrabold text-gray-900">1:1</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">Faculty Mentorship</div>
-            </div>
-          </motion.div>
 
           {/* DYNAMIC INTERACTIVE SLIDE CONTAINER (Real UI + Real Logos + Real Points) */}
           <motion.div 
@@ -827,54 +809,70 @@ export default function PerformingArtsClient() {
               Student Success Stories
             </span>
             <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight">
-              Admitted to the World's Leading Conservatories
+              Real Student Portfolios & Design Spotlights
             </h2>
             <p className="mt-3 text-base text-gray-600">
-              Hear how our personalized arts counselling propelled aspiring artists to top global programs.
+              Discover how our hands-on mentoring transforms architectural studies, material experiments, and craftsmanship into standout portfolios.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
             {studentAdmitSpotlights.map((student, sIdx) => (
               <motion.div
                 key={sIdx}
                 whileHover={{ y: -6 }}
-                className="bg-white rounded-3xl p-6 shadow-lg border border-orange-100 flex flex-col justify-between relative"
+                className="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-orange-100 flex flex-col justify-between relative overflow-hidden group hover:border-orange-300 transition-all"
               >
                 <div>
-                  <div className="flex items-center gap-4 mb-4">
-                    <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-orange-400">
+                  <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5 mb-6">
+                    <div className="relative w-24 h-28 sm:w-28 sm:h-32 rounded-2xl overflow-hidden border-2 border-orange-400 shadow-md shrink-0 bg-orange-50">
                       <Image 
                         src={student.image} 
                         alt={student.name} 
                         fill 
-                        className="object-cover" 
+                        className="object-cover group-hover:scale-105 transition-transform duration-500" 
                       />
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-900 text-base">{student.name}</h3>
-                      <p className="text-xs text-orange-600 font-semibold">{student.discipline}</p>
-                      <div className="inline-block mt-1 bg-emerald-50 text-emerald-700 text-[10px] font-bold px-2 py-0.5 rounded border border-emerald-200">
-                        {student.scholarship}
+                      <div className="inline-flex items-center gap-1.5 bg-orange-50 text-orange-700 text-xs font-bold px-2.5 py-1 rounded-full border border-orange-200 mb-2">
+                        <Sparkles className="w-3.5 h-3.5 text-orange-500" />
+                        {student.badge}
                       </div>
+                      <h3 className="font-extrabold text-gray-900 text-xl">{student.name}</h3>
+                      <p className="text-sm text-orange-600 font-semibold mt-0.5">{student.discipline}</p>
+                      <p className="text-xs text-gray-500 mt-1">{student.school}</p>
                     </div>
                   </div>
 
-                  <div className="p-3 bg-gray-50 rounded-xl mb-4 border border-gray-100 text-xs font-bold text-gray-800 flex items-center gap-2">
-                    <Award className="w-4 h-4 text-orange-600 shrink-0" />
-                    <span>Admitted: {student.school}</span>
+                  <div className="p-4 bg-orange-50/50 rounded-2xl mb-5 border border-orange-100">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-orange-900 mb-2 flex items-center gap-1.5">
+                      <Award className="w-4 h-4 text-orange-600" />
+                      Key Portfolio Explorations
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {student.projects?.map((proj, pIdx) => (
+                        <span key={pIdx} className="bg-white text-gray-700 text-[11px] font-medium px-2.5 py-1 rounded-lg border border-orange-100 shadow-xs">
+                          {proj}
+                        </span>
+                      ))}
+                    </div>
                   </div>
 
-                  <p className="text-xs text-gray-600 leading-relaxed italic">
+                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed italic bg-gray-50/80 p-4 rounded-2xl border border-gray-100">
                     "{student.quote}"
                   </p>
                 </div>
 
-                <div className="mt-5 pt-3 border-t border-gray-100 flex items-center gap-1 text-amber-500 text-xs">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
-                  ))}
-                  <span className="text-gray-400 ml-1 text-[11px]">Verified Admit</span>
+                <div className="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
+                  <div className="flex items-center gap-1 text-amber-500">
+                    {[...Array(5)].map((_, i) => (
+                      <Star key={i} className="w-4 h-4 fill-amber-400" />
+                    ))}
+                    <span className="text-gray-500 font-medium ml-2 text-xs">5.0 / 5.0</span>
+                  </div>
+                  <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
+                    Verified Student Work
+                  </span>
                 </div>
               </motion.div>
             ))}

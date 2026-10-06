@@ -496,31 +496,6 @@ export default function SportsRecruitmentClient() {
 
           </div>
 
-          {/* Stats Bar */}
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3, duration: 0.6 }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-4 p-5 rounded-2xl bg-white/90 backdrop-blur-md border border-orange-100 shadow-sm"
-          >
-            <div className="text-center p-2">
-              <div className="text-2xl sm:text-3xl font-extrabold text-orange-600">100%</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">NCAA Eligibility Clearance</div>
-            </div>
-            <div className="text-center p-2 border-l border-gray-100">
-              <div className="text-2xl sm:text-3xl font-extrabold text-gray-900">40+</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">Recruited Student-Athletes</div>
-            </div>
-            <div className="text-center p-2 border-l border-gray-100">
-              <div className="text-2xl sm:text-3xl font-extrabold text-orange-600">$6.5M+</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">Athletic & Merit Aid</div>
-            </div>
-            <div className="text-center p-2 border-l border-gray-100">
-              <div className="text-2xl sm:text-3xl font-extrabold text-gray-900">200+</div>
-              <div className="text-xs text-gray-500 font-medium mt-1">College Coach Network</div>
-            </div>
-          </motion.div>
-
           {/* DYNAMIC INTERACTIVE SLIDE CONTAINER (Real UI + Real Logos + Real Points) */}
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
