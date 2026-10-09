@@ -74,6 +74,67 @@ export default function Nav() {
               Home
             </Link>
 
+            {/* Profile Building Dropdown */}
+            <div 
+              className="relative"
+              onMouseEnter={() => setActiveDropdown('pb')}
+              onMouseLeave={() => setActiveDropdown(null)}
+            >
+              <button
+                onClick={() => toggleDropdown('pb')}
+                className={`px-2 py-1.5 rounded-md flex items-center gap-1 transition-colors ${
+                  activeDropdown === 'pb'
+                    ? 'text-blue-600 bg-blue-50/70 font-semibold'
+                    : 'text-[#3B4CCA] font-semibold hover:text-orange-500 hover:bg-orange-50/50'
+                }`}
+              >
+                <span>Profile Building</span>
+                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === 'pb' ? 'rotate-180' : ''}`} />
+              </button>
+
+              {activeDropdown === 'pb' && (
+                <div className="absolute top-full left-0 pt-1.5 w-64 animate-in fade-in slide-in-from-top-1 duration-150">
+                  <div className="bg-white rounded-xl shadow-lg border border-gray-200/80 py-2 ring-1 ring-black/5">
+                    <Link 
+                      href="/profile-building" 
+                      onClick={closeDropdowns}
+                      className="block px-3.5 py-1.5 text-xs text-gray-900 font-bold hover:bg-orange-50 hover:text-orange-500 border-b border-gray-100 pb-2 mb-1 transition-colors"
+                    >
+                      Profile Building Overview
+                    </Link>
+                    <Link 
+                      href="/research-accelerator" 
+                      onClick={closeDropdowns}
+                      className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      <span>🔬</span> Research Accelerator
+                    </Link>
+                    <Link 
+                      href="/essay-accelerator" 
+                      onClick={closeDropdowns}
+                      className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      <span>✍️</span> Writing Accelerator
+                    </Link>
+                    <Link 
+                      href="/passion-project-accelerator" 
+                      onClick={closeDropdowns}
+                      className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      <span>🚀</span> Passion Project Accelerator
+                    </Link>
+                    <Link 
+                      href="/shadowship" 
+                      onClick={closeDropdowns}
+                      className="flex items-center gap-2 px-3.5 py-1.5 text-xs text-gray-700 hover:bg-orange-50 hover:text-orange-500 font-medium transition-colors"
+                    >
+                      <span>💼</span> Shadowship
+                    </Link>
+                  </div>
+                </div>
+              )}
+            </div>
+
             {/* Undergrad Dropdown */}
             <div 
               className="relative"
@@ -310,6 +371,26 @@ export default function Nav() {
             >
               Home
             </Link>
+
+            {/* Profile Building Dropdown for Mobile */}
+            <div className="py-1">
+              <button 
+                onClick={() => toggleMobileSection('pb')}
+                className="w-full flex items-center justify-between font-bold text-[#3B4CCA] hover:text-orange-400"
+              >
+                <span>Profile Building</span>
+                <ChevronDown className={`w-4 h-4 transition-transform ${mobileExpanded.pb ? 'rotate-180' : ''}`} />
+              </button>
+              {mobileExpanded.pb && (
+                <div className="pl-4 mt-2 flex flex-col gap-2 text-xs">
+                  <Link className="text-gray-900 font-bold hover:text-orange-400" href="/profile-building" onClick={closeDropdowns}>Overview</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/research-accelerator" onClick={closeDropdowns}>🔬 Research Accelerator</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/essay-accelerator" onClick={closeDropdowns}>✍️ Writing Accelerator</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/passion-project-accelerator" onClick={closeDropdowns}>🚀 Passion Project Accelerator</Link>
+                  <Link className="text-gray-700 font-medium hover:text-orange-400" href="/shadowship" onClick={closeDropdowns}>💼 Shadowship</Link>
+                </div>
+              )}
+            </div>
 
             {/* Under Graduate Dropdown for Mobile */}
             <div className="py-1">

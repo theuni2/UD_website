@@ -3,15 +3,30 @@
 import React from 'react';
 import Nav from '@/app/component/nav';
 import Footer from '@/app/component/footer';
+import CompetitionHero from '@/app/component/john-lock-essay/hero';
+import ProgramSnapshot from '@/app/component/john-lock-essay/snapshot';
+import CompetitionDeadlines from '@/app/component/john-lock-essay/deadline';
+import MentorshipModel from '@/app/component/john-lock-essay/mentorshipmodel';
+import WhyUniversitiesLove from '@/app/component/john-lock-essay/why';
+import SimpleCurriculum from '@/app/component/john-lock-essay/syllabus';
+import SuccessShowcase from '@/app/component/john-lock-essay/show';
+import TestimonialGrid from '@/app/component/john-lock-essay/testimonial';
 
 export default function EssayAcceleratorPage() {
   return (
-    <div className="bg-white min-h-screen">
+    <div className="scroll-smooth bg-slate-950 text-white min-h-screen">
       <Nav />
-      <div className="max-w-4xl mx-auto py-24 px-6 text-center">
-        <h1 className="text-4xl font-bold text-gray-900">Essay Accelerator Program</h1>
-        <p className="mt-4 text-gray-600">Comprehensive essay mentoring and brainstorming for Ivy League and top global university applications.</p>
-      </div>
+      <CompetitionHero />
+      <ProgramSnapshot />
+      <CompetitionDeadlines />
+      {/* <CompetitionDetails/> */}
+      {/* <CompetitionTimeline/> */}
+      <MentorshipModel />
+      <WhyUniversitiesLove />
+      {/* <WhyCollegesLoveThis/> */}
+      <SimpleCurriculum />
+      <SuccessShowcase />
+      <TestimonialGrid />
       <Footer />
     </div>
   );
