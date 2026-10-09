@@ -117,7 +117,7 @@ export default function GuaranteeSection() {
             className="text-center mt-12"
           >
             <a
-              href="/#contact"
+              href="/contact"
               className="inline-flex items-center px-8 py-4 bg-white text-[#1a1f35] rounded-full font-semibold hover:bg-white/90 transition-all duration-300 group shadow-lg hover:shadow-xl"
             >
               Start Your Journey

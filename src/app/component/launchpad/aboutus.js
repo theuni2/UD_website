@@ -99,6 +99,7 @@
 "use client";
 
 import React from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Users, Target, Rocket, XCircle, ShieldCheck, ArrowRight } from 'lucide-react';
 
@@ -213,12 +214,14 @@ const ComparisonMatrix = () => {
             </div>
 
             {/* Premium Button CTA */}
-            <motion.div 
-              whileHover={{ x: 10 }}
-              style={{ marginTop: '50px', display: 'flex', alignItems: 'center', gap: '10px', color: '#FFD700', fontWeight: 'bold', cursor: 'pointer' }}
-            >
-              Start Your Journey <ArrowRight size={20} />
-            </motion.div>
+            <Link href="/contact">
+              <motion.div 
+                whileHover={{ x: 10 }}
+                style={{ marginTop: '50px', display: 'flex', alignItems: 'center', gap: '10px', color: '#FFD700', fontWeight: 'bold', cursor: 'pointer' }}
+              >
+                Start Your Journey <ArrowRight size={20} />
+              </motion.div>
+            </Link>
           </motion.div>
 
         </div>

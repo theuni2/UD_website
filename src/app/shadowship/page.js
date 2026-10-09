@@ -15,12 +15,10 @@ import GuaranteeSection from '@/app/component/internship/GuaranteeSection';
 import IgniteAchievementsSection from '@/app/component/internship/IgniteAchievementsSection';
 
 export default function ShadowshipPage() {
-  const [popupOpen, setPopupOpen] = useState(false);
-
   return (
     <div className="scroll-smooth bg-white min-h-screen">
       <Nav />
-      <InternshipHero onOpenPopup={() => setPopupOpen(true)} />
+      <InternshipHero />
       <section id="top-fields">
         <DiscoveryShowcase />
         <TopRecruiters />
@@ -31,13 +29,6 @@ export default function ShadowshipPage() {
       <ComparisonSection />
       <GuaranteeSection />
       <IgniteAchievementsSection />
-
-      {/* Lead Popup Modal */}
-      <LeadPopup
-        isOpen={popupOpen}
-        onClose={() => setPopupOpen(false)}
-        level="undergrad"
-      />
 
       <Footer />
     </div>

@@ -14,14 +14,12 @@ import NGOImpactSection from '@/app/component/launchpad/showcase';
 import ShowcaseSection from '@/app/component/launchpad/project';
 
 export default function PassionProjectAcceleratorPage() {
-  const [popupOpen, setPopupOpen] = useState(false);
-
   return (
     <div className="scroll-smooth bg-white min-h-screen">
       <Nav />
       
       {/* Hero Section */}
-      <ClaimItHero onOpenPopup={() => setPopupOpen(true)} />
+      <ClaimItHero />
 
       {/* Comparison Matrix (About Program / Premium Gold Standard) */}
       <ComparisonMatrix />
@@ -37,13 +35,6 @@ export default function PassionProjectAcceleratorPage() {
 
       {/* Student Projects & Showcase Section */}
       <ShowcaseSection />
-
-      {/* Lead Popup Modal */}
-      <LeadPopup
-        isOpen={popupOpen}
-        onClose={() => setPopupOpen(false)}
-        level="undergrad"
-      />
 
       <Footer />
     </div>

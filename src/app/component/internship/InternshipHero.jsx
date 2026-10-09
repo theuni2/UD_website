@@ -78,7 +78,7 @@ export default function InternshipHero({ onOpenPopup }) {
                 {/* CTA Buttons */}
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Button 
-                    onClick={onOpenPopup}
+                    href="/contact"
                     variant="primary"
                     className="group relative overflow-hidden cursor-pointer"
                   >

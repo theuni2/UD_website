@@ -342,7 +342,7 @@ export default function Mentors() {
           className="mt-12 md:mt-16 text-center"
         >
           <a
-            href="/#contact"
+            href="/contact"
             className="inline-flex items-center px-6 md:px-8 py-3 md:py-4 bg-[#478af6] text-white rounded-full font-medium hover:bg-[#3870d8] transition-all duration-300 shadow-md hover:shadow-lg"
           >
             Start Your Research Journey

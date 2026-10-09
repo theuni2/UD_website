@@ -390,7 +390,7 @@ export default function ResearchHero() {
                   className="flex flex-col sm:flex-row gap-4 pt-2"
                 >
                   <Button
-                    href="/#contact"
+                    href="/contact"
                     variant="primary"
                     className="group relative overflow-hidden bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-md hover:shadow-xl transition-all duration-300"
                   >

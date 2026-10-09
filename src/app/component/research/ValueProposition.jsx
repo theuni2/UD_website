@@ -124,7 +124,7 @@ const BentoCard = ({ feature, className = "" }) => {
                 </h3>
                 <p className="text-white/90 text-lg mb-8">{feature.description}</p>
                 <a 
-                  href="/#contact"
+                  href="/contact"
                   className="inline-block text-white text-lg font-medium hover:text-white/90 transition-colors duration-300 group"
                 >
                   Start Your Journey

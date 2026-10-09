@@ -1502,7 +1502,7 @@ const CompetitionHero = () => {
           variants={itemVariants}
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
-          <a href='/#contact'>
+          <a href='/contact'>
             <button 
               className="px-8 py-4 text-white text-lg font-bold rounded-full transition-all duration-300 hover:-translate-y-1 shadow-[0_0_20px_rgba(217,119,6,0.3)] hover:shadow-[0_0_30px_rgba(217,119,6,0.6)]"
               style={{ 
