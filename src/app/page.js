@@ -9,6 +9,7 @@ import Hero from "./component/hero";
 import Wwer from "./component/wwer";
 import Founder from "./component/founder";
 import Ourservice from "./component/ourservice";
+import SignatureProgramsSection from "./component/SignatureProgramsSection";
 import Patnership from "./component/patnership";
 import Coreteam from "./component/coreteam";
 import Stats from "./component/stats";
@@ -32,6 +33,7 @@ export default function Home() {
         <Wwer/>
         <Founder/>
         <Ourservice/>
+        <SignatureProgramsSection/>
         <College/>
         <Coreteam/>
         <Stats/>

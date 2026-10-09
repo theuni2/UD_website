@@ -170,6 +170,10 @@
 //               >
 //                 <option>College Admissions</option>
 //                 <option>Profile Building</option>
+//                 <option>Passion Project Accelerator</option>
+//                 <option>Research Accelerator</option>
+//                 <option>Shadowship</option>
+//                 <option>Writing Competition</option>
 //                 <option>Test Preparation</option>
 //                 <option>Psychometric Test</option>
 //                 <option>Boarding School Admissions</option>
@@ -700,6 +704,10 @@
 //               >
 //                 <option>College Admissions</option>
 //                 <option>Profile Building</option>
+//                 <option>Passion Project Accelerator</option>
+//                 <option>Research Accelerator</option>
+//                 <option>Shadowship</option>
+//                 <option>Writing Competition</option>
 //                 <option>Test Preparation</option>
 //                 <option>Psychometric Test</option>
 //                 <option>Boarding School Admissions</option>
@@ -992,6 +1000,10 @@
 //               >
 //                 <option>College Admissions</option>
 //                 <option>Profile Building</option>
+//                 <option>Passion Project Accelerator</option>
+//                 <option>Research Accelerator</option>
+//                 <option>Shadowship</option>
+//                 <option>Writing Competition</option>
 //                 <option>Test Preparation</option>
 //                 <option>Psychometric Test</option>
 //                 <option>Boarding School Admissions</option>
@@ -1285,6 +1297,10 @@ export default function Page() {
               >
                 <option>College Admissions</option>
                 <option>Profile Building</option>
+                <option>Passion Project Accelerator</option>
+                <option>Research Accelerator</option>
+                <option>Shadowship</option>
+                <option>Writing Competition</option>
                 <option>Test Preparation</option>
                 <option>Psychometric Test</option>
                 <option>Boarding School Admissions</option>
