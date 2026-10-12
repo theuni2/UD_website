@@ -1098,7 +1098,7 @@
 
 "use client";
 
-import React, { useRef, useState } from "react";
+import React, { useRef, useState, useEffect } from "react";
 import Nav from "../component/nav";
 import Footer from "../component/footer";
 import emailjs from "@emailjs/browser";
@@ -1106,6 +1106,21 @@ import { motion, AnimatePresence } from "framer-motion";
 import PhoneInput from "react-phone-input-2";
 import "react-phone-input-2/lib/style.css";
 import "../component/patnership.css";
+import { ChevronDown, Check, X } from "lucide-react";
+
+const SERVICES_LIST = [
+  "College Admissions",
+  "Profile Building",
+  "Passion Project Accelerator",
+  "Research Accelerator",
+  "Shadowship",
+  "Writing Competition",
+  "Test Preparation",
+  "Psychometric Test",
+  "Boarding School Admissions",
+  "Job Readiness",
+  "Other",
+];
 
 const glowPulseStyle = {
   animation: "glowPulse 2.5s ease-in-out infinite",
@@ -1113,11 +1128,55 @@ const glowPulseStyle = {
 
 export default function Page() {
   const form = useRef();
+  const dropdownRef = useRef();
   const [showPopup, setShowPopup] = useState(false);
   const [phoneValue, setPhoneValue] = useState("");
+  const [selectedServices, setSelectedServices] = useState(["College Admissions"]);
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const [serviceError, setServiceError] = useState("");
+
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target)) {
+        setIsDropdownOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
+  const toggleService = (service) => {
+    setServiceError("");
+    setSelectedServices((prev) =>
+      prev.includes(service)
+        ? prev.filter((s) => s !== service)
+        : [...prev, service]
+    );
+  };
+
+  const removeService = (service, e) => {
+    e?.stopPropagation();
+    setSelectedServices((prev) => prev.filter((s) => s !== service));
+  };
+
+  const selectAllServices = () => {
+    setServiceError("");
+    setSelectedServices([...SERVICES_LIST]);
+  };
+
+  const clearAllServices = () => {
+    setSelectedServices([]);
+  };
 
   const sendEmail = async (e) => {
     e.preventDefault();
+
+    if (selectedServices.length === 0) {
+      setServiceError("Please select at least one service.");
+      setIsDropdownOpen(true);
+      return;
+    }
+    setServiceError("");
 
     const formEl = form.current;
     const formData = new FormData(formEl);
@@ -1125,6 +1184,12 @@ export default function Page() {
     // Override the "Phone" field with the library value 
     // react-phone-input-2 provides the value without the '+' by default (e.g., "918867906589")
     formData.set("Phone", phoneValue);
+
+    // Ensure all selected services are added to Zoho CRM formData
+    formData.delete("LEADCF2");
+    selectedServices.forEach((svc) => {
+      formData.append("LEADCF2", svc);
+    });
 
     try {
       // 1. Send to Zoho CRM
@@ -1145,7 +1210,7 @@ export default function Page() {
           school: formEl["LEADCF4"].value,
           undergrad_grade: formEl["LEADCF3"].value,
           masters_work_ex: formEl["MastersWorkEx"].value,
-          service: formEl["LEADCF2"].value,
+          service: selectedServices.join(", "),
         },
         "pKw9md76NO9BmXPcI"
       );
@@ -1154,6 +1219,7 @@ export default function Page() {
 
       setShowPopup(true);
       setPhoneValue(""); // Reset phone state
+      setSelectedServices(["College Admissions"]);
       formEl.reset();
     } catch (err) {
       console.error(err);
@@ -1287,27 +1353,166 @@ export default function Page() {
               />
             </div>
 
-            {/* Service */}
-            <div className="relative mb-4">
-              <label className="leading-7 text-sm text-gray-600">Service Interested In*</label>
-              <select
-                name="LEADCF2"
-                required
-                className="w-full bg-white/80 rounded-lg border border-gray-300 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-300 text-base outline-none py-2 px-4 transition"
+            {/* Service Multi-Select */}
+            <div className="relative mb-4" ref={dropdownRef}>
+              <label className="leading-7 text-sm text-gray-600 block mb-1">
+                Service Interested In*{" "}
+                <span className="text-xs text-indigo-600 font-normal">
+                  (Select multiple options)
+                </span>
+              </label>
+
+              {/* Hidden inputs to send each selected service in native form submission for Zoho CRM */}
+              {selectedServices.map((service) => (
+                <input
+                  key={service}
+                  type="hidden"
+                  name="LEADCF2"
+                  value={service}
+                />
+              ))}
+
+              {/* Multi-Select Trigger Field */}
+              <div
+                onClick={() => setIsDropdownOpen((prev) => !prev)}
+                className={`w-full min-h-[46px] bg-white/80 rounded-lg border cursor-pointer text-base py-2 px-3 transition flex items-center justify-between gap-2 flex-wrap ${
+                  isDropdownOpen
+                    ? "border-indigo-500 ring-2 ring-indigo-300"
+                    : serviceError
+                    ? "border-red-400 ring-1 ring-red-300"
+                    : "border-gray-300 hover:border-gray-400"
+                }`}
               >
-                <option>College Admissions</option>
-                <option>Profile Building</option>
-                <option>Passion Project Accelerator</option>
-                <option>Research Accelerator</option>
-                <option>Shadowship</option>
-                <option>Writing Competition</option>
-                <option>Test Preparation</option>
-                <option>Psychometric Test</option>
-                <option>Boarding School Admissions</option>
-                <option>Job Readiness</option>
-                <option>All</option>
-                <option>Other</option>
-              </select>
+                <div className="flex flex-wrap gap-1.5 items-center flex-1">
+                  {selectedServices.length === 0 ? (
+                    <span className="text-gray-400 text-sm py-0.5">
+                      Select one or more services...
+                    </span>
+                  ) : (
+                    selectedServices.map((service) => (
+                      <span
+                        key={service}
+                        className="inline-flex items-center gap-1 bg-indigo-50 text-indigo-700 border border-indigo-200 text-xs font-semibold px-2.5 py-1 rounded-md shadow-xs animate-in fade-in"
+                      >
+                        {service}
+                        <button
+                          type="button"
+                          onClick={(e) => removeService(service, e)}
+                          className="hover:text-indigo-900 hover:bg-indigo-100 rounded-full p-0.5 transition cursor-pointer"
+                          title={`Remove ${service}`}
+                        >
+                          <X className="w-3 h-3" />
+                        </button>
+                      </span>
+                    ))
+                  )}
+                </div>
+
+                <div className="flex items-center gap-1.5 text-gray-400 pl-1 shrink-0">
+                  {selectedServices.length > 0 && (
+                    <span className="text-xs font-semibold bg-indigo-100 text-indigo-700 px-1.5 py-0.5 rounded-full">
+                      {selectedServices.length}
+                    </span>
+                  )}
+                  <ChevronDown
+                    className={`w-4 h-4 transition-transform duration-200 ${
+                      isDropdownOpen ? "rotate-180 text-indigo-600" : ""
+                    }`}
+                  />
+                </div>
+              </div>
+
+              {serviceError && (
+                <p className="text-xs text-red-500 mt-1 font-medium">
+                  {serviceError}
+                </p>
+              )}
+
+              {/* Dropdown Menu */}
+              <AnimatePresence>
+                {isDropdownOpen && (
+                  <motion.div
+                    initial={{ opacity: 0, y: -6, scale: 0.98 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: -6, scale: 0.98 }}
+                    transition={{ duration: 0.15 }}
+                    className="absolute left-0 right-0 top-full mt-1.5 bg-white rounded-xl shadow-2xl border border-gray-200 z-50 overflow-hidden text-gray-800"
+                  >
+                    {/* Dropdown Quick Actions Bar */}
+                    <div className="flex items-center justify-between px-3.5 py-2.5 bg-gray-50 border-b border-gray-100 text-xs">
+                      <span className="text-gray-500 font-medium">
+                        {selectedServices.length} of {SERVICES_LIST.length} selected
+                      </span>
+                      <div className="flex items-center gap-3">
+                        <button
+                          type="button"
+                          onClick={selectAllServices}
+                          className="text-indigo-600 hover:text-indigo-800 font-semibold cursor-pointer"
+                        >
+                          Select All
+                        </button>
+                        <span className="text-gray-300">|</span>
+                        <button
+                          type="button"
+                          onClick={clearAllServices}
+                          className="text-gray-500 hover:text-gray-800 font-medium cursor-pointer"
+                        >
+                          Clear All
+                        </button>
+                      </div>
+                    </div>
+
+                    {/* Options List */}
+                    <div className="max-h-60 overflow-y-auto p-1.5 divide-y divide-gray-50">
+                      {SERVICES_LIST.map((service) => {
+                        const isSelected = selectedServices.includes(service);
+                        return (
+                          <div
+                            key={service}
+                            onClick={() => toggleService(service)}
+                            className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-sm cursor-pointer transition select-none ${
+                              isSelected
+                                ? "bg-indigo-50/80 text-indigo-900 font-medium"
+                                : "hover:bg-gray-50 text-gray-700"
+                            }`}
+                          >
+                            <div className="flex items-center gap-3">
+                              <div
+                                className={`w-4 h-4 rounded flex items-center justify-center transition border ${
+                                  isSelected
+                                    ? "bg-indigo-600 border-indigo-600 text-white"
+                                    : "border-gray-300 bg-white"
+                                }`}
+                              >
+                                {isSelected && (
+                                  <Check className="w-3 h-3 stroke-[3]" />
+                                )}
+                              </div>
+                              <span>{service}</span>
+                            </div>
+                            {isSelected && (
+                              <span className="text-[11px] text-indigo-600 font-semibold">
+                                Added
+                              </span>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+
+                    {/* Footer Done button */}
+                    <div className="p-2 bg-gray-50 border-t border-gray-100 flex justify-end">
+                      <button
+                        type="button"
+                        onClick={() => setIsDropdownOpen(false)}
+                        className="text-xs bg-indigo-600 hover:bg-indigo-700 text-white px-3.5 py-1.5 rounded-lg font-medium transition cursor-pointer shadow-xs"
+                      >
+                        Done
+                      </button>
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
             </div>
 
             {/* Hidden Zoho Fields */}
