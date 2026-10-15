@@ -8,7 +8,7 @@ import WhyResearchSection from '@/app/component/research/WhyResearchSection';
 import ValueProposition from '@/app/component/research/ValueProposition';
 import ThreePAdvantage from '@/app/component/research/threepadvantage';
 import Mentors from '@/app/component/research/Mentors';
-import IdeasToImpactSection from '@/app/component/research/activity';
+import StudentPublicationsSection from '@/app/component/research/activity';
 import ResearchOutcomes from '@/app/component/research/outcome';
 import ProfessorsTimelineSection from '@/app/component/research/upcoming';
 import JournalMarquee from '../component/research/journal';
@@ -25,9 +25,9 @@ export default function ResearchAcceleratorPage() {
       </section>
       <ValueProposition />
       <JournalMarquee />
+      <StudentPublicationsSection />
       {/* <ThreePAdvantage /> */}
       <Mentors />
-      <IdeasToImpactSection />
       <ComparisonSection />
       <Footer />
     </div>

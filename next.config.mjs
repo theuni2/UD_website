@@ -37,6 +37,11 @@ const nextConfig = {
         destination: '/psychometric',
         permanent: true,
       },
+      {
+        source: '/research',
+        destination: '/research-accelerator',
+        permanent: true,
+      },
     ];
   },
 };

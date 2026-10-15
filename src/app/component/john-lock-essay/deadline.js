@@ -21,25 +21,29 @@ const CompetitionDeadlines = () => {
       name: "John Locke Institute",
       deadline: "30 June 2026", 
       reg: "Deadline: 31 May 2026", 
-      type: "Essay"
+      type: "Essay",
+      logo: "/images/competitions/john-locke.png"
     },
     {
       name: "Harvard Int. Review (HIR)",
       deadline: "2 Jan 2027 (Fall)", 
       reg: "Rolling Cycles", 
-      type: "Research"
+      type: "Research",
+      logo: "/images/competitions/hir.png"
     },
     {
       name: "Queen's Commonwealth",
       deadline: "23 May 2026", 
       reg: "Every Year",
-      type: "Essay"
+      type: "Essay",
+      logo: "/images/competitions/queens.png"
     },
     {
       name: "FORGE Essay Competition",
       deadline: "10 July 2026", 
       reg: "Every Year",
-      type: "Essay"
+      type: "Essay",
+      logo: "/images/competitions/forge.jpeg"
     },
     // {
     //   name: "Cambridge (CCIR)",
@@ -76,7 +80,7 @@ const CompetitionDeadlines = () => {
           background-color: rgba(255, 255, 255, 0.03);
           border: 1px solid rgba(251, 191, 36, 0.2);
           border-radius: 24px;
-          padding: 30px;
+          padding: 26px;
           transition: all 0.3s ease;
           position: relative;
           overflow: hidden;
@@ -88,7 +92,34 @@ const CompetitionDeadlines = () => {
           transform: translateY(-5px);
           border-color: #fbbf24;
           background-color: rgba(255, 255, 255, 0.05);
-          box-shadow: 0 10px 30px -10px rgba(251, 191, 36, 0.2);
+          box-shadow: 0 12px 32px -10px rgba(251, 191, 36, 0.25);
+        }
+        .comp-logo-box {
+          height: 80px;
+          background: #ffffff;
+          border-radius: 16px;
+          padding: 10px 16px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-bottom: 20px;
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+          border: 1px solid rgba(251, 191, 36, 0.25);
+          transition: all 0.3s ease;
+          overflow: hidden;
+        }
+        .comp-card:hover .comp-logo-box {
+          border-color: #fbbf24;
+          box-shadow: 0 6px 20px rgba(251, 191, 36, 0.3);
+          transform: scale(1.02);
+        }
+        .comp-logo-img {
+          max-height: 100%;
+          max-width: 100%;
+          width: auto;
+          height: auto;
+          object-fit: contain;
+          display: block;
         }
       `}</style>
 
@@ -105,6 +136,16 @@ const CompetitionDeadlines = () => {
           {competitions.map((comp, index) => (
             <div key={index} className="comp-card">
               <div>
+                {/* Competition Logo */}
+                <div className="comp-logo-box">
+                  <img 
+                    src={comp.logo} 
+                    alt={`${comp.name} logo`} 
+                    className="comp-logo-img"
+                    loading="lazy"
+                  />
+                </div>
+
                 <div style={{ 
                   display: 'inline-block', 
                   padding: '4px 12px', 
@@ -113,12 +154,12 @@ const CompetitionDeadlines = () => {
                   color: '#fbbf24', 
                   fontSize: '11px', 
                   fontWeight: 'bold', 
-                  marginBottom: '20px' 
+                  marginBottom: '16px' 
                 }}>
                   {comp.type}
                 </div>
 
-                <h3 style={{ fontSize: '20px', fontWeight: '800', marginBottom: '24px', lineHeight: '1.3' }}>
+                <h3 style={{ fontSize: '20px', fontWeight: '800', marginBottom: '24px', lineHeight: '1.3', minHeight: '52px' }}>
                   {comp.name}
                 </h3>
               </div>
@@ -146,7 +187,7 @@ const CompetitionDeadlines = () => {
                 bottom: '-20px', 
                 right: '-20px', 
                 opacity: 0.05, 
-                color: '#fbbf24',
+                color: '#fbbf24', 
                 pointerEvents: 'none'
               }} />
             </div>

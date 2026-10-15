@@ -72,6 +72,9 @@ export default function Footer() {
                   <a className="text-gray-600 hover:text-orange-400 transition-colors" href='/profile-building'>Profile Building</a>
                 </li>
                 <li>
+                  <a className="text-gray-600 hover:text-orange-400 transition-colors" href='/research-accelerator'>Research Accelerator</a>
+                </li>
+                <li>
                   <a className="text-[#3B4CCA] hover:text-orange-400 font-semibold transition-colors" href='/admission'>Our Admits</a>
                 </li>
               </nav>
