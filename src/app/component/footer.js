@@ -15,11 +15,7 @@ export default function Footer() {
             />
             
             <ul className="list-none p-0 m-0 text-sm">
-              <li className="flex items-center justify-center md:justify-start gap-2 font-bold">
-                <img src="/images/location.png" alt="Location" className="w-6 h-6 flex-shrink-0" />
-                Golf Links, New Delhi, 110003
-              </li>
-              <li className="flex items-center justify-center md:justify-start gap-2 font-bold my-3">
+              <li className="flex items-center justify-center md:justify-start gap-2 font-bold mb-3">
                 <img src="/images/email_icon.png" alt="Email" className="w-6 h-6 flex-shrink-0" />
                 info@theunidiscovery.com
               </li>
