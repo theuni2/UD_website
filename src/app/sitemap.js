@@ -1,5 +1,7 @@
 // src/app/sitemap.js
 
+import { LOCALES, PAGES, href } from "@/thailand/config";
+
 export default async function sitemap() {
   const baseUrl = "https://www.theunidiscovery.com";
   const lastModified = new Date().toISOString().split("T")[0];
@@ -81,5 +83,18 @@ export default async function sitemap() {
     { url: `${baseUrl}/blogs/mba-admissions-2026-what-business-schools-want`, lastModified, changeFrequency: "monthly", priority: 0.75 },
   ];
 
-  return routes;
+  // Thailand site (English and Thai)
+  const thailandRoutes = PAGES.flatMap((page) =>
+    LOCALES.map((locale) => ({
+      url: `${baseUrl}${href(locale, page)}`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      alternates: {
+        languages: Object.fromEntries(LOCALES.map((l) => [l, `${baseUrl}${href(l, page)}`])),
+      },
+    }))
+  );
+
+  return [...routes, ...thailandRoutes];
 }

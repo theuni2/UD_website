@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "home": { "title": "Uni Discovery Thailand | Guidance to the World’s Great Universities", "description": "Personal university admissions counselling for students in Thailand applying to the US, UK, Europe, Canada and Asia. No commissions from universities." },
+    "services": { "title": "Services | Uni Discovery Thailand", "description": "College counselling, profile building, test preparation, psychometric testing, essays and interview preparation for students in Thailand applying abroad." },
+    "about": { "title": "About | Uni Discovery Thailand", "description": "Meet founder Ananya Sachdev and the counsellors who guide students to universities around the world." },
+    "contact": { "title": "Book a Discovery Call | Uni Discovery Thailand", "description": "Book a free discovery call with Uni Discovery. Tell us where you are in school and where you would like to go." },
+    "privacy": { "title": "Privacy Notice | Uni Discovery Thailand", "description": "How Uni Discovery uses the details you share through this website." }
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Uni Discovery home",
+    "services": "Services",
+    "programmes": "Programmes",
+    "destinations": "Destinations",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Book a free call",
+    "open": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "title": "From Thailand to the world’s great universities.",
+    "body": "Personal admissions counselling for ambitious students and their families, from the first conversation about who you are to the day the offer arrives.",
+    "primary": "Book a free discovery call",
+    "secondary": "Explore our services",
+    "altMain": "Ivy-covered stone college building in Oxford",
+    "altSmall": "Gilded temple spires in Bangkok under a blue sky"
+  },
+  "admits": {
+    "title": "Our students have received offers from",
+    "list": ["UCL", "Imperial College London", "King’s College London", "Edinburgh", "Duke", "Toronto", "Warwick", "UBC"]
+  },
+  "threeCs": {
+    "title": "A good application begins long before the form.",
+    "body": "We call it the 3Cs. Settle these three questions in the right order, and the application has a story to tell.",
+    "items": [
+      { "name": "Careers", "text": "What do you want to do, and what are you naturally good at? We explore both before anyone mentions a ranking." },
+      { "name": "Courses", "text": "Which subjects lead there? We match the degree, the curriculum and your academic record." },
+      { "name": "Colleges", "text": "Which universities teach it in the way that suits you? Only then do we build the shortlist." }
+    ]
+  },
+  "services": {
+    "title": "Everything an application asks of you, guided by one team.",
+    "all": "See all services",
+    "enquire": "Ask about this",
+    "imageAlt": "A counsellor in conversation with two students",
+    "items": [
+      { "id": "counselling", "name": "College counselling", "short": "A dedicated counsellor for your shortlist, strategy and every application.", "text": "Your dedicated counsellor learns how you think, builds a shortlist around you, and stays beside you through every deadline and document." },
+      { "id": "profile", "name": "Profile building", "short": "Projects, research and activities that say something true about you.", "text": "Universities look for evidence of curiosity. We help you find the thread that connects your interests, then plan the projects, research and activities that show it." },
+      { "id": "tests", "name": "Test preparation", "short": "Calm, structured preparation for entrance exams.", "text": "Expert guidance to help you prepare with confidence, so you walk into your entrance exams knowing what to expect." },
+      { "id": "psychometric", "name": "Psychometric testing", "short": "A clearer view of your strengths and the careers that fit them.", "text": "A personalised assessment of your strengths and interests. It gives you and your family something solid to discuss before choosing a direction." },
+      { "id": "essays", "name": "Essays, SOP and references", "short": "Writing that sounds like you at your best.", "text": "We brainstorm with you, ask better questions and help you refine each draft. The finished essay meets the brief and still sounds like the person who wrote it." },
+      { "id": "interview", "name": "Interview preparation", "short": "Practice that replaces nerves with preparation.", "text": "Practice and honest feedback, so you can speak about your ideas with ease when the real conversation comes." }
+    ]
+  },
+  "promise": {
+    "title": "We take no commission from universities.",
+    "body": "We recommend a university or a career for one reason only: it suits the student."
+  },
+  "programmes": {
+    "title": "Programmes that give you something to write about.",
+    "body": "Four signature programmes for students who want to go further than the classroom.",
+    "enquire": "Enquire",
+    "imageAlt": "Library aisle beneath a glass roof",
+    "items": [
+      { "id": "passion", "name": "Passion Project Accelerator", "text": "Turn an idea into a working project, ready for competitions such as the Blue Ocean Competition and the Diana Award." },
+      { "id": "research", "name": "Research Accelerator", "text": "Gain direct research experience under professors and PhDs from Brown University, the IITs and other institutions." },
+      { "id": "shadowship", "name": "Shadowship", "text": "Shadow industry leaders and see how a profession works from the inside." },
+      { "id": "writing", "name": "Writing Competition", "text": "Develop your argument and your prose with PhD mentors, for competitions including the John Locke Essay Competition." }
+    ]
+  },
+  "destinations": {
+    "title": "Where would you like to wake up?",
+    "body": "Every country reads an application differently. We prepare yours for the place you are going.",
+    "list": [
+      { "id": "uk", "name": "United Kingdom", "alt": "The Thames and Tower Bridge from above" },
+      { "id": "us", "name": "United States", "alt": "Manhattan street at sunset" },
+      { "id": "canada", "name": "Canada", "alt": "Toronto skyline at golden hour" },
+      { "id": "hongkong", "name": "Hong Kong", "alt": "Hong Kong from Victoria Peak at dusk" },
+      { "id": "china", "name": "China", "alt": "The Great Wall in autumn" },
+      { "id": "germany", "name": "Germany", "alt": "Half-timbered street in a Bavarian town" },
+      { "id": "france", "name": "France", "alt": "The Eiffel Tower and the Seine at dusk" },
+      { "id": "spain", "name": "Spain", "alt": "Madrid’s Gran Vía at sunset" },
+      { "id": "switzerland", "name": "Switzerland", "alt": "Alpine village beneath cliffs and a waterfall" }
+    ]
+  },
+  "founder": {
+    "title": "Guided by someone who made the journey.",
+    "name": "Ananya Sachdev",
+    "role": "Founder",
+    "body": "Ananya studied Economics at SRCC, took a Masters in Management at Columbia University, and worked in New York and in Tokyo with Rakuten. A TEDx speaker and former SRCC basketball captain, Ananya approaches applications the way good captains lead teams: with preparation, honesty and nerve.",
+    "link": "Meet the team",
+    "alt": "Portrait of Ananya Sachdev, founder of Uni Discovery"
+  },
+  "quotes": {
+    "title": "The messages we keep.",
+    "note": "Messages from Uni Discovery students, lightly edited and shared without names for privacy.",
+    "items": [
+      { "text": "I am thrilled to inform you that I got into Duke. It all happened because of you. Thank you so much!", "by": "Masters in Engineering Management, Duke" },
+      { "text": "I got into Tufts ED2. Thank you for all the support.", "by": "Tufts University" },
+      { "text": "Got into UBC Sauder. Lessgooo!", "by": "UBC Sauder School of Business" }
+    ]
+  },
+  "cta": {
+    "title": "It starts with a conversation.",
+    "body": "Tell us about the student. We will listen first, then explain how we could help. The discovery call is free.",
+    "button": "Book a free discovery call"
+  },
+  "servicesPage": {
+    "title": "One team, from first idea to final offer.",
+    "intro": "Choose a single service or let us guide the whole journey. Either way, the plan is built around one student.",
+    "postgradTitle": "Going further: postgraduate study",
+    "postgradBody": "Postgraduate applications ask for clear positioning and a strong case. We prepare both.",
+    "postgrad": [
+      { "name": "Masters", "text": "MS, MA and specialised professional programmes" },
+      { "name": "MBA", "text": "Business school applications and strategy" },
+      { "name": "LLM", "text": "Advanced law programmes around the world" },
+      { "name": "PhD", "text": "Research proposals and academic mentorship" }
+    ],
+    "processTitle": "How we begin",
+    "process": [
+      { "name": "Connect", "text": "Book a free discovery call to meet our advisors and choose your counsellor." },
+      { "name": "Prepare", "text": "Your counsellor drafts a tailored action plan and a profile-building catalogue." },
+      { "name": "Schedule", "text": "We agree a Zoom time that works in your time zone." },
+      { "name": "Meet the founder", "text": "A 20-minute session to align your profile with your goals." },
+      { "name": "Reflect", "text": "Review the materials with your family and gather your questions." },
+      { "name": "Choose", "text": "A final call to settle on the programme that fits you best." }
+    ],
+    "faqTitle": "Questions families ask",
+    "faq": [
+      { "q": "Can you guarantee a place at a university?", "a": "No, and nobody honestly can. What we offer is careful guidance from our counsellors and tutors, and support at every step towards a stand-out application." },
+      { "q": "Do you receive commissions from universities?", "a": "No. We have a no-commission policy and recommend only the universities and careers that suit each student." },
+      { "q": "Do you help with careers as well as universities?", "a": "Yes. University is usually where it starts, but we also guide students on entrepreneurship, networking, interviews and building a professional profile." },
+      { "q": "What if the mentorship is not right for me?", "a": "Tell us. We will talk it through openly and work out a solution with you." },
+      { "q": "How do we meet if we live in Thailand?", "a": "Online, by Zoom, at a time arranged around your time zone." }
+    ]
+  },
+  "aboutPage": {
+    "title": "We have sat where you are sitting.",
+    "intro": "Uni Discovery is a team of graduates of leading universities who have studied and worked in the United States, the United Kingdom, Europe and Japan. We know how large this decision feels, because we have made it.",
+    "figures": [
+      { "value": "25k+", "text": "members and followers across LinkedIn and WhatsApp" },
+      { "value": "20+", "text": "mentors and counsellors" },
+      { "value": "100+", "text": "workshops delivered across five countries" }
+    ],
+    "valuesTitle": "What you can expect from us",
+    "values": [
+      { "name": "Attention", "text": "Quality over quantity. Each student has a dedicated counsellor and a plan of their own." },
+      { "name": "Honesty", "text": "We say what we think, including when a university is not the right fit." },
+      { "name": "Independence", "text": "No commissions. Our advice belongs to you." }
+    ],
+    "teamTitle": "The people beside you",
+    "team": [
+      { "name": "Ananya Sachdev", "role": "Founder", "text": "Columbia University (Masters), SRCC (Economics). TEDx speaker, formerly with Rakuten in Japan." },
+      { "name": "Ishita", "role": "Core counsellor", "text": "More than seven years guiding complete applications to the UK, US and EU." },
+      { "name": "Spencer", "role": "Ivy League specialist", "text": "More than ten years of guidance. Formerly at Columbia University, and an expert proofreader." }
+    ],
+    "imageAlt": "A long-tail boat on a still lake between limestone cliffs in southern Thailand"
+  },
+  "contactPage": {
+    "title": "Tell us about the student.",
+    "intro": "Share a few details and we will be in touch to arrange your free discovery call.",
+    "direct": "Prefer to reach us directly?",
+    "email": "Email",
+    "phone": "Phone",
+    "community": "Join our WhatsApp community",
+    "form": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone, with country code",
+      "school": "School, university or workplace",
+      "stage": "Current stage",
+      "service": "What can we help with?",
+      "choose": "Please choose",
+      "stages": {
+        "lower": "Lower secondary (Mathayom 1–3)",
+        "upper": "Upper secondary (Mathayom 4–6)",
+        "uni": "University student",
+        "work": "Graduate or working professional"
+      },
+      "boarding": "Boarding school admissions",
+      "postgrad": "Masters, MBA, LLM or PhD",
+      "other": "I am not sure yet",
+      "consentBefore": "I agree that Uni Discovery may use these details to contact me, as described in the",
+      "consentLink": "privacy notice",
+      "consentAfter": ".",
+      "submit": "Request my free call",
+      "sending": "Sending your request…",
+      "successTitle": "Thank you. We have your request.",
+      "successBody": "Our team will contact you to arrange your discovery call.",
+      "again": "Send another request",
+      "failure": "Your request could not be sent. Please try again, or email us at info@theunidiscovery.com.",
+      "errors": {
+        "required": "Please fill in this field.",
+        "email": "Please enter a valid email, such as name@example.com.",
+        "phone": "Please enter a full number with country code, such as +66 81 234 5678.",
+        "select": "Please choose an option.",
+        "consent": "Please tick the box so that we may contact you."
+      }
+    }
+  },
+  "privacyPage": {
+    "title": "Privacy notice",
+    "sections": [
+      { "h": "What we collect", "p": "When you request a call, we collect your name, email, phone number, school or workplace, current stage and the service you are interested in." },
+      { "h": "Why we collect it", "p": "We use these details to reply to you, arrange your discovery call and prepare relevant advice." },
+      { "h": "Who processes it", "p": "Requests are stored in our customer system, Zoho CRM, and delivered to our team through EmailJS. We use Google Analytics to understand how the website is used. These providers may process data outside Thailand." },
+      { "h": "Your choices", "p": "You may ask to see, correct or delete your details, or withdraw your consent, at any time by writing to info@theunidiscovery.com." },
+      { "h": "Younger students", "p": "If you are under 20, please ask a parent or guardian to read this notice and agree before you send your details." }
+    ]
+  },
+  "notFound": { "title": "This page has wandered off.", "body": "The address may have changed. Let us take you back to the beginning.", "button": "Return home" },
+  "footer": {
+    "line": "University guidance for students in Thailand, and wherever they go next.",
+    "explore": "Explore",
+    "contact": "Contact",
+    "follow": "Follow",
+    "privacy": "Privacy notice",
+    "translate": "Read in another language with Google Translate",
+    "rights": "Uni Discovery. All rights reserved."
+  }
+}
