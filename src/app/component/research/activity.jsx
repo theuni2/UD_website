@@ -188,6 +188,7 @@ export default function StudentPublicationsSection() {
           <AnimatePresence>
             {filteredPublications.map((pub, idx) => {
               const IconComponent = pub.icon;
+              const isOrphan = filteredPublications.length % 2 === 1 && idx === filteredPublications.length - 1 && filteredPublications.length > 1;
               return (
                 <motion.article
                   layout
@@ -196,74 +197,69 @@ export default function StudentPublicationsSection() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.4, delay: idx * 0.08 }}
-                  className={`bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group ${pub.accentBorder} relative overflow-hidden`}
+                  className={`bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group ${pub.accentBorder} relative overflow-hidden ${isOrphan ? 'lg:col-span-2 lg:w-[calc(50%-1rem)] lg:mx-auto' : ''}`}
                 >
                   {/* Subtle Accent Glow on Hover */}
                   <div className="absolute top-0 right-0 w-32 h-32 bg-blue-50/50 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-500 -z-10 pointer-events-none" />
 
                   <div>
                     {/* Header: Author + Domain Badge */}
-                    <div className="flex flex-wrap items-start justify-between gap-3 mb-5">
+                    <div className="flex items-start justify-between gap-3 mb-6">
                       <div className="flex items-center gap-3.5">
                         <div className="w-11 h-11 rounded-2xl bg-[#011B3E]/5 border border-gray-100 flex items-center justify-center font-bold text-[#011B3E] text-lg shadow-inner group-hover:bg-[#011B3E] group-hover:text-white transition-colors duration-300">
                           {pub.name.charAt(0)}
                         </div>
                         <div>
-                          <div className="flex items-center gap-2">
-                            <h3 className="text-lg font-bold text-gray-900">
-                              {pub.name}
-                            </h3>
-                            <span className="text-[11px] font-semibold text-gray-400">•</span>
-                            <span className="text-xs font-semibold text-gray-600">
-                              {pub.domain}
-                            </span>
-                          </div>
-                          <div className="flex items-center gap-1.5 text-xs text-gray-500 mt-0.5">
-                            <GraduationCap className="w-3.5 h-3.5 text-gray-400" />
-                            <span>Student: <strong className="text-gray-700 font-semibold">{pub.school}</strong></span>
+                          <h3 className="text-lg font-bold text-gray-900 leading-tight">
+                            {pub.name}
+                          </h3>
+                          <div className="flex items-center gap-1.5 text-xs text-gray-500 mt-1">
+                            <GraduationCap className="w-3.5 h-3.5 text-gray-400 shrink-0" />
+                            <span className="font-medium text-gray-600">{pub.school}</span>
                           </div>
                         </div>
                       </div>
 
                       {/* Domain Badge */}
-                      <span className={`inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full border ${pub.badgeColor}`}>
+                      <span className={`shrink-0 inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full border ${pub.badgeColor}`}>
                         <IconComponent className="w-3.5 h-3.5" />
                         {pub.domain}
                       </span>
                     </div>
 
                     {/* Paper Title */}
-                    <div className="mb-4">
-                      <div className="flex items-start gap-2.5">
-                        <FileText className="w-5 h-5 text-blue-600 shrink-0 mt-1" />
-                        <h4 className="text-base sm:text-lg font-bold text-gray-900 leading-snug group-hover:text-blue-700 transition-colors">
-                          ‘{pub.title}’
-                        </h4>
-                      </div>
+                    <div className="mb-3">
+                      <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400 mb-2">
+                        {pub.field}
+                      </p>
+                      <h4 className="text-base sm:text-lg font-bold text-gray-900 leading-snug group-hover:text-blue-700 transition-colors">
+                        {pub.title}
+                      </h4>
                     </div>
 
                     {/* Research Summary / Abstract Snippet */}
-                    <p className="text-xs sm:text-sm text-gray-600 leading-relaxed bg-gray-50/80 p-4 rounded-2xl border border-gray-100 mb-6">
+                    <p className="text-sm text-gray-600 leading-relaxed mb-6">
                       {pub.highlight}
                     </p>
                   </div>
 
                   {/* Footer Action: Verified Journal + Read Paper Button */}
-                  <div className="pt-4 border-t border-gray-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                    <div className="flex items-center gap-2">
-                      <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                      <span className="text-xs font-bold text-gray-700">
-                        Published in <span className="text-blue-700">{pub.journal}</span>
-                      </span>
+                  <div className="mt-auto pt-5 border-t border-gray-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                    <div className="flex items-start gap-2 min-w-0">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                      <div className="min-w-0">
+                        <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Published in</p>
+                        <p className="text-sm font-semibold text-gray-800 leading-snug">{pub.journalFull}</p>
+                      </div>
                     </div>
 
                     <a
                       href={pub.paperUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#011B3E] hover:bg-blue-600 text-white text-xs sm:text-sm font-semibold transition-all duration-300 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98] group/btn cursor-pointer"
+                      className="shrink-0 w-full sm:w-auto inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#011B3E] hover:bg-blue-600 text-white text-xs sm:text-sm font-semibold transition-all duration-300 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98] group/btn cursor-pointer"
                     >
-                      <span>Read Paper : Published in {pub.journal}</span>
+                      <span>Read Paper</span>
                       <ArrowUpRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                     </a>
                   </div>
