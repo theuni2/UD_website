@@ -20,23 +20,6 @@ import {
 
 export const studentPublications = [
   {
-    id: 'saiyette',
-    name: 'Saiyette',
-    domain: 'STEM',
-    field: 'Computer Vision & Marine AI',
-    school: 'Dubai College',
-    location: 'Dubai, UAE',
-    title: 'Lightweight Real-Time Oil Spill Segmentation with Yolov8: A Benchmark Study for Uae Coastal Monitoring',
-    journal: 'IJFMR',
-    journalFull: 'International Journal For Multidisciplinary Research',
-    paperUrl: 'https://www.ijfmr.com/papers/2025/6/61639.pdf',
-    highlight: 'Benchmarked lightweight YOLOv8 segmentation architectures for real-time aerial coastal surveillance and automated marine oil spill containment in the UAE.',
-    badgeColor: 'bg-blue-50 text-blue-700 border-blue-200',
-    tagColor: 'text-blue-600 bg-blue-100/70',
-    accentBorder: 'hover:border-blue-300',
-    icon: Cpu,
-  },
-  {
     id: 'yashwini',
     name: 'Yashwini',
     domain: 'Social Science',
